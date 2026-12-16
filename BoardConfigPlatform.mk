@@ -137,12 +137,6 @@ WPA_SUPPLICANT_VERSION := VER_0_8_X
 
 AB_OTA_UPDATER := false
 
-ifeq ($(KSU_ENABLED), true)
-    BOARD_KERNEL_CMDLINE += androidboot.ksu=1
-   
-    PRODUCT_NAME_SUFFIX := -KSU
-endif
-
 BOARD_KERNEL_CMDLINE += androidboot.selinux=permissive
 BOARD_KERNEL_CMDLINE += loglevel=8
 BOARD_KERNEL_CMDLINE += printk.devkmsg=on
