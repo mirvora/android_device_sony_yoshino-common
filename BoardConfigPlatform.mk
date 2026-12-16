@@ -21,7 +21,7 @@ TARGET_2ND_CPU_VARIANT := cortex-a73
 
 TARGET_KERNEL_SOURCE  := kernel/sony/msm8998
 TARGET_KERNEL_VERSION := 4.4
-TARGET_KERNEL_CLANG_VERSION := r536225
+TARGET_KERNEL_CLANG_VERSION := r547379
 
 # The 4.4 compat vDSO still needs the 32-bit ARM toolchain prefix.
 YOSHINO_KERNEL_ARM32_PREFIX ?= arm-linux-androidkernel-
