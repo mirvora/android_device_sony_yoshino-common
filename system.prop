@@ -180,7 +180,7 @@ ro.surface_flinger.has_HDR_display=false
 
 ro.surface_flinger.supports_background_blur=1
 
-ro.crypto.volume.options=aes-256-xts:aes-256-cts
+ro.crypto.volume.options=aes-256-xts:aes-256-cts:v2
 ro.crypto.volume.metadata.encryption=aes-256-xts
 
 ro.vold.force_adoptable=true
