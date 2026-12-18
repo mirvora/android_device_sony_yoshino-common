@@ -8,6 +8,7 @@ binder_call(cacaoserver, mediaserver)
 binder_call(cacaoserver, mediacodec)
 binder_call(cacaoserver, system_server)
 binder_call(cacaoserver, platform_app)
+binder_call(cacaoserver, platform_app_36)
 binder_call(cacaoserver, priv_app)
 binder_call(cacaoserver, hal_graphics_allocator_default)
 

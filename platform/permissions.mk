@@ -23,6 +23,13 @@ PRODUCT_COPY_FILES += \
     $(PLATFORM_PATH)/config/permissions/privapp-permissions-sony.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/privapp-permissions-sony.xml
 
 PRODUCT_COPY_FILES += \
+    $(PLATFORM_PATH)/config/permissions/privapp-permissions-sonycam.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/permissions/privapp-permissions-sonycam.xml \
+    $(PLATFORM_PATH)/config/permissions/default-permissions-sonycam.xml:$(TARGET_COPY_OUT_SYSTEM)/etc/default-permissions/default-permissions-sonycam.xml
+
+PRODUCT_PACKAGES += \
+    ImageProcessorPermission
+
+PRODUCT_COPY_FILES += \
     $(PLATFORM_PATH)/config/permissions/telephony_system-ext_privapp-permissions-qti.xml:$(TARGET_COPY_OUT_SYSTEM_EXT)/etc/permissions/telephony_system-ext_privapp-permissions-qti.xml
 
 PRODUCT_COPY_FILES += \

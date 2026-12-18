@@ -3,6 +3,9 @@ allow bootanim sysfs_kgsl:lnk_file read;
 allow radio sysfs_kgsl:lnk_file read;
 allow system_server sysfs_kgsl:lnk_file read;
 allow platform_app sysfs_kgsl:lnk_file read;
+allow platform_app_36 sysfs_kgsl:dir search;
+allow platform_app_36 sysfs_kgsl:file r_file_perms;
+allow platform_app_36 sysfs_kgsl:lnk_file read;
 
 get_prop(qtidataservices_app, vendor_default_prop)
 
