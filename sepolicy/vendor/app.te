@@ -2,7 +2,8 @@
 
 get_prop(appdomain, exported_camera_prop);
 
-# Allow 3DMark (untrusted_app) to read GPU clock and frequency info
-# Fixes: avc: denied { read } for name="kgsl-3d0" ...
-r_dir_file(untrusted_app, sysfs_kgsl)
-r_dir_file(untrusted_app, vendor_sysfs_kgsl_gpuclk)
+# Allow apps (including PhotoPicker/mediaprovider_app, untrusted_app_*,
+# gmscore_app, permissioncontroller_app, etc.) to read Adreno KGSL sysfs info.
+r_dir_file({ appdomain -isolated_app_all }, sysfs_kgsl)
+allow { appdomain -isolated_app_all } sysfs_kgsl:lnk_file read;
+r_dir_file({ appdomain -isolated_app_all }, vendor_sysfs_kgsl_gpuclk)
