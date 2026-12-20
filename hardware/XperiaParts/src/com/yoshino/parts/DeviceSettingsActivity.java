@@ -1,5 +1,5 @@
 /*
- * Copyright (C) 2020 Paranoid Android
+ * Copyright (C) 2020-2026 The LineageOS Project
  *
  * Licensed under the Apache License, Version 2.0 (the "License");
  * you may not use this file except in compliance with the License.
@@ -16,45 +16,23 @@
 
 package com.yoshino.parts;
 
-import android.app.Activity;
-import android.app.Fragment;
-import android.graphics.Insets;
 import android.os.Bundle;
-import android.view.MenuItem;
-import android.view.View;
-import android.view.WindowInsets;
 
-public class DeviceSettingsActivity extends Activity {
+import com.android.settingslib.collapsingtoolbar.CollapsingToolbarBaseActivity;
 
-    @Override
-    protected void onCreate(Bundle bundle) {
-        super.onCreate(bundle);
-
-        getActionBar().setDisplayHomeAsUpEnabled(true);
-
-        final View content = findViewById(android.R.id.content);
-        content.setOnApplyWindowInsetsListener((view, insets) -> {
-            final int insetTypes = WindowInsets.Type.systemBars() | WindowInsets.Type.displayCutout();
-            final Insets padding = insets.getInsets(insetTypes);
-            view.setPadding(padding.left, padding.top, padding.right, padding.bottom);
-            return new WindowInsets.Builder(insets).setInsets(insetTypes, Insets.NONE).build();
-        });
-        content.requestApplyInsets();
-
-        Fragment fragment = getFragmentManager().findFragmentById(android.R.id.content);
-        DeviceSettingsFragment deviceSettingsFragment;
-        if (fragment == null) {
-            deviceSettingsFragment = new DeviceSettingsFragment();
-            getFragmentManager().beginTransaction().add(android.R.id.content, deviceSettingsFragment).commit();
-        }
-    }
+public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
 
     @Override
-    public boolean onOptionsItemSelected(MenuItem item) {
-        if (item.getItemId() == android.R.id.home) {
-            finish();
-            return true;
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        if (savedInstanceState == null) {
+            getSupportFragmentManager()
+                    .beginTransaction()
+                    .replace(
+                            com.android.settingslib.collapsingtoolbar.R.id.content_frame,
+                            new DeviceSettingsFragment())
+                    .commit();
         }
-        return super.onOptionsItemSelected(item);
     }
 }

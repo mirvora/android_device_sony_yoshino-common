@@ -38,6 +38,8 @@ get_prop(vendor_init, adb_network_prop)
 get_prop(vendor_init, persist_debug_prop)
 
 get_prop(vendor_init, vendor_clearpad_prop)
+get_prop(vendor_init, vendor_perf_profile_prop)
+get_prop(vendor_init, vendor_nfc_hw_prop)
 
 set_prop(vendor_init, debug_wfd_prop)
 set_prop(vendor_init, device_provisioned_prop)

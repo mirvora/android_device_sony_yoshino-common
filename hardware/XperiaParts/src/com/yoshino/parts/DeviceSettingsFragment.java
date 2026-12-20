@@ -22,83 +22,130 @@ import android.os.Bundle;
 import android.os.SystemProperties;
 import android.provider.Settings;
 import android.telephony.TelephonyManager;
+import android.widget.Toast;
+
+import androidx.preference.ListPreference;
 import androidx.preference.Preference;
-import androidx.preference.PreferenceFragment;
-import androidx.preference.SwitchPreference;
+import androidx.preference.SwitchPreferenceCompat;
+
+import com.android.settingslib.widget.SettingsBasePreferenceFragment;
 
 import static com.yoshino.parts.Constants.*;
 
-public class DeviceSettingsFragment extends PreferenceFragment implements Preference.OnPreferenceChangeListener {
+public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
+        implements Preference.OnPreferenceChangeListener {
 
     @Override
-    public void onCreatePreferences(Bundle bundle, String key) {
-        addPreferencesFromResource(R.xml.device_settings);
+    public void onCreatePreferences(Bundle savedInstanceState, String rootKey) {
+        setPreferencesFromResource(R.xml.device_settings, rootKey);
 
-        SwitchPreference glovePref = findPreference(GLOVE_MODE);
-        assert glovePref != null;
-        glovePref.setChecked(Settings.System.getInt(glovePref.getContext().getContentResolver(), GLOVE_MODE, 0) == 1);
-        glovePref.setOnPreferenceChangeListener(this);
+        Context context = requireContext();
 
-        SwitchPreference smartStaminPref = findPreference(SMART_STAMINA_MODE);
-        assert smartStaminPref != null;
-        smartStaminPref.setChecked(Settings.System.getInt(smartStaminPref.getContext().getContentResolver(), SMART_STAMINA_MODE, 0) == 1);
-        smartStaminPref.setOnPreferenceChangeListener(this);
+        ListPreference perfPref = findPreference(PERF_PROFILE);
+        if (perfPref != null) {
+            String activeProfile = currentPerfProfile(perfPref);
+            perfPref.setValue(activeProfile);
+            updatePerfSummary(perfPref, activeProfile);
+            perfPref.setOnPreferenceChangeListener(this);
+        }
 
-        SwitchPreference notificationPref = findPreference(CS_NOTIFICATION);
-        assert notificationPref != null;
-        notificationPref.setChecked(Settings.System.getInt(notificationPref.getContext().getContentResolver(),
-                CS_NOTIFICATION, 1) == 1);
-        notificationPref.setOnPreferenceChangeListener(this);
+        SwitchPreferenceCompat glovePref = findPreference(GLOVE_MODE);
+        if (glovePref != null) {
+            glovePref.setChecked(
+                    Settings.System.getInt(context.getContentResolver(), GLOVE_MODE, 0) == 1);
+            glovePref.setOnPreferenceChangeListener(this);
+        }
+
+        SwitchPreferenceCompat smartStaminaPref = findPreference(SMART_STAMINA_MODE);
+        if (smartStaminaPref != null) {
+            smartStaminaPref.setChecked(
+                    Settings.System.getInt(context.getContentResolver(), SMART_STAMINA_MODE, 0) == 1);
+            smartStaminaPref.setOnPreferenceChangeListener(this);
+        }
+
+        String vendorDevice = SystemProperties.get("ro.product.vendor.device", "");
+        if (vendorDevice.startsWith("lilac") || vendorDevice.startsWith("poplar")) {
+            ListPreference nfcPref = findPreference(NFC_VARIANT);
+            if (nfcPref != null) {
+                String variant = SystemProperties.get(NFC_VARIANT_PROP, "auto");
+                if (nfcPref.findIndexOfValue(variant) < 0) {
+                    variant = "auto";
+                }
+                nfcPref.setValue(variant);
+                updateNfcSummary(nfcPref, variant);
+                nfcPref.setOnPreferenceChangeListener(this);
+            }
+        } else {
+            Preference nfcCategory = findPreference("nfc");
+            if (nfcCategory != null) {
+                getPreferenceScreen().removePreference(nfcCategory);
+            }
+        }
+
+        SwitchPreferenceCompat notificationPref = findPreference(CS_NOTIFICATION);
+        if (notificationPref != null) {
+            notificationPref.setChecked(
+                    Settings.System.getInt(context.getContentResolver(), CS_NOTIFICATION, 1) == 1);
+            notificationPref.setOnPreferenceChangeListener(this);
+        }
 
         Preference statusPref = findPreference(CS_STATUS);
-        assert statusPref != null;
-        statusPref.setOnPreferenceClickListener(preference -> {
-            preference.getContext().startActivity(new Intent()
-                    .setClassName("com.sonymobile.customizationselector", "com.sonymobile.customizationselector.StatusActivity"));
-            return true;
-        });
+        if (statusPref != null) {
+            statusPref.setOnPreferenceClickListener(preference -> {
+                preference.getContext().startActivity(new Intent().setClassName(
+                        "com.sonymobile.customizationselector",
+                        "com.sonymobile.customizationselector.StatusActivity"));
+                return true;
+            });
+        }
 
         Preference logPref = findPreference(CS_LOG);
-        assert logPref != null;
-        logPref.setOnPreferenceClickListener(preference -> {
-            preference.getContext().startActivity(new Intent()
-                    .setClassName("com.sonymobile.customizationselector", "com.sonymobile.customizationselector.LogActivity"));
-            return true;
-        });
+        if (logPref != null) {
+            logPref.setOnPreferenceClickListener(preference -> {
+                preference.getContext().startActivity(new Intent().setClassName(
+                        "com.sonymobile.customizationselector",
+                        "com.sonymobile.customizationselector.LogActivity"));
+                return true;
+            });
+        }
 
         Preference msActPref = findPreference(MODEM_SWITCHER);
-        assert msActPref != null;
-        msActPref.setOnPreferenceClickListener(preference -> {
-            preference.getContext().startActivity(new Intent()
-                    .setClassName("com.sonymobile.customizationselector", "com.sonymobile.customizationselector.ModemSwitcherActivity"));
-            return true;
-        });
+        if (msActPref != null) {
+            msActPref.setOnPreferenceClickListener(preference -> {
+                preference.getContext().startActivity(new Intent().setClassName(
+                        "com.sonymobile.customizationselector",
+                        "com.sonymobile.customizationselector.ModemSwitcherActivity"));
+                return true;
+            });
+        }
 
         Preference slotPref = findPreference(NS_SLOT);
-        SwitchPreference nsService = findPreference(NS_SERVICE);
+        SwitchPreferenceCompat nsService = findPreference(NS_SERVICE);
         if (slotPref != null && nsService != null) {
-            if (getContext().getSystemService(TelephonyManager.class).getActiveModemCount() > 1) {
+            TelephonyManager tm = context.getSystemService(TelephonyManager.class);
+            if (tm != null && tm.getActiveModemCount() > 1) {
                 slotPref.setVisible(true);
 
-                int slot = Settings.System.getInt(nsService.getContext().getContentResolver(), NS_SLOT, -1);
-                slotPref.setSummary(slotPref.getContext().getString(R.string.sim_slot_summary) + (slot == -1 ? " INVALID" : " " + (slot + 1)));
+                int slot = Settings.System.getInt(context.getContentResolver(), NS_SLOT, -1);
+                slotPref.setSummary(
+                        getString(R.string.sim_slot_summary) + (slot == -1 ? " INVALID" : " " + (slot + 1)));
 
                 slotPref.setOnPreferenceClickListener(preference -> {
-                    int nSlot = Settings.System.getInt(nsService.getContext().getContentResolver(), NS_SLOT, -1);
+                    int nSlot = Settings.System.getInt(context.getContentResolver(), NS_SLOT, -1);
                     switch (nSlot) {
                         case 0:
-                            Settings.System.putInt(nsService.getContext().getContentResolver(), NS_SLOT, 1);
-                            slotPref.setSummary(slotPref.getContext().getString(R.string.sim_slot_summary) + " 2");
+                            Settings.System.putInt(context.getContentResolver(), NS_SLOT, 1);
+                            slotPref.setSummary(getString(R.string.sim_slot_summary) + " 2");
                             nsService.setEnabled(true);
                             break;
                         case 1:
-                            Settings.System.putInt(nsService.getContext().getContentResolver(), NS_SLOT, -1);
-                            slotPref.setSummary(slotPref.getContext().getString(R.string.sim_slot_summary) + " INVALID");
+                            Settings.System.putInt(context.getContentResolver(), NS_SLOT, -1);
+                            slotPref.setSummary(getString(R.string.sim_slot_summary) + " INVALID");
                             nsService.setEnabled(false);
                             break;
                         case -1:
-                            Settings.System.putInt(nsService.getContext().getContentResolver(), NS_SLOT, 0);
-                            slotPref.setSummary(slotPref.getContext().getString(R.string.sim_slot_summary) + " 1");
+                            Settings.System.putInt(context.getContentResolver(), NS_SLOT, 0);
+                            slotPref.setSummary(getString(R.string.sim_slot_summary) + " 1");
                             nsService.setEnabled(true);
                             break;
                     }
@@ -110,112 +157,192 @@ public class DeviceSettingsFragment extends PreferenceFragment implements Prefer
                 slotPref.setVisible(false);
                 nsService.setEnabled(true);
             }
-            nsService.setChecked(Settings.System.getInt(nsService.getContext().getContentResolver(), NS_SERVICE, 0) == 1);
+            nsService.setChecked(
+                    Settings.System.getInt(context.getContentResolver(), NS_SERVICE, 0) == 1);
             nsService.setOnPreferenceChangeListener(this);
         }
 
-        SwitchPreference imsPref = findPreference(CS_IMS);
-        assert imsPref != null;
-        if (Settings.System.getInt(imsPref.getContext().getContentResolver(), CS_IMS, 1) == 0) {
-            imsPref.setChecked(false);
-            notificationPref.setEnabled(false);
-            msActPref.setEnabled(false);
-        } else {
-            imsPref.setChecked(true);
-            notificationPref.setEnabled(true);
-            msActPref.setEnabled(true);
+        SwitchPreferenceCompat imsPref = findPreference(CS_IMS);
+        if (imsPref != null) {
+            boolean imsEnabled = Settings.System.getInt(context.getContentResolver(), CS_IMS, 1) != 0;
+            imsPref.setChecked(imsEnabled);
+            if (notificationPref != null) {
+                notificationPref.setEnabled(imsEnabled);
+            }
+            if (msActPref != null) {
+                msActPref.setEnabled(imsEnabled);
+            }
+            imsPref.setOnPreferenceChangeListener((preference, newValue) -> {
+                boolean enable = (boolean) newValue;
+                AlertDialog.Builder builder = new AlertDialog.Builder(preference.getContext());
+                builder.setCancelable(false);
+                if (!enable) {
+                    builder.setTitle("Disable IMS features?");
+                    builder.setMessage("You will lose all the carrier specific features such as VoLTE, "
+                            + "VoWiFi and Wi-Fi calling; and your device will switch to default modem "
+                            + "config with basic mobile data feature.");
+                    builder.setPositiveButton("Disable", (dialogInterface, i) -> {
+                        dialogInterface.dismiss();
+                        Settings.System.putInt(context.getContentResolver(), CS_IMS, 0);
+                        imsPref.setChecked(false);
+                        if (notificationPref != null) notificationPref.setEnabled(false);
+                        if (msActPref != null) msActPref.setEnabled(false);
+                        sendBroadcast(preference.getContext(), 0);
+                    });
+                } else {
+                    builder.setTitle("Enable IMS features?");
+                    builder.setMessage("This will allow you to use the provided carrier specific "
+                            + "features such as VoLTE, VoWiFi and Wi-Fi calling when supported by "
+                            + "your carrier.\n\nYour device will prompt reboot if it finds a carrier "
+                            + "specific modem.");
+                    builder.setPositiveButton("Enable", (dialogInterface, i) -> {
+                        dialogInterface.dismiss();
+                        Settings.System.putInt(context.getContentResolver(), CS_IMS, 1);
+                        imsPref.setChecked(true);
+                        if (notificationPref != null) notificationPref.setEnabled(true);
+                        if (msActPref != null) msActPref.setEnabled(true);
+                        sendBroadcast(preference.getContext(), 0);
+                    });
+                }
+                builder.setNegativeButton("Cancel", (dialogInterface, i) -> dialogInterface.dismiss());
+                builder.create().show();
+                return false;
+            });
         }
-        imsPref.setOnPreferenceClickListener(preference -> {
-            int ims = Settings.System.getInt(imsPref.getContext().getContentResolver(), CS_IMS, 1);
-            if (ims == 1) {
-                AlertDialog.Builder builder = new AlertDialog.Builder(imsPref.getContext());
+
+        SwitchPreferenceCompat modemPref = findPreference(CS_RE_APPLY_MODEM);
+        if (modemPref != null) {
+            modemPref.setChecked(
+                    Settings.System.getInt(context.getContentResolver(), CS_RE_APPLY_MODEM, 0) == 1);
+            modemPref.setOnPreferenceChangeListener((preference, newValue) -> {
+                boolean enable = (boolean) newValue;
+                AlertDialog.Builder builder = new AlertDialog.Builder(preference.getContext());
                 builder.setCancelable(false);
-                builder.setTitle("Disable IMS features ?");
-                builder.setMessage("You will lose all the carrier specific features such as VoLTE, VoWiFi and " +
-                        "WiFi Calling; and Your device will switch to default modem config with basic mobile data feature.");
-                builder.setPositiveButton("Disable", (dialogInterface, i) -> {
+                builder.setTitle("Reboot required");
+                builder.setMessage("A reboot is required to " + (enable ? "enable" : "disable")
+                        + " this feature. Are you sure you want to reboot?");
+                builder.setPositiveButton("Reboot", (dialogInterface, i) -> {
                     dialogInterface.dismiss();
-                    Settings.System.putInt(imsPref.getContext().getContentResolver(), CS_IMS, 0);
-                    imsPref.setChecked(false);
-                    notificationPref.setEnabled(false);
-                    msActPref.setEnabled(false);
-
-                    sendBroadcast(preference.getContext(), 0);
+                    Settings.System.putInt(context.getContentResolver(), CS_RE_APPLY_MODEM, enable ? 1 : 0);
+                    modemPref.setChecked(enable);
+                    sendBroadcast(preference.getContext(), 1);
                 });
-                builder.setNegativeButton("Cancel", (dialogInterface, i) -> {
-                    dialogInterface.dismiss();
-                    imsPref.setChecked(true);
-                });
+                builder.setNegativeButton("Cancel", (dialogInterface, i) -> dialogInterface.dismiss());
                 builder.create().show();
-            }
-            if (ims == 0) {
-                AlertDialog.Builder builder = new AlertDialog.Builder(imsPref.getContext());
-                builder.setCancelable(false);
-                builder.setTitle("Enable IMS features ?");
-                builder.setMessage("This will allow you to use the provided carrier specific features such as VoLTE, " +
-                        "VoWiFi and WiFi Calling; only if it worked on stock.\n\nYour device will prompt reboot if it " +
-                        "found carrier specific modem.");
-                builder.setPositiveButton("Enable", (dialogInterface, i) -> {
-                    dialogInterface.dismiss();
-                    Settings.System.putInt(imsPref.getContext().getContentResolver(), CS_IMS, 1);
-                    imsPref.setChecked(true);
-                    notificationPref.setEnabled(true);
-                    msActPref.setEnabled(true);
-
-                    sendBroadcast(preference.getContext(), 0);
-                });
-                builder.setNegativeButton("Cancel", (dialogInterface, i) -> {
-                    dialogInterface.dismiss();
-                    imsPref.setChecked(false);
-                });
-                builder.create().show();
-            }
-            return true;
-        });
-
-        SwitchPreference modemPref = findPreference(CS_RE_APPLY_MODEM);
-        assert modemPref != null;
-        modemPref.setChecked(Settings.System.getInt(modemPref.getContext().getContentResolver(), CS_RE_APPLY_MODEM, 0) == 1);
-        modemPref.setOnPreferenceClickListener(preference -> {
-            int applyModem = Settings.System.getInt(modemPref.getContext().getContentResolver(), CS_RE_APPLY_MODEM, 0);
-
-            AlertDialog.Builder builder = new AlertDialog.Builder(modemPref.getContext());
-            builder.setCancelable(false);
-            builder.setTitle("Reboot required");
-            builder.setMessage("A reboot is required to " + (applyModem == 0 ? "enable" : "disable") + " this feature. Are you sure you want to reboot ?");
-            builder.setPositiveButton("Reboot", (dialogInterface, i) -> {
-                dialogInterface.dismiss();
-                Settings.System.putInt(modemPref.getContext().getContentResolver(), CS_RE_APPLY_MODEM, (applyModem ^ 1));
-                modemPref.setChecked(applyModem == 0);
-
-                sendBroadcast(preference.getContext(), 1);
+                return false;
             });
-            builder.setNegativeButton("Cancel", (dialogInterface, i) -> {
-                dialogInterface.dismiss();
-                modemPref.setChecked(applyModem == 1);
-            });
-            builder.create().show();
+        }
+    }
+
+    private static String currentPerfProfile(ListPreference pref) {
+        String value = SystemProperties.get(PERF_PROFILE_PROP, PERF_PROFILE_DEFAULT);
+        return pref.findIndexOfValue(value) >= 0 ? value : PERF_PROFILE_DEFAULT;
+    }
+
+    private static void updatePerfSummary(ListPreference pref, String value) {
+        int idx = pref.findIndexOfValue(value);
+        CharSequence[] entries = pref.getEntries();
+        if (idx >= 0 && entries != null && idx < entries.length) {
+            pref.setSummary(entries[idx]);
+        }
+    }
+
+    private void updateNfcSummary(ListPreference pref, String value) {
+        if ("auto".equals(value)) {
+            String detected = SystemProperties.get(NFC_HW_PROP, "");
+            String hwLabel = "felica".equals(detected)
+                    ? getString(R.string.nfc_hw_felica)
+                    : getString(R.string.nfc_hw_nxp);
+            pref.setSummary(getString(R.string.nfc_variant_auto_active, hwLabel));
+            return;
+        }
+        int idx = pref.findIndexOfValue(value);
+        CharSequence[] entries = pref.getEntries();
+        if (idx >= 0 && entries != null && idx < entries.length) {
+            pref.setSummary(entries[idx]);
+        }
+    }
+
+    private static boolean applyPerfProfile(Context context, String profile) {
+        try {
+            SystemProperties.set(PERF_PROFILE_PROP, profile);
             return true;
-        });
+        } catch (RuntimeException e) {
+            Toast.makeText(context, R.string.perf_profile_failed, Toast.LENGTH_LONG).show();
+            return false;
+        }
+    }
+
+    static String nfcConfigFileFor(String variant) {
+        return "felica".equals(variant) ? NFC_CFG_FELICA : "";
     }
 
     @Override
     public boolean onPreferenceChange(Preference preference, Object o) {
+        Context context = preference.getContext();
         switch (preference.getKey()) {
             case GLOVE_MODE:
-                Settings.System.putInt(preference.getContext().getContentResolver(), GLOVE_MODE, (boolean) o ? 1 : 0);
+                Settings.System.putInt(context.getContentResolver(), GLOVE_MODE, (boolean) o ? 1 : 0);
                 SystemProperties.set(GLOVE_PROP, (boolean) o ? "1" : "0");
                 return true;
             case SMART_STAMINA_MODE:
-                Settings.System.putInt(preference.getContext().getContentResolver(), SMART_STAMINA_MODE, (boolean) o ? 1 : 0);
+                Settings.System.putInt(context.getContentResolver(), SMART_STAMINA_MODE, (boolean) o ? 1 : 0);
                 SystemProperties.set(SMART_STAMINA_PROP, (boolean) o ? "1" : "0");
                 return true;
             case CS_NOTIFICATION:
-                Settings.System.putInt(preference.getContext().getContentResolver(), CS_NOTIFICATION, (boolean) o ? 1 : 0);
+                Settings.System.putInt(context.getContentResolver(), CS_NOTIFICATION, (boolean) o ? 1 : 0);
                 return true;
             case NS_SERVICE:
-                Settings.System.putInt(preference.getContext().getContentResolver(), NS_SERVICE, (boolean) o ? 1 : 0);
+                Settings.System.putInt(context.getContentResolver(), NS_SERVICE, (boolean) o ? 1 : 0);
                 return true;
+            case NFC_VARIANT: {
+                String variant = (String) o;
+                ListPreference nfcPref = (ListPreference) preference;
+                SystemProperties.set(NFC_VARIANT_PROP, variant);
+                if (!"auto".equals(variant)) {
+                    SystemProperties.set(NFC_CFG_PROP, nfcConfigFileFor(variant));
+                }
+                updateNfcSummary(nfcPref, variant);
+
+                AlertDialog.Builder builder = new AlertDialog.Builder(context);
+                builder.setTitle(R.string.nfc_reboot_title);
+                builder.setMessage(R.string.nfc_reboot_message);
+                builder.setPositiveButton(android.R.string.ok, (dialogInterface, i) -> dialogInterface.dismiss());
+                builder.create().show();
+                return true;
+            }
+            case PERF_PROFILE: {
+                String profile = (String) o;
+                ListPreference perfPref = (ListPreference) preference;
+                if (perfPref.findIndexOfValue(profile) < 0) {
+                    return false;
+                }
+                if (profile.equals(currentPerfProfile(perfPref))) {
+                    updatePerfSummary(perfPref, profile);
+                    return true;
+                }
+                if (!PERF_PROFILE_PERFORMANCE.equals(profile)) {
+                    if (applyPerfProfile(context, profile)) {
+                        updatePerfSummary(perfPref, profile);
+                        return true;
+                    }
+                    return false;
+                }
+
+                AlertDialog.Builder builder = new AlertDialog.Builder(context);
+                builder.setTitle(R.string.perf_profile_performance_title);
+                builder.setMessage(R.string.perf_profile_performance_warning);
+                builder.setPositiveButton(R.string.perf_profile_use_performance, (dialogInterface, i) -> {
+                    dialogInterface.dismiss();
+                    if (applyPerfProfile(context, profile)) {
+                        perfPref.setValue(profile);
+                        updatePerfSummary(perfPref, profile);
+                    }
+                });
+                builder.setNegativeButton(android.R.string.cancel, (dialogInterface, i) -> dialogInterface.dismiss());
+                builder.create().show();
+                return false;
+            }
         }
         return false;
     }
@@ -223,11 +350,18 @@ public class DeviceSettingsFragment extends PreferenceFragment implements Prefer
     private void sendBroadcast(Context context, int pref) {
         Intent broadcast = new Intent();
         broadcast.putExtra("pref", pref);
-        if (pref == 0) broadcast.putExtra(CS_IMS, Settings.System.getInt(context.getContentResolver(), CS_IMS, 1));
-        if (pref == 1)
-            broadcast.putExtra(CS_RE_APPLY_MODEM, Settings.System.getInt(context.getContentResolver(), CS_RE_APPLY_MODEM, 0));
-        broadcast.addFlags(Intent.FLAG_INCLUDE_STOPPED_PACKAGES).setComponent(new ComponentName("com.sonymobile.customizationselector",
-                "com.sonymobile.customizationselector.PreferenceReceiver"));
+        if (pref == 0) {
+            broadcast.putExtra(CS_IMS, Settings.System.getInt(context.getContentResolver(), CS_IMS, 1));
+        }
+        if (pref == 1) {
+            broadcast.putExtra(
+                    CS_RE_APPLY_MODEM,
+                    Settings.System.getInt(context.getContentResolver(), CS_RE_APPLY_MODEM, 0));
+        }
+        broadcast.addFlags(Intent.FLAG_INCLUDE_STOPPED_PACKAGES)
+                .setComponent(new ComponentName(
+                        "com.sonymobile.customizationselector",
+                        "com.sonymobile.customizationselector.PreferenceReceiver"));
         context.sendBroadcast(broadcast);
     }
 }

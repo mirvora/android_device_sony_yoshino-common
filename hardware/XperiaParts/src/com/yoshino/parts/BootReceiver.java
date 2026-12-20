@@ -26,6 +26,8 @@ import lineageos.providers.LineageSettings;
 
 import static com.yoshino.parts.Constants.GLOVE_MODE;
 import static com.yoshino.parts.Constants.GLOVE_PROP;
+import static com.yoshino.parts.Constants.NFC_CFG_PROP;
+import static com.yoshino.parts.Constants.NFC_HW_PROP;
 import static com.yoshino.parts.Constants.SMART_STAMINA_MODE;
 import static com.yoshino.parts.Constants.SMART_STAMINA_PROP;
 
@@ -45,14 +47,24 @@ public class BootReceiver extends BroadcastReceiver {
             }
         }
 
-        if (Intent.ACTION_LOCKED_BOOT_COMPLETED.equals(intent.getAction())) {
+        if (intent != null && Intent.ACTION_LOCKED_BOOT_COMPLETED.equals(intent.getAction())) {
             return;
         }
 
-        boolean isGloveModeEnabled = Settings.System.getInt(context.getContentResolver(), GLOVE_MODE, 0) == 1;
+        boolean isGloveModeEnabled =
+                Settings.System.getInt(context.getContentResolver(), GLOVE_MODE, 0) == 1;
         SystemProperties.set(GLOVE_PROP, isGloveModeEnabled ? "1" : "0");
 
-        boolean isSmartStaminaModeEnabled = Settings.System.getInt(context.getContentResolver(), SMART_STAMINA_MODE, 0) == 1;
+        boolean isSmartStaminaModeEnabled =
+                Settings.System.getInt(context.getContentResolver(), SMART_STAMINA_MODE, 0) == 1;
         SystemProperties.set(SMART_STAMINA_PROP, isSmartStaminaModeEnabled ? "1" : "0");
+
+        String detected = SystemProperties.get(NFC_HW_PROP, "");
+        if (!detected.isEmpty()) {
+            String want = DeviceSettingsFragment.nfcConfigFileFor(detected);
+            if (!want.equals(SystemProperties.get(NFC_CFG_PROP, ""))) {
+                SystemProperties.set(NFC_CFG_PROP, want);
+            }
+        }
     }
 }

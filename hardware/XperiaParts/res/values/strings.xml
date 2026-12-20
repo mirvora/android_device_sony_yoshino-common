@@ -1,42 +1,67 @@
-<!--
-  ~ Copyright (c) 2020, Shashank Verma (shank03) <shashank.verma2002@gmail.com>
-  ~
-  ~ Permission is hereby granted, free of charge, to any person obtaining a copy
-  ~ of this software and associated documentation files (the "Software"), to deal
-  ~ in the Software without restriction, including without limitation the rights
-  ~ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-  ~ copies of the Software, and to permit persons to whom the Software is
-  ~ furnished to do so, subject to the following conditions:
-  ~
-  ~ The above copyright notice and this permission notice shall be included in all
-  ~ copies or substantial portions of the Software.
-  -->
+<?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Xperia Parts</string>
     <string name="device_settings_title">Xperia Parts</string>
-    <string name="device_settings_summary">Extra Settings</string>
+    <string name="device_settings_summary">Performance, touchscreen, NFC and modem settings</string>
 
-    <string name="app_name">XperiaParts</string>
+    <string name="perf_category">Performance</string>
+    <string name="perf_profile">Performance profile</string>
+    <string name="perf_profile_failed">Could not change the performance profile</string>
+    <string name="perf_profile_performance_title">Performance profile</string>
+    <string name="perf_profile_performance_warning">This lets the big cores stay at 2.46 GHz instead of 2.04 GHz. The phone runs warmer and draws more current under load, which on a worn battery can cause a sudden shutdown at low charge. Low-battery and thermal protection stay active. Switch back to Balanced or Battery saver if you see shutdowns.</string>
+    <string name="perf_profile_use_performance">Use Performance</string>
 
-    <string name="gesture">Gesture</string>
-    <string name="glove_mode">Glove Mode</string>
-    <string name="glove_mode_summary">Allow screen to respond to touch with gloves on</string>
-    <string name="smart_stamina_mode">Smart-Stamina Mode</string>
-    <string name="smart_stamina_summary">Increases the time range in which the clearpad driver scans if there are new inputs</string>
-    <string name="network_switcher">Network Switcher</string>
-    <string name="status">Status</string>
-    <string name="sony_modem_notification">Sony Modem Notification</string>
-    <string name="sony_modem_notification_summary">Show notification on boot</string>
-    <string name="logs">Logs</string>
-    <string name="logs_summary">/data/user_de/0/com.sonymobile.customizationselector/files/cs.log</string>
-    <string name="customization_selector">Customization Selector</string>
-    <string name="modem_switcher_activity">Modem Switcher Activity</string>
-    <string name="modem_switcher_activity_summary">Select your carrier specific modem if incorrect modem is in use</string>
-    <string name="network_switcher_service">Service</string>
-    <string name="ns_summary">If your sim is not working until you switch to lower network modes (like 3G), enable this service as it will automatically do it for you.\nIt will boot your device with 3G and switch to LTE (based on preference if LTE was enabled) after sim is in service.</string>
-    <string name="sim_slot">Sim Slot</string>
-    <string name="sim_slot_summary">Select the sim slot you want network switcher to work for.\nSelected Slot:</string>
-    <string name="ims_title">IMS Features</string>
-    <string name="ims_summary">Enables features such as IMS, VoLTE, VoWiFi or WiFi calling <b>if it worked on stock</b>.</string>
-    <string name="modem_title">Re-apply Modem</string>
-    <string name="modem_summary">With enabled IMS, the modem crashes for some carriers if the mbn is not applied at every boot. Use this option to potentially fix such issues.</string>
+    <string-array name="perf_profile_entries">
+        <item>Battery saver \u2014 Big cores 1.57 GHz, GPU 515 MHz</item>
+        <item>Balanced \u2014 Big cores 2.04 GHz, GPU 670 MHz</item>
+        <item>Performance \u2014 Big cores 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+    <string-array name="perf_profile_values">
+        <item>battery</item>
+        <item>balanced</item>
+        <item>performance</item>
+    </string-array>
+
+    <string name="touchscreen_category">Touchscreen</string>
+    <string name="glove_mode">Glove mode</string>
+    <string name="glove_mode_summary">Increase touch sensitivity when wearing gloves</string>
+    <string name="touch_power_saving">Touch power saving</string>
+    <string name="touch_power_saving_summary">Reduce touch polling rate to save battery</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC controller</string>
+    <string name="nfc_variant_auto_active">Detect automatically (active: %1$s)</string>
+    <string name="nfc_hw_nxp">NXP PN553</string>
+    <string name="nfc_hw_felica">Sony CXD224x</string>
+    <string name="nfc_reboot_title">Reboot to apply</string>
+    <string name="nfc_reboot_message">The NFC driver is chosen at boot, so this takes effect after you restart the phone.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Detect automatically</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+    <string-array name="nfc_variant_values">
+        <item>auto</item>
+        <item>nxp</item>
+        <item>felica</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Modem status</string>
+    <string name="modem_status_summary">View active carrier customization and modem configuration</string>
+    <string name="ims_title">IMS features</string>
+    <string name="ims_summary">Enable VoLTE and Wi-Fi calling when supported by your carrier</string>
+    <string name="modem_title">Re-apply modem on boot</string>
+    <string name="modem_summary">Workaround for carriers whose IMS modem configuration must be re-applied after each reboot</string>
+    <string name="sony_modem_notification">Modem boot notification</string>
+    <string name="sony_modem_notification_summary">Show Customization Selector status notification after boot</string>
+    <string name="modem_switcher_activity">Modem switcher</string>
+    <string name="modem_switcher_activity_summary">Manually choose a carrier modem configuration</string>
+    <string name="network_switcher_service">Auto network switcher</string>
+    <string name="ns_summary">Temporarily boot on 3G and switch back to LTE after registration for SIMs that fail initial LTE attach</string>
+    <string name="sim_slot">SIM slot</string>
+    <string name="sim_slot_summary">Preferred SIM slot:</string>
+    <string name="logs">Modem logs</string>
+    <string name="logs_summary">View Customization Selector diagnostic logs</string>
 </resources>
