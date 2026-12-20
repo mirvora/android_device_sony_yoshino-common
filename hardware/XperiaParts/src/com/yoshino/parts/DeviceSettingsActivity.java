@@ -25,6 +25,7 @@ public class DeviceSettingsActivity extends CollapsingToolbarBaseActivity {
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
+        setTitle(R.string.device_settings_title);
 
         if (savedInstanceState == null) {
             getSupportFragmentManager()
