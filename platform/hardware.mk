@@ -51,7 +51,8 @@ PRODUCT_PACKAGES += \
     libpower.vendor
 
 PRODUCT_PACKAGES += \
-    android.hardware.audio@6.0-impl:32 \
+    android.hardware.audio@6.0-impl.yoshino:32 \
+    android.hardware.audio@6.0-impl.stock:32 \
     android.hardware.audio.service \
     android.hardware.audio.effect@6.0-impl:32 \
     android.hardware.soundtrigger@2.2-impl:32 \
