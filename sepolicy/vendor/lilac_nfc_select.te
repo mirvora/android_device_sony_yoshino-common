@@ -1,0 +1,37 @@
+# lilac_nfc_select.te
+#
+# Based on sunplex07's unified NFC variant selector (android_device_sony_yoshino-common).
+#
+# init.lilac-nfc.sh — decides which NFC controller this handset has and loads
+# exactly one driver for it. lilac ships as one ROM for two controllers: the
+# G8441's NXP PN553 and the docomo SO-02K's Sony CXD224x + ROHM BD7602 (FeliCa).
+#
+# Scoped deliberately narrowly: it may read the NFC i2c bus, load a module from
+# /vendor, and publish which variant it picked. Nothing else.
+
+type lilac_nfc_select, domain;
+type lilac_nfc_select_exec, vendor_file_type, file_type, exec_type;
+
+init_daemon_domain(lilac_nfc_select)
+
+# It is a shell script and uses toybox/toolbox for i2cget/insmod/getprop/setprop.
+allow lilac_nfc_select vendor_shell_exec:file rx_file_perms;
+allow lilac_nfc_select vendor_toolbox_exec:file rx_file_perms;
+allow lilac_nfc_select vendor_toolbox_exec:file execute_no_trans;
+
+# Probe the NFC bus (/dev/i2c-7) for the FeliCa parts at 0x1e / 0x29.
+allow lilac_nfc_select nfc_i2c_device:chr_file rw_file_perms;
+
+# Load the one matching driver out of /vendor/lib/modules.
+allow lilac_nfc_select self:global_capability_class_set sys_module;
+allow lilac_nfc_select vendor_file:system module_load;
+allow lilac_nfc_select vendor_file:file r_file_perms;
+
+# Read /proc/modules to notice a driver already loaded before probing.
+allow lilac_nfc_select proc_modules:file r_file_perms;
+
+# The user's override (auto|nxp|felica), written by XperiaParts.
+get_prop(lilac_nfc_select, vendor_nfc_variant_prop)
+
+# Publish the result; init.lilac-nfc.rc starts the matching HAL off this.
+set_prop(lilac_nfc_select, vendor_nfc_hw_prop)

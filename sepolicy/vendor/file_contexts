@@ -149,6 +149,10 @@
 /(vendor|system/vendor)/lib(64)?/libeglc2d\.so              u:object_r:same_process_hal_file:s0
 /dev/bd7602-i2c       u:object_r:nfc_device:s0
 /dev/cxd224x-i2c      u:object_r:nfc_device:s0
+# Unified NFC variant selection for G8441 (PN553) and docomo SO-02K (CXD224x) — credit: sunplex07
+/dev/i2c-7                                                      u:object_r:nfc_i2c_device:s0
+/(vendor|system/vendor)/bin/init\.lilac-nfc\.sh                 u:object_r:lilac_nfc_select_exec:s0
+/(vendor|system/vendor)/bin/hw/android\.hardware\.nfc@1\.1-service\.cxd u:object_r:hal_nfc_default_exec:s0
 /(vendor|system/vendor)/bin/init\.lilac-cpuset\.sh              u:object_r:lilac_cpuset_exec:s0
 
 /(vendor|system/vendor)/bin/hw/android\.hardware\.lights-service\.yoshino    u:object_r:hal_light_default_exec:s0

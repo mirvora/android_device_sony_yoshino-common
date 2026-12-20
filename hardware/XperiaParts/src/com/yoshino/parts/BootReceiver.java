@@ -47,6 +47,14 @@ public class BootReceiver extends BroadcastReceiver {
             }
         }
 
+        String detected = SystemProperties.get(NFC_HW_PROP, "");
+        if (!detected.isEmpty()) {
+            String want = DeviceSettingsFragment.nfcConfigFileFor(detected);
+            if (!want.equals(SystemProperties.get(NFC_CFG_PROP, ""))) {
+                SystemProperties.set(NFC_CFG_PROP, want);
+            }
+        }
+
         if (intent != null && Intent.ACTION_LOCKED_BOOT_COMPLETED.equals(intent.getAction())) {
             return;
         }
@@ -58,13 +66,5 @@ public class BootReceiver extends BroadcastReceiver {
         boolean isSmartStaminaModeEnabled =
                 Settings.System.getInt(context.getContentResolver(), SMART_STAMINA_MODE, 0) == 1;
         SystemProperties.set(SMART_STAMINA_PROP, isSmartStaminaModeEnabled ? "1" : "0");
-
-        String detected = SystemProperties.get(NFC_HW_PROP, "");
-        if (!detected.isEmpty()) {
-            String want = DeviceSettingsFragment.nfcConfigFileFor(detected);
-            if (!want.equals(SystemProperties.get(NFC_CFG_PROP, ""))) {
-                SystemProperties.set(NFC_CFG_PROP, want);
-            }
-        }
     }
 }

@@ -284,6 +284,8 @@ firmware_directories /vendor/firmware_mnt/image/
 
 # NFC
 /dev/pn553                 0660    nfc         nfc
+/dev/cxd224x-i2c           0660    nfc         nfc
+/dev/bd7602-i2c            0660    nfc         nfc
 
 # LED
 /sys/devices/soc/800f000.qcom,spmi/spmi-0/spmi0-03/800f000.qcom,spmi:qcom,pmi8998@3:qcom,leds@d000/leds/led:* max_brightness 0664 system system

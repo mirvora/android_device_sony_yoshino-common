@@ -1,0 +1,15 @@
+# hal_nfc_default.te
+#
+# Based on sunplex07's unified NFC variant selector (android_device_sony_yoshino-common).
+#
+# Sony's CXD224x/FeliCa HAL (android.hardware.nfc@1.1-service.cxd, for the docomo
+# SO-02K) runs in this domain, the same as AOSP's NXP HAL. It needs read access
+# to its firmware images and CXD224x tuning configs in /vendor.
+
+# /vendor/firmware/cxd224x_firmware_ES1.{0,1}.bin
+allow hal_nfc_default vendor_firmware_file:dir search;
+allow hal_nfc_default vendor_firmware_file:file r_file_perms;
+
+# /vendor/etc/libnfc-cxd*.conf, /vendor/etc/nfc_settings.conf
+allow hal_nfc_default vendor_configs_file:dir search;
+allow hal_nfc_default vendor_configs_file:file r_file_perms;

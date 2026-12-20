@@ -6,3 +6,5 @@ type ramdump_block_device, dev_type;
 type tad_block_device, dev_type;
 type audio_hweffect_device, dev_type;
 type lensctrl_device, dev_type;
+# /dev/i2c-7 (c1b5000.i2c, BLSP2 QUP1) — NFC bus (credit: sunplex07)
+type nfc_i2c_device, dev_type;
