@@ -5,11 +5,15 @@
     <string name="debug_button_txt">Restore initial modem and state</string>
     <string name="debug_current_modem_txt">Current modem</string>
     <string name="debug_initial_modem_txt">Initial modem</string>
-    <string name="debug_select_modem_restart_txt">"Please select modem. When you're done, the device will restart."</string>
+    <string name="debug_select_modem_restart_txt">"Please select a modem configuration to apply."</string>
     <string name="debug_single_modem_fs_txt">No modems found on the device.</string>
     <string name="debug_swap_modem_txt">Switch modem</string>
     <string name="debug_verify_text">Do you want to apply %1$s?</string>
     <string name="modem_selection_failed">Unable to schedule the modem configuration change.</string>
+    <string name="modem_hot_applying">Applying carrier modem configuration\u2026</string>
+    <string name="modem_hot_applied">Carrier modem configuration applied.</string>
+    <string name="modem_hot_apply_call_active">Cannot switch modem during an active call.</string>
+    <string name="modem_hot_apply_failed_reboot">Could not apply modem configuration live. Restarting device to complete.</string>
     <string name="debug_verify_title">Verify modem selection</string>
     <string name="reboot_reason">CustomizationSelector will reboot device to apply new configuration</string>
     <string name="reboot_reason_modem_debug">Debugmenu - CustomizationSelector will reboot device to apply new modem</string>

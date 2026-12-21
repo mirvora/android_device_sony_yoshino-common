@@ -61,9 +61,34 @@ public class Configurator {
         return status;
     }
 
+    public static String getActiveConfigId() {
+        try {
+            byte[] data = MiscTA.read(TA_AC_VERSION);
+            if (data != null) {
+                String value = new String(data, StandardCharsets.UTF_8);
+                int terminator = value.indexOf('\0');
+                if (terminator >= 0) {
+                    value = value.substring(0, terminator);
+                }
+                value = value.trim();
+                if (!value.isEmpty()) {
+                    return value;
+                }
+            }
+        } catch (Exception e) {
+            CSLog.w(TAG, "Unable to read active config ID from MiscTA, falling back to property");
+        }
+        return SystemProperties.get(PROP_TA_AC_VERSION, "");
+    }
+
     private String evaluateCarrierConfigId(String ID) {
         CSLog.d(TAG, "config_id = " + ID);
-        return (ID == null || ID.equals(SystemProperties.get(PROP_TA_AC_VERSION, null))) ? null : ID;
+        String activeId = getActiveConfigId();
+        return (ID == null || ID.equals(activeId)) ? null : ID;
+    }
+
+    public String getPendingModem() {
+        return mModem;
     }
 
     private String evaluateModem(String modem) {
@@ -116,6 +141,13 @@ public class Configurator {
                 .apply();
 
         CSLog.d(TAG, "saveConfigKey - key saved: " + createCurrentConfigurationKey);
+    }
+
+    public void clearConfigurationKey() {
+        getTargetContext().getSharedPreferences(PREF_PKG, Context.MODE_PRIVATE).edit()
+                .remove(OLD_CONFIG_KEY)
+                .apply();
+        CSLog.d(TAG, "clearConfigurationKey - cleared saved config key for retry");
     }
 
     public void set() {

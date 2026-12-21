@@ -212,6 +212,10 @@ public class ModemSwitcher {
         return setModemConfiguration(modemConfig, true);
     }
 
+    public synchronized void resetConfigurationSet() {
+        mConfigurationSet = false;
+    }
+
     private synchronized boolean setModemConfiguration(String modemConfig, boolean allowReapply) {
         if (mConfigurationSet) {
             CSLog.e(TAG, "A configuration has already been set, phone needs to reboot");
@@ -272,20 +276,22 @@ public class ModemSwitcher {
         return terminator >= 0 ? current.substring(0, terminator) : current;
     }
 
-    public static void reApplyModem(Context ctx) {
+    public static boolean reApplyModem(Context ctx) {
         if (Settings.System.getInt(ctx.getContentResolver(), "cs_re_apply_modem", 0) == 0) {
             CSLog.d(TAG, "reApplyModem: Preference false. Returning ...");
-            return;
+            return false;
         }
         try {
             String modem = getCurrentModemConfig();
             if (new ModemSwitcher().applyModemConfiguration(modem)) {
                 ctx.getSharedPreferences(Configurator.PREF_PKG, Context.MODE_PRIVATE).edit()
                         .putString(ModemConfiguration.SAVED_MODEM_CONFIG, modem).apply();
+                return true;
             }
         } catch (IOException e) {
             CSLog.e(TAG, "Unable to read current modem for reapply", e);
         }
+        return false;
     }
 
     public static synchronized void revertReApplyModem() {

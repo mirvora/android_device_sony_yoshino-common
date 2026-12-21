@@ -32,3 +32,6 @@ get_prop(radio, vendor_semc_version_cust_active_prop)
 
 # persist.sys.sim_config_ids
 set_prop(radio, semc_sim_prop)
+
+# Zero-reboot modem hot-apply trigger
+set_prop(radio, somc_modem_hot_apply_prop)

@@ -12,6 +12,7 @@ import android.content.IntentFilter;
 import android.content.pm.PackageManager;
 import android.os.Bundle;
 import android.os.PowerManager;
+import android.text.TextUtils;
 import android.util.Log;
 
 import static android.view.WindowManager.LayoutParams.FLAG_DISMISS_KEYGUARD;
@@ -54,10 +55,27 @@ public class CustomizationSelectorActivity extends Activity implements OnClickLi
 
     @Override
     public void onClick(DialogInterface dialogInterface, int i) {
-        CSLog.d(TAG, "onClick - Reboot");
+        CSLog.d(TAG, "onClick - Applying configuration");
         disableActivity();
+        String pendingModem = mConfigurator.getPendingModem();
         mConfigurator.set();
         mConfigurator.saveConfigurationKey();
+        if (ModemHotApplier.canHotApply(this)) {
+            if (TextUtils.isEmpty(pendingModem)) {
+                EventReceiver.notifyStatus(this);
+                finish();
+                return;
+            }
+            ModemHotApplier.applyAsync(this, pendingModem, success -> {
+                if (success) {
+                    finish();
+                } else {
+                    Log.i(getString(R.string.app_name), getString(R.string.customization_restart_desc_txt));
+                    getSystemService(PowerManager.class).reboot(getString(R.string.reboot_reason));
+                }
+            });
+            return;
+        }
         Log.i(getString(R.string.app_name), getString(R.string.customization_restart_desc_txt));
         (getSystemService(PowerManager.class)).reboot(getString(R.string.reboot_reason));
     }

@@ -7,6 +7,7 @@ import android.content.Intent;
 import android.content.pm.PackageManager;
 import android.os.UserManager;
 import android.provider.Settings.Secure;
+import android.text.TextUtils;
 
 public class CustomizationSelectorService extends IntentService {
 
@@ -31,8 +32,31 @@ public class CustomizationSelectorService extends IntentService {
                     }
                 }
 
+                if (ModemHotApplier.isApplying()) {
+                    CSLog.d(TAG, "Modem hot-apply already in progress, skipping evaluation.");
+                    return;
+                }
+
                 Configurator configurator = new Configurator(context, CommonUtil.getCarrierBundle(context));
                 if (configurator.isNewConfigurationNeeded()) {
+                    if (isUserSetupComplete(context) && ModemHotApplier.canHotApply(context)) {
+                        String pendingModem = configurator.getPendingModem();
+                        configurator.set();
+                        configurator.saveConfigurationKey();
+                        if (TextUtils.isEmpty(pendingModem)) {
+                            CSLog.i(TAG, "Updated carrier config ID without modem reload.");
+                            EventReceiver.notifyStatus(context);
+                            return;
+                        }
+                        CSLog.i(TAG, "Applying new carrier modem live without reboot: " + pendingModem);
+                        if (ModemHotApplier.applySync(context, pendingModem)) {
+                            CSLog.i(TAG, "Carrier modem hot-applied successfully.");
+                            return;
+                        }
+                        CSLog.w(TAG, "Hot modem apply failed; falling back to reboot dialog.");
+                        configurator.clearConfigurationKey();
+                    }
+
                     context.getPackageManager().setComponentEnabledSetting(new ComponentName(context, CustomizationSelectorActivity.class),
                             PackageManager.COMPONENT_ENABLED_STATE_ENABLED, PackageManager.COMPONENT_ENABLED_STATE_ENABLED);
 

@@ -1,0 +1,299 @@
+package com.sonymobile.customizationselector;
+
+import android.content.BroadcastReceiver;
+import android.content.Context;
+import android.content.Intent;
+import android.content.IntentFilter;
+import android.net.ConnectivityManager;
+import android.net.wifi.WifiManager;
+import android.os.Handler;
+import android.os.Looper;
+import android.os.SystemClock;
+import android.os.SystemProperties;
+import android.provider.Settings;
+import android.telephony.TelephonyManager;
+import android.text.TextUtils;
+
+import java.io.IOException;
+import java.util.concurrent.CountDownLatch;
+import java.util.concurrent.ExecutorService;
+import java.util.concurrent.Executors;
+import java.util.concurrent.TimeUnit;
+import java.util.concurrent.atomic.AtomicBoolean;
+
+/**
+ * Applies a queued Sony modem configuration live without rebooting Android.
+ *
+ * Coordinates Wi-Fi (icnss WLAN PD hosted inside MPSS) and Aeroplane Mode
+ * pre-detach around the init-driven modem_switcher state machine, and always
+ * restores connectivity state even if an error occurs.
+ */
+public final class ModemHotApplier {
+
+    private static final String TAG = "ModemHotApplier";
+
+    private static final String PROP_BOOT_COMPLETED = "sys.boot_completed";
+    private static final String PROP_HOT_APPLY = "sys.somc.modem.hot_apply";
+    private static final String STATE_IDLE = "idle";
+    private static final String STATE_APPLY = "apply";
+    private static final String STATE_DONE = "done";
+
+    private static final long WIFI_DISABLE_TIMEOUT_MS = 3000;
+    private static final long PRE_DETACH_DELAY_MS = 1000;
+    private static final long INIT_HOT_APPLY_TIMEOUT_MS = 15000;
+    private static final long INIT_POLL_INTERVAL_MS = 100;
+    private static final long MODEM_BOOT_SETTLE_MS = 1800;
+    private static final long WLAN_FW_MIN_SETTLE_MS = 3000;
+    private static final long WLAN_RESTART_CALLBACK_TIMEOUT_MS = 4500;
+
+    private static final AtomicBoolean sApplying = new AtomicBoolean(false);
+
+    public interface Callback {
+        void onComplete(boolean success);
+    }
+
+    private ModemHotApplier() {
+    }
+
+    public static boolean isApplying() {
+        return sApplying.get();
+    }
+
+    public static boolean isCallActive(Context context) {
+        TelephonyManager tm = context.getSystemService(TelephonyManager.class);
+        return tm != null && tm.getCallState() != TelephonyManager.CALL_STATE_IDLE;
+    }
+
+    public static boolean canHotApply(Context context) {
+        return "1".equals(SystemProperties.get(PROP_BOOT_COMPLETED, "0"))
+                && !isCallActive(context);
+    }
+
+    public static void applyAsync(Context context, String expectedModemPath, Callback callback) {
+        final Context appContext = context.getApplicationContext();
+        final Handler mainHandler = new Handler(Looper.getMainLooper());
+        new Thread(() -> {
+            boolean result = applySync(appContext, expectedModemPath);
+            if (callback != null) {
+                mainHandler.post(() -> callback.onComplete(result));
+            }
+        }, "ModemHotApplier").start();
+    }
+
+    /**
+     * Synchronously hot-applies the modem configuration queued in MiscTA.
+     * Must not be called on the main thread.
+     *
+     * @param context           application or service context
+     * @param expectedModemPath optional full path expected in modem_switcher_status
+     * @return true if modem_switcher succeeded and the modem was restarted cleanly
+     */
+    public static boolean applySync(Context context, String expectedModemPath) {
+        if (!"1".equals(SystemProperties.get(PROP_BOOT_COMPLETED, "0"))) {
+            CSLog.w(TAG, "System boot not complete; cannot hot-apply modem");
+            return false;
+        }
+        if (isCallActive(context)) {
+            CSLog.w(TAG, "Active voice call detected; deferring modem hot-apply");
+            return false;
+        }
+        if (!sApplying.compareAndSet(false, true)) {
+            CSLog.w(TAG, "Modem hot-apply already in progress");
+            return false;
+        }
+
+        final Context appContext = context.getApplicationContext();
+        final WifiManager wifiManager = appContext.getSystemService(WifiManager.class);
+        final ConnectivityManager connectivityManager =
+                appContext.getSystemService(ConnectivityManager.class);
+
+        final boolean wifiWasEnabled = wifiManager != null && wifiManager.isWifiEnabled();
+        final boolean wasAirplaneMode = Settings.Global.getInt(
+                appContext.getContentResolver(), Settings.Global.AIRPLANE_MODE_ON, 0) != 0;
+
+        boolean airplaneModeToggled = false;
+        boolean success = false;
+        long doneElapsedMs = 0;
+
+        ExecutorService callbackExecutor = null;
+        WifiManager.SubsystemRestartTrackingCallback restartCallback = null;
+        final CountDownLatch wlanRestartedLatch = new CountDownLatch(1);
+
+        try {
+            CSLog.i(TAG, "Starting zero-reboot hot modem apply (wifiWasEnabled=" + wifiWasEnabled
+                    + ", wasAirplaneMode=" + wasAirplaneMode + ")");
+
+            if (wifiWasEnabled) {
+                disableWifiAndWait(appContext, wifiManager);
+                callbackExecutor = Executors.newSingleThreadExecutor();
+                restartCallback = new WifiManager.SubsystemRestartTrackingCallback() {
+                    @Override
+                    public void onSubsystemRestarting() {
+                        CSLog.d(TAG, "WLAN subsystem restarting");
+                    }
+
+                    @Override
+                    public void onSubsystemRestarted() {
+                        CSLog.d(TAG, "WLAN subsystem restarted");
+                        wlanRestartedLatch.countDown();
+                    }
+                };
+                try {
+                    wifiManager.registerSubsystemRestartTrackingCallback(
+                            callbackExecutor, restartCallback);
+                } catch (Exception e) {
+                    CSLog.w(TAG, "Unable to register WLAN subsystem restart callback: " + e);
+                    restartCallback = null;
+                }
+            }
+
+            if (!wasAirplaneMode && connectivityManager != null) {
+                connectivityManager.setAirplaneMode(true);
+                airplaneModeToggled = true;
+                sleepUninterruptibly(PRE_DETACH_DELAY_MS);
+            }
+
+            SystemProperties.set(PROP_HOT_APPLY, STATE_APPLY);
+            if (!waitForInitDone()) {
+                CSLog.e(TAG, "Timed out waiting for init modem hot-apply completion (state="
+                        + SystemProperties.get(PROP_HOT_APPLY, "") + ")");
+                return false;
+            }
+            doneElapsedMs = SystemClock.elapsedRealtime();
+            SystemProperties.set(PROP_HOT_APPLY, STATE_IDLE);
+
+            success = verifyModemApplied(expectedModemPath);
+            CSLog.i(TAG, "Init hot-apply completed; verification=" + success);
+
+            // Allow pil-q6v5-mss to bring the modem subsystem ONLINE before disabling Aeroplane Mode.
+            sleepUninterruptibly(MODEM_BOOT_SETTLE_MS);
+            return success;
+        } catch (Exception e) {
+            CSLog.e(TAG, "Exception during hot modem apply", e);
+            return false;
+        } finally {
+            try {
+                if (airplaneModeToggled && connectivityManager != null) {
+                    connectivityManager.setAirplaneMode(false);
+                }
+            } catch (Exception e) {
+                CSLog.e(TAG, "Failed to restore Aeroplane Mode state", e);
+            }
+
+            if (wifiWasEnabled && wifiManager != null) {
+                try {
+                    if (restartCallback != null && doneElapsedMs > 0) {
+                        wlanRestartedLatch.await(
+                                WLAN_RESTART_CALLBACK_TIMEOUT_MS, TimeUnit.MILLISECONDS);
+                    }
+                    if (doneElapsedMs > 0) {
+                        long elapsed = SystemClock.elapsedRealtime() - doneElapsedMs;
+                        long remaining = WLAN_FW_MIN_SETTLE_MS - elapsed;
+                        if (remaining > 0) {
+                            sleepUninterruptibly(remaining);
+                        }
+                    }
+                    wifiManager.setWifiEnabled(true);
+                } catch (Exception e) {
+                    CSLog.e(TAG, "Failed to restore Wi-Fi state", e);
+                } finally {
+                    if (restartCallback != null) {
+                        try {
+                            wifiManager.unregisterSubsystemRestartTrackingCallback(restartCallback);
+                        } catch (Exception ignored) {
+                        }
+                    }
+                    if (callbackExecutor != null) {
+                        callbackExecutor.shutdownNow();
+                    }
+                }
+            }
+
+            sApplying.set(false);
+            if (success) {
+                try {
+                    EventReceiver.notifyStatus(appContext);
+                } catch (Exception e) {
+                    CSLog.w(TAG, "Failed to update status notification: " + e);
+                }
+            }
+        }
+    }
+
+    private static void disableWifiAndWait(Context context, WifiManager wifiManager) {
+        final CountDownLatch disabledLatch = new CountDownLatch(1);
+        BroadcastReceiver receiver = new BroadcastReceiver() {
+            @Override
+            public void onReceive(Context ctx, Intent intent) {
+                int state = intent.getIntExtra(
+                        WifiManager.EXTRA_WIFI_STATE, WifiManager.WIFI_STATE_UNKNOWN);
+                if (state == WifiManager.WIFI_STATE_DISABLED) {
+                    disabledLatch.countDown();
+                }
+            }
+        };
+        context.registerReceiver(receiver,
+                new IntentFilter(WifiManager.WIFI_STATE_CHANGED_ACTION),
+                Context.RECEIVER_NOT_EXPORTED);
+        try {
+            wifiManager.setWifiEnabled(false);
+            if (wifiManager.getWifiState() != WifiManager.WIFI_STATE_DISABLED) {
+                disabledLatch.await(WIFI_DISABLE_TIMEOUT_MS, TimeUnit.MILLISECONDS);
+            }
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        } finally {
+            try {
+                context.unregisterReceiver(receiver);
+            } catch (Exception ignored) {
+            }
+        }
+    }
+
+    private static boolean waitForInitDone() {
+        long deadline = SystemClock.elapsedRealtime() + INIT_HOT_APPLY_TIMEOUT_MS;
+        while (SystemClock.elapsedRealtime() < deadline) {
+            if (STATE_DONE.equals(SystemProperties.get(PROP_HOT_APPLY, ""))) {
+                return true;
+            }
+            sleepUninterruptibly(INIT_POLL_INTERVAL_MS);
+        }
+        return STATE_DONE.equals(SystemProperties.get(PROP_HOT_APPLY, ""));
+    }
+
+    private static boolean verifyModemApplied(String expectedModemPath) {
+        ModemSwitcher switcher = new ModemSwitcher();
+        if (!switcher.isModemStatusSuccess()) {
+            CSLog.e(TAG, "modem_switcher_status did not report success");
+            return false;
+        }
+        if (TextUtils.isEmpty(expectedModemPath)) {
+            return true;
+        }
+        try {
+            String current = ModemSwitcher.getCurrentModemConfig();
+            boolean matches = expectedModemPath.equalsIgnoreCase(current);
+            CSLog.d(TAG, "verifyModemApplied: expected=" + expectedModemPath + ", current=" + current);
+            return matches;
+        } catch (IOException e) {
+            CSLog.e(TAG, "Unable to read current modem after hot-apply", e);
+            return false;
+        }
+    }
+
+    private static void sleepUninterruptibly(long millis) {
+        long end = SystemClock.elapsedRealtime() + millis;
+        while (true) {
+            long remaining = end - SystemClock.elapsedRealtime();
+            if (remaining <= 0) {
+                return;
+            }
+            try {
+                Thread.sleep(remaining);
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return;
+            }
+        }
+    }
+}

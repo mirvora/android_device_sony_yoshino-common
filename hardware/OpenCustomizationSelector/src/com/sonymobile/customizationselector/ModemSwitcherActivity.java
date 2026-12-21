@@ -1,6 +1,7 @@
 package com.sonymobile.customizationselector;
 
 import android.app.Activity;
+import android.app.AlertDialog;
 import android.app.AlertDialog.Builder;
 import android.content.Context;
 import android.content.SharedPreferences;
@@ -33,8 +34,37 @@ public class ModemSwitcherActivity extends Activity {
     private SharedPreferences mPreference;
 
     private void applyModem(String modem) {
-        if (mModemSwitcher.applyModemConfiguration(ModemSwitcher.MODEM_FS_PATH + modem)) {
-            getSystemService(PowerManager.class).reboot(getString(R.string.reboot_reason_modem_debug));
+        if (ModemHotApplier.isCallActive(this)) {
+            Toast.makeText(this, R.string.modem_hot_apply_call_active, Toast.LENGTH_LONG).show();
+            return;
+        }
+        String fullPath = ModemSwitcher.MODEM_FS_PATH + modem;
+        if (mModemSwitcher.applyModemConfiguration(fullPath)) {
+            if (!ModemHotApplier.canHotApply(this)) {
+                getSystemService(PowerManager.class).reboot(getString(R.string.reboot_reason_modem_debug));
+                return;
+            }
+            AlertDialog progressDialog = new Builder(this, R.style.AppDialog)
+                    .setMessage(R.string.modem_hot_applying)
+                    .setCancelable(false)
+                    .create();
+            progressDialog.show();
+            ModemHotApplier.applyAsync(this, fullPath, success -> {
+                if (!isFinishing() && !isDestroyed() && progressDialog.isShowing()) {
+                    progressDialog.dismiss();
+                }
+                if (success) {
+                    mModemSwitcher.resetConfigurationSet();
+                    TextView currentModemView = findViewById(R.id.current_modem);
+                    if (currentModemView != null) {
+                        currentModemView.setText(modem);
+                    }
+                    Toast.makeText(this, R.string.modem_hot_applied, Toast.LENGTH_SHORT).show();
+                } else {
+                    Toast.makeText(this, R.string.modem_hot_apply_failed_reboot, Toast.LENGTH_LONG).show();
+                    getSystemService(PowerManager.class).reboot(getString(R.string.reboot_reason_modem_debug));
+                }
+            });
         } else {
             Toast.makeText(this, R.string.modem_selection_failed, Toast.LENGTH_LONG).show();
         }

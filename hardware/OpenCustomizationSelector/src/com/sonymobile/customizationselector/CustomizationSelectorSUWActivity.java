@@ -11,6 +11,7 @@ import android.os.Handler;
 import android.os.Message;
 import android.os.PowerManager;
 import android.telephony.TelephonyManager;
+import android.text.TextUtils;
 import android.util.Log;
 
 import java.lang.ref.WeakReference;
@@ -119,24 +120,31 @@ public class CustomizationSelectorSUWActivity extends Activity {
     }
 
     public void handleConfiguration() {
-        int msg;
-        boolean rebootRequired = false;
-
         StateHandler.getStateHandler(this).removeCallbacksAndMessages(null);
         Configurator configurator = new Configurator(getApplicationContext(), CommonUtil.getCarrierBundle(this));
         if (configurator.isNewConfigurationNeeded()) {
+            String pendingModem = configurator.getPendingModem();
             configurator.set();
-            msg = MSG_REBOOT;
+            configurator.saveConfigurationKey();
+            if (ModemHotApplier.canHotApply(this)) {
+                if (TextUtils.isEmpty(pendingModem)) {
+                    CSLog.d(TAG, "handleConfiguration - config ID updated live, continuing SUW");
+                    StateHandler.getStateHandler(this).sendEmptyMessage(MSG_CONTINUE);
+                    return;
+                }
+                CSLog.d(TAG, "handleConfiguration - hot-applying modem during SUW: " + pendingModem);
+                ModemHotApplier.applyAsync(this, pendingModem, success ->
+                        StateHandler.getStateHandler(this).sendEmptyMessage(
+                                success ? MSG_CONTINUE : MSG_REBOOT));
+                return;
+            }
+            CSLog.d(TAG, "handleConfiguration - reboot required");
+            StateHandler.getStateHandler(this).sendEmptyMessage(MSG_REBOOT);
         } else {
-            msg = MSG_CONTINUE;
+            configurator.saveConfigurationKey();
+            CSLog.d(TAG, "handleConfiguration - no new configuration");
+            StateHandler.getStateHandler(this).sendEmptyMessage(MSG_CONTINUE);
         }
-
-        configurator.saveConfigurationKey();
-        if (msg == MSG_REBOOT) {
-            rebootRequired = true;
-        }
-        CSLog.d(TAG, "handleConfiguration - reboot? " + rebootRequired);
-        StateHandler.getStateHandler(this).sendEmptyMessage(msg);
     }
 
     public boolean isSimWorking() {

@@ -191,10 +191,10 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
                     });
                 } else {
                     builder.setTitle("Enable IMS features?");
-                    builder.setMessage("This will allow you to use the provided carrier specific "
-                            + "features such as VoLTE, VoWiFi and Wi-Fi calling when supported by "
-                            + "your carrier.\n\nYour device will prompt reboot if it finds a carrier "
-                            + "specific modem.");
+                    builder.setMessage("This allows your device to use carrier-specific "
+                            + "features such as VoLTE and Wi-Fi calling when supported by "
+                            + "your carrier.\n\nIf a matching carrier modem configuration is "
+                            + "found, it will be applied automatically without restarting.");
                     builder.setPositiveButton("Enable", (dialogInterface, i) -> {
                         dialogInterface.dismiss();
                         Settings.System.putInt(context.getContentResolver(), CS_IMS, 1);
@@ -216,19 +216,9 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
                     Settings.System.getInt(context.getContentResolver(), CS_RE_APPLY_MODEM, 0) == 1);
             modemPref.setOnPreferenceChangeListener((preference, newValue) -> {
                 boolean enable = (boolean) newValue;
-                AlertDialog.Builder builder = new AlertDialog.Builder(preference.getContext());
-                builder.setCancelable(false);
-                builder.setTitle("Reboot required");
-                builder.setMessage("A reboot is required to " + (enable ? "enable" : "disable")
-                        + " this feature. Are you sure you want to reboot?");
-                builder.setPositiveButton("Reboot", (dialogInterface, i) -> {
-                    dialogInterface.dismiss();
-                    Settings.System.putInt(context.getContentResolver(), CS_RE_APPLY_MODEM, enable ? 1 : 0);
-                    modemPref.setChecked(enable);
-                    sendBroadcast(preference.getContext(), 1);
-                });
-                builder.setNegativeButton("Cancel", (dialogInterface, i) -> dialogInterface.dismiss());
-                builder.create().show();
+                Settings.System.putInt(context.getContentResolver(), CS_RE_APPLY_MODEM, enable ? 1 : 0);
+                modemPref.setChecked(enable);
+                sendBroadcast(preference.getContext(), 1);
                 return false;
             });
         }

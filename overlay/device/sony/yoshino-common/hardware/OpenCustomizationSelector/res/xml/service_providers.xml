@@ -166,6 +166,10 @@
         <mnc>20</mnc>
         <gid1>0310</gid1>
     </service_provider_sim_config>
+    <service_provider_sim_config sim_config_id="S21.6">
+        <mcc>234</mcc>
+        <mnc>20</mnc>
+    </service_provider_sim_config>
     <service_provider_sim_config sim_config_id="S22.1">
         <mcc>234</mcc>
         <mnc>30</mnc>

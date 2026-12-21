@@ -51,6 +51,10 @@ public class EventReceiver extends BroadcastReceiver {
 
         String action = intent.getAction();
         if ("android.telephony.action.CARRIER_CONFIG_CHANGED".equals(action)) {
+            if (ModemHotApplier.isApplying()) {
+                CSLog.d(TAG, "Carrier config changed ignored while modem hot-apply is in progress");
+                return;
+            }
             CSLog.d(TAG, "Carrier config changed received");
 
             if (CommonUtil.isDefaultDataSlot(context, getSubId(context, intent))) {
@@ -68,10 +72,17 @@ public class EventReceiver extends BroadcastReceiver {
         }
     }
 
-    private void notifyStatus(Context context) {
+    public static void notifyStatus(Context context) {
         String[] status = readModemFile();
+        String activeCustId = Configurator.getActiveConfigId();
+        if (activeCustId == null || activeCustId.isEmpty()) {
+            activeCustId = SystemProperties.get(Configurator.PROP_TA_AC_VERSION, "N/A");
+        }
 
         NotificationManager manager = context.getSystemService(NotificationManager.class);
+        if (manager == null) {
+            return;
+        }
         createChannel(manager);
 
         if (Settings.System.getInt(context.getContentResolver(), "cs_notification", 1) == 1) {
@@ -84,7 +95,7 @@ public class EventReceiver extends BroadcastReceiver {
                     .setSound(null)
                     .setStyle(new NotificationCompat.BigTextStyle()
                             .bigText("Status: " + status[0] + "\nConfig: " + status[1] +
-                                    "\nCust ID: " + SystemProperties.get(Configurator.PROP_TA_AC_VERSION, "N/A")))
+                                    "\nCust ID: " + activeCustId))
                     .setColorized(true)
                     .addAction(R.drawable.ic_baseline_sim_card_24, "Disable Notification",
                             PendingIntent.getBroadcast(context, 1, new Intent(context, NotificationReceiver.class), PendingIntent.FLAG_UPDATE_CURRENT | PendingIntent.FLAG_MUTABLE))
@@ -92,7 +103,7 @@ public class EventReceiver extends BroadcastReceiver {
         }
     }
 
-    private void createChannel(NotificationManager manager) {
+    private static void createChannel(NotificationManager manager) {
         NotificationChannel channel = new NotificationChannel(CHANNEL_ID, CHANNEL_ID, NotificationManager.IMPORTANCE_HIGH);
         channel.setLightColor(Color.WHITE);
         channel.setSound(null, null);
@@ -101,7 +112,7 @@ public class EventReceiver extends BroadcastReceiver {
         manager.createNotificationChannel(channel);
     }
 
-    private String[] readModemFile() {
+    private static String[] readModemFile() {
         String[] stat = {"N/A", "N/A"};
         try {
             File file = new File("/cache/modem/modem_switcher_status");
