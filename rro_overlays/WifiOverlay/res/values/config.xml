@@ -77,4 +77,14 @@
 
     <!-- Indicate the driver support NL80211_REG_CHANGED event. -->
     <bool translatable="false" name="config_wifiDriverSupportedNl80211RegChangedEvent">true</bool>
+
+    <!-- Allow updating Wi-Fi regulatory country code from AP scan results when cellular MCC is absent -->
+    <bool translatable="false" name="config_wifiUpdateCountryCodeFromScanResultGeneric">true</bool>
+
+    <!-- Allow dynamic regulatory country code updates whilst STA or SoftAP is active -->
+    <bool translatable="false" name="config_wifiStaDynamicCountryCodeUpdateSupported">true</bool>
+    <bool translatable="false" name="config_wifiSoftApDynamicCountryCodeUpdateSupported">true</bool>
+
+    <!-- Allow indoor 5 GHz channels (e.g. ETSI ch 36-48) for peer networks -->
+    <bool translatable="false" name="config_wifiEnableStaIndoorChannelForPeerNetwork">true</bool>
 </resources>
