@@ -37,8 +37,8 @@ public final class SimTrayObserver extends UEventObserver {
             observer.startObserving(UEVENT_MATCH);
             sInstance = observer;
             CSLog.i(TAG, "Started observing sim_detect uevents");
-        } catch (Throwable t) {
-            CSLog.e(TAG, "Failed to start sim_detect UEventObserver", t);
+        } catch (Exception e) {
+            CSLog.e(TAG, "Failed to start sim_detect UEventObserver", e);
         }
     }
 
