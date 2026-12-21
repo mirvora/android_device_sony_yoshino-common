@@ -1,16 +1,18 @@
 // SPDX-License-Identifier: Apache-2.0
 
-// Build stock AOSP audio@6.0-impl under a distinct soname so our thin
-// HIDL passthrough wrapper can delegate to it without copying AOSP sources.
+// Build stock AOSP audio@6.0-impl under a non-HIDL-prefixed soname so
+// PassthroughServiceManager::openLibs() (which scans /vendor/lib/hw/ for
+// "android.hardware.audio@6.0-impl*.so") never loads it directly and only
+// our thin wrapper delegates to it via dlopen().
 cc_library_shared {
-    name: "android.hardware.audio@6.0-impl.stock",
+    name: "libaudio_6_0_impl_stock",
     defaults: ["android.hardware.audio@6.0-impl_default"],
     compile_multilib: "32",
 }
 
 // Thin HIDL wrapper installed as /vendor/lib/hw/android.hardware.audio@6.0-impl.yoshino.so
-// and exposed at /vendor/lib/hw/android.hardware.audio@6.0-impl.so via symlink
-// (avoiding a symbols/ dupbuild collision with upstream android.hardware.audio@6.0-impl).
+// (the sole android.hardware.audio@6.0-impl*.so in /vendor/lib/hw/, avoiding both
+// symbols/ dupbuild collisions with upstream and PassthroughServiceManager races).
 // Guards StreamIn::setMicrophoneDirection and setMicrophoneFieldDimension
 // against stock Sony Pie (API 28) audio.primary.msm8998.so whose legacy
 // struct audio_stream_in ends at offset 0x5c (before those Q+ fields).
@@ -31,18 +33,10 @@ cc_library_shared {
         "libutils",
     ],
     required: [
-        "android.hardware.audio@6.0-impl.stock",
-        "android.hardware.audio@6.0-impl.yoshino_symlink",
+        "libaudio_6_0_impl_stock",
     ],
     cflags: [
         "-Wall",
         "-Werror",
     ],
-}
-
-install_symlink {
-    name: "android.hardware.audio@6.0-impl.yoshino_symlink",
-    vendor: true,
-    installed_location: "lib/hw/android.hardware.audio@6.0-impl.so",
-    symlink_target: "android.hardware.audio@6.0-impl.yoshino.so",
 }

@@ -52,8 +52,7 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     android.hardware.audio@6.0-impl.yoshino:32 \
-    android.hardware.audio@6.0-impl.yoshino_symlink \
-    android.hardware.audio@6.0-impl.stock:32 \
+    libaudio_6_0_impl_stock:32 \
     android.hardware.audio.service \
     android.hardware.audio.effect@6.0-impl:32 \
     android.hardware.soundtrigger@2.2-impl:32 \

@@ -45,10 +45,10 @@ using ::android::hardware::audio::V6_0::Result;
 
 #ifdef __LP64__
 constexpr const char* kStockAudioImplPath =
-        "/vendor/lib64/hw/android.hardware.audio@6.0-impl.stock.so";
+        "/vendor/lib64/hw/libaudio_6_0_impl_stock.so";
 #else
 constexpr const char* kStockAudioImplPath =
-        "/vendor/lib/hw/android.hardware.audio@6.0-impl.stock.so";
+        "/vendor/lib/hw/libaudio_6_0_impl_stock.so";
 #endif
 
 /*
@@ -461,5 +461,7 @@ extern "C" IDevicesFactory* HIDL_FETCH_IDevicesFactory(const char* name) {
     if (raw == nullptr) {
         return nullptr;
     }
+    ALOGI("Loaded Yoshino audio@6.0 wrapper over %s (instance=%s)",
+          kStockAudioImplPath, name ? name : "<null>");
     return new YoshinoDevicesFactory(sp<IDevicesFactory>(raw));
 }
