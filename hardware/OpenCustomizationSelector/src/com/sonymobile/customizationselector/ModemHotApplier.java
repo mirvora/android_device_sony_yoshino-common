@@ -33,7 +33,8 @@ public final class ModemHotApplier {
     private static final String TAG = "ModemHotApplier";
 
     private static final String PROP_BOOT_COMPLETED = "sys.boot_completed";
-    private static final String PROP_HOT_APPLY = "vendor.somc.modem.hot_apply";
+    private static final String PROP_HOT_APPLY_REQ = "sys.somc.modem.hot_apply_req";
+    private static final String PROP_HOT_APPLY_STATE = "vendor.somc.modem.hot_apply_state";
     private static final String STATE_IDLE = "idle";
     private static final String STATE_APPLY = "apply";
     private static final String STATE_DONE = "done";
@@ -156,14 +157,21 @@ public final class ModemHotApplier {
                 sleepUninterruptibly(PRE_DETACH_DELAY_MS);
             }
 
-            SystemProperties.set(PROP_HOT_APPLY, STATE_APPLY);
+            // Reset request/state cleanly before issuing a new apply trigger so
+            // init always observes a fresh transition to "apply".
+            if (!STATE_IDLE.equals(SystemProperties.get(PROP_HOT_APPLY_REQ, STATE_IDLE))) {
+                SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_IDLE);
+                sleepUninterruptibly(INIT_POLL_INTERVAL_MS);
+            }
+
+            SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_APPLY);
             if (!waitForInitDone()) {
                 CSLog.e(TAG, "Timed out waiting for init modem hot-apply completion (state="
-                        + SystemProperties.get(PROP_HOT_APPLY, "") + ")");
+                        + SystemProperties.get(PROP_HOT_APPLY_STATE, "") + ")");
                 return false;
             }
             doneElapsedMs = SystemClock.elapsedRealtime();
-            SystemProperties.set(PROP_HOT_APPLY, STATE_IDLE);
+            SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_IDLE);
 
             success = verifyModemApplied(expectedModemPath);
             CSLog.i(TAG, "Init hot-apply completed; verification=" + success);
@@ -176,11 +184,11 @@ public final class ModemHotApplier {
             return false;
         } finally {
             try {
-                if (!STATE_IDLE.equals(SystemProperties.get(PROP_HOT_APPLY, STATE_IDLE))) {
-                    SystemProperties.set(PROP_HOT_APPLY, STATE_IDLE);
+                if (!STATE_IDLE.equals(SystemProperties.get(PROP_HOT_APPLY_REQ, STATE_IDLE))) {
+                    SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_IDLE);
                 }
             } catch (Exception e) {
-                CSLog.w(TAG, "Failed to reset hot-apply property to idle: " + e);
+                CSLog.w(TAG, "Failed to reset hot-apply request property to idle: " + e);
             }
 
             try {
@@ -279,12 +287,12 @@ public final class ModemHotApplier {
     private static boolean waitForInitDone() {
         long deadline = SystemClock.elapsedRealtime() + INIT_HOT_APPLY_TIMEOUT_MS;
         while (SystemClock.elapsedRealtime() < deadline) {
-            if (STATE_DONE.equals(SystemProperties.get(PROP_HOT_APPLY, ""))) {
+            if (STATE_DONE.equals(SystemProperties.get(PROP_HOT_APPLY_STATE, ""))) {
                 return true;
             }
             sleepUninterruptibly(INIT_POLL_INTERVAL_MS);
         }
-        return STATE_DONE.equals(SystemProperties.get(PROP_HOT_APPLY, ""));
+        return STATE_DONE.equals(SystemProperties.get(PROP_HOT_APPLY_STATE, ""));
     }
 
     private static boolean verifyModemApplied(String expectedModemPath) {
