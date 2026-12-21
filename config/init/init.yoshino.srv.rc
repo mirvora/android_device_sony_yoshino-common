@@ -222,6 +222,15 @@ on property:vendor.somc.modem.hot_apply_state=stopping_rmt && property:init.svc.
 on property:sys.somc.modem.hot_apply_req=idle
     setprop vendor.somc.modem.hot_apply_state idle
 
+on property:sys.boot_completed=1 && property:sys.somc.modem.hot_apply_req=reprobe
+    setprop vendor.somc.modem.hot_apply_state reprobing
+    stop vendor.per_proxy
+    stop vendor.per_mgr
+
+on property:vendor.somc.modem.hot_apply_state=reprobing && property:init.svc.vendor.per_mgr=stopped
+    start vendor.per_mgr
+    setprop vendor.somc.modem.hot_apply_state done
+
 on property:persist.sys.mba_boot_timeout=*
     write /sys/module/pil_msa/parameters/pbl_mba_boot_timeout_ms ${persist.sys.mba_boot_timeout}
 

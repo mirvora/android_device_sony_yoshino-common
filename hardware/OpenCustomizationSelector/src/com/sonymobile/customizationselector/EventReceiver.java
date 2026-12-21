@@ -51,19 +51,25 @@ public class EventReceiver extends BroadcastReceiver {
 
         String action = intent.getAction();
         if ("android.telephony.action.CARRIER_CONFIG_CHANGED".equals(action)) {
+            SimTrayObserver.ensureStarted(context);
             if (ModemHotApplier.isApplying()) {
                 CSLog.d(TAG, "Carrier config changed ignored while modem hot-apply is in progress");
                 return;
             }
+            if (subID == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+                CSLog.d(TAG, "Carrier config changed for ABSENT/invalid SIM ignored");
+                return;
+            }
             CSLog.d(TAG, "Carrier config changed received");
 
-            if (CommonUtil.isDefaultDataSlot(context, getSubId(context, intent))) {
+            if (CommonUtil.isDefaultDataSlot(context, subID)) {
                 CSLog.d(TAG, "Default data SIM loaded");
                 Intent service = new Intent(context, CustomizationSelectorService.class);
                 service.setAction("evaluate_action");
                 context.startService(service);
             }
         } else if ("android.intent.action.BOOT_COMPLETED".equals(action)) {
+            SimTrayObserver.ensureStarted(context);
             if (CommonUtil.isDualSim(context)) {
                 DSDataSubContentJob.scheduleJob(context);
             }

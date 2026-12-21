@@ -37,20 +37,25 @@ public final class ModemHotApplier {
     private static final String PROP_HOT_APPLY_STATE = "vendor.somc.modem.hot_apply_state";
     private static final String STATE_IDLE = "idle";
     private static final String STATE_APPLY = "apply";
+    private static final String STATE_REPROBE = "reprobe";
     private static final String STATE_DONE = "done";
 
     private static final long WIFI_DISABLE_TIMEOUT_MS = 3000;
+    private static final long WIFI_ENABLE_ATTEMPT_TIMEOUT_MS = 3500;
+    private static final long WIFI_ENABLE_RETRY_DELAY_MS = 2000;
+    private static final int WIFI_ENABLE_MAX_ATTEMPTS = 3;
     private static final long PRE_DETACH_DELAY_MS = 1000;
     private static final long INIT_HOT_APPLY_TIMEOUT_MS = 15000;
     private static final long INIT_POLL_INTERVAL_MS = 100;
     private static final long MODEM_BOOT_SETTLE_MS = 1800;
-    private static final long WLAN_FW_MIN_SETTLE_MS = 3000;
-    private static final long WLAN_RESTART_CALLBACK_TIMEOUT_MS = 4500;
+    private static final long WLAN_FW_MIN_SETTLE_MS = 8500;
+    private static final long WLAN_RESTART_CALLBACK_TIMEOUT_MS = 9000;
     private static final long AIRPLANE_RESTORE_TIMEOUT_MS = 3000;
     private static final long AIRPLANE_RESTORE_POLL_MS = 50;
     private static final long AIRPLANE_SETTINGS_FLUSH_MS = 600;
 
     private static final AtomicBoolean sApplying = new AtomicBoolean(false);
+    private static final AtomicBoolean sPendingWifiRestore = new AtomicBoolean(false);
 
     public interface Callback {
         void onComplete(boolean success);
@@ -85,6 +90,85 @@ public final class ModemHotApplier {
     }
 
     /**
+     * Cycles only the modem subsystem (vendor.per_mgr) without flashing a new
+     * modem image so the UICC powers up and detects a physically hot-inserted
+     * SIM card without rebooting Android.
+     */
+    public static void reprobeSimAsync(Context context) {
+        final Context appContext = context.getApplicationContext();
+        new Thread(() -> reprobeSimSync(appContext), "ModemSimReprobe").start();
+    }
+
+    private static void reprobeSimSync(Context appContext) {
+        if (!canHotApply(appContext)) {
+            return;
+        }
+        if (!sApplying.compareAndSet(false, true)) {
+            CSLog.w(TAG, "Modem operation already in progress; skipping SIM reprobe");
+            return;
+        }
+
+        final WifiManager wifiManager = appContext.getSystemService(WifiManager.class);
+        final boolean wifiWasEnabled = (wifiManager != null && wifiManager.isWifiEnabled())
+                || sPendingWifiRestore.getAndSet(false);
+        long doneElapsedMs = 0;
+
+        try {
+            CSLog.i(TAG, "Starting zero-reboot SIM reprobe (wifiWasEnabled=" + wifiWasEnabled + ")");
+            if (wifiWasEnabled && wifiManager != null && wifiManager.isWifiEnabled()) {
+                disableWifiAndWait(appContext, wifiManager);
+            }
+            if (wifiWasEnabled) {
+                sPendingWifiRestore.set(true);
+            }
+
+            if (!STATE_IDLE.equals(SystemProperties.get(PROP_HOT_APPLY_REQ, STATE_IDLE))) {
+                SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_IDLE);
+                sleepUninterruptibly(INIT_POLL_INTERVAL_MS);
+            }
+            SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_REPROBE);
+            if (!waitForInitDone()) {
+                CSLog.e(TAG, "Timed out waiting for init SIM reprobe completion (state="
+                        + SystemProperties.get(PROP_HOT_APPLY_STATE, "") + ")");
+            } else {
+                doneElapsedMs = SystemClock.elapsedRealtime();
+                CSLog.i(TAG, "Init SIM reprobe completed");
+            }
+            SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_IDLE);
+            sleepUninterruptibly(MODEM_BOOT_SETTLE_MS);
+        } catch (Exception e) {
+            CSLog.e(TAG, "Exception during SIM reprobe", e);
+        } finally {
+            try {
+                if (!STATE_IDLE.equals(SystemProperties.get(PROP_HOT_APPLY_REQ, STATE_IDLE))) {
+                    SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_IDLE);
+                }
+            } catch (Exception ignored) {
+            }
+            // Release sApplying BEFORE waiting for WLAN settle so CARRIER_CONFIG_CHANGED
+            // from the newly detected SIM can immediately hot-swap the carrier modem.
+            sApplying.set(false);
+        }
+
+        if (wifiWasEnabled && wifiManager != null) {
+            final long completedAt = doneElapsedMs;
+            new Thread(() -> {
+                if (completedAt > 0) {
+                    long remaining = WLAN_FW_MIN_SETTLE_MS
+                            - (SystemClock.elapsedRealtime() - completedAt);
+                    if (remaining > 0) {
+                        sleepUninterruptibly(remaining);
+                    }
+                }
+                // Only restore Wi-Fi here if a carrier modem hot-apply did not take over.
+                if (!sApplying.get() && sPendingWifiRestore.compareAndSet(true, false)) {
+                    enableWifiWithRetry(appContext, wifiManager);
+                }
+            }, "ModemSimReprobeWifiRestore").start();
+        }
+    }
+
+    /**
      * Synchronously hot-applies the modem configuration queued in MiscTA.
      * Must not be called on the main thread.
      *
@@ -111,7 +195,8 @@ public final class ModemHotApplier {
         final ConnectivityManager connectivityManager =
                 appContext.getSystemService(ConnectivityManager.class);
 
-        final boolean wifiWasEnabled = wifiManager != null && wifiManager.isWifiEnabled();
+        final boolean wifiWasEnabled = (wifiManager != null && wifiManager.isWifiEnabled())
+                || sPendingWifiRestore.getAndSet(false);
         final boolean wasAirplaneMode = Settings.Global.getInt(
                 appContext.getContentResolver(), Settings.Global.AIRPLANE_MODE_ON, 0) != 0;
 
@@ -213,7 +298,7 @@ public final class ModemHotApplier {
                             sleepUninterruptibly(remaining);
                         }
                     }
-                    wifiManager.setWifiEnabled(true);
+                    enableWifiWithRetry(appContext, wifiManager);
                 } catch (Exception e) {
                     CSLog.e(TAG, "Failed to restore Wi-Fi state", e);
                 } finally {
@@ -236,6 +321,50 @@ public final class ModemHotApplier {
                 } catch (Exception e) {
                     CSLog.w(TAG, "Failed to update status notification: " + e);
                 }
+            }
+        }
+    }
+
+    private static void enableWifiWithRetry(Context context, WifiManager wifiManager) {
+        for (int attempt = 1; attempt <= WIFI_ENABLE_MAX_ATTEMPTS; attempt++) {
+            if (wifiManager.getWifiState() == WifiManager.WIFI_STATE_ENABLED) {
+                return;
+            }
+            final CountDownLatch enabledLatch = new CountDownLatch(1);
+            BroadcastReceiver receiver = new BroadcastReceiver() {
+                @Override
+                public void onReceive(Context ctx, Intent intent) {
+                    int state = intent.getIntExtra(
+                            WifiManager.EXTRA_WIFI_STATE, WifiManager.WIFI_STATE_UNKNOWN);
+                    if (state == WifiManager.WIFI_STATE_ENABLED) {
+                        enabledLatch.countDown();
+                    }
+                }
+            };
+            context.registerReceiver(receiver,
+                    new IntentFilter(WifiManager.WIFI_STATE_CHANGED_ACTION),
+                    Context.RECEIVER_NOT_EXPORTED);
+            try {
+                wifiManager.setWifiEnabled(true);
+                if (wifiManager.getWifiState() == WifiManager.WIFI_STATE_ENABLED
+                        || enabledLatch.await(WIFI_ENABLE_ATTEMPT_TIMEOUT_MS,
+                                TimeUnit.MILLISECONDS)) {
+                    CSLog.i(TAG, "Wi-Fi restored cleanly on attempt " + attempt);
+                    return;
+                }
+                CSLog.w(TAG, "Wi-Fi did not reach ENABLED on attempt " + attempt
+                        + " (state=" + wifiManager.getWifiState() + ")");
+            } catch (InterruptedException e) {
+                Thread.currentThread().interrupt();
+                return;
+            } finally {
+                try {
+                    context.unregisterReceiver(receiver);
+                } catch (Exception ignored) {
+                }
+            }
+            if (attempt < WIFI_ENABLE_MAX_ATTEMPTS) {
+                sleepUninterruptibly(WIFI_ENABLE_RETRY_DELAY_MS);
             }
         }
     }

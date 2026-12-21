@@ -33,6 +33,7 @@ get_prop(radio, vendor_semc_version_cust_active_prop)
 # persist.sys.sim_config_ids
 set_prop(radio, semc_sim_prop)
 
-# Zero-reboot modem hot-apply request/status
+# Zero-reboot modem hot-apply request/status and sim_detect tray observer
 set_prop(radio, somc_modem_hot_apply_req_prop)
 get_prop(radio, vendor_somc_modem_hot_apply_state_prop)
+allow radio self:netlink_kobject_uevent_socket create_socket_perms_no_ioctl;

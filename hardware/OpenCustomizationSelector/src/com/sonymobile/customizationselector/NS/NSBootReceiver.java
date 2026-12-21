@@ -7,6 +7,7 @@ import android.os.UserHandle;
 import android.provider.Settings;
 import com.sonymobile.customizationselector.CSLog;
 import com.sonymobile.customizationselector.CommonUtil;
+import com.sonymobile.customizationselector.SimTrayObserver;
 
 public class NSBootReceiver extends BroadcastReceiver {
 
@@ -16,6 +17,7 @@ public class NSBootReceiver extends BroadcastReceiver {
             CSLog.d("NSBootReceiver", "Error: Context was null");
             return;
         }
+        SimTrayObserver.ensureStarted(context);
         if (Settings.System.getInt(context.getContentResolver(), "ns_service", 0) == 1) {
             if (CommonUtil.isDualSim(context) && Settings.System.getInt(context.getContentResolver(), "ns_slot", -1) == -1) {
                 CSLog.d("NSBootReceiver", "Device is dual sim, but slot pref is invalid");
