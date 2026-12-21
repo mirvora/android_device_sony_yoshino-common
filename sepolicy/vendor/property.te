@@ -1,7 +1,7 @@
 system_internal_prop(secureadb_prop)
 system_internal_prop(semc_sim_prop)
 system_internal_prop(semc_version_prop)
-system_internal_prop(somc_modem_hot_apply_prop)
+vendor_public_prop(vendor_somc_modem_hot_apply_prop)
 system_internal_prop(sony_prop)
 system_internal_prop(taimport_prop)
 system_internal_prop(tareset_notfirstboot_prop)

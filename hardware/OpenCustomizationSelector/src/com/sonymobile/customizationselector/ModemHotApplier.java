@@ -33,7 +33,7 @@ public final class ModemHotApplier {
     private static final String TAG = "ModemHotApplier";
 
     private static final String PROP_BOOT_COMPLETED = "sys.boot_completed";
-    private static final String PROP_HOT_APPLY = "sys.somc.modem.hot_apply";
+    private static final String PROP_HOT_APPLY = "vendor.somc.modem.hot_apply";
     private static final String STATE_IDLE = "idle";
     private static final String STATE_APPLY = "apply";
     private static final String STATE_DONE = "done";
@@ -45,6 +45,9 @@ public final class ModemHotApplier {
     private static final long MODEM_BOOT_SETTLE_MS = 1800;
     private static final long WLAN_FW_MIN_SETTLE_MS = 3000;
     private static final long WLAN_RESTART_CALLBACK_TIMEOUT_MS = 4500;
+    private static final long AIRPLANE_RESTORE_TIMEOUT_MS = 3000;
+    private static final long AIRPLANE_RESTORE_POLL_MS = 50;
+    private static final long AIRPLANE_SETTINGS_FLUSH_MS = 600;
 
     private static final AtomicBoolean sApplying = new AtomicBoolean(false);
 
@@ -173,8 +176,17 @@ public final class ModemHotApplier {
             return false;
         } finally {
             try {
+                if (!STATE_IDLE.equals(SystemProperties.get(PROP_HOT_APPLY, STATE_IDLE))) {
+                    SystemProperties.set(PROP_HOT_APPLY, STATE_IDLE);
+                }
+            } catch (Exception e) {
+                CSLog.w(TAG, "Failed to reset hot-apply property to idle: " + e);
+            }
+
+            try {
                 if (airplaneModeToggled && connectivityManager != null) {
                     connectivityManager.setAirplaneMode(false);
+                    waitForAirplaneModeRestored(appContext);
                 }
             } catch (Exception e) {
                 CSLog.e(TAG, "Failed to restore Aeroplane Mode state", e);
@@ -248,6 +260,20 @@ public final class ModemHotApplier {
             } catch (Exception ignored) {
             }
         }
+    }
+
+    private static void waitForAirplaneModeRestored(Context context) {
+        long deadline = SystemClock.elapsedRealtime() + AIRPLANE_RESTORE_TIMEOUT_MS;
+        while (SystemClock.elapsedRealtime() < deadline) {
+            if (Settings.Global.getInt(
+                    context.getContentResolver(), Settings.Global.AIRPLANE_MODE_ON, 0) == 0) {
+                break;
+            }
+            sleepUninterruptibly(AIRPLANE_RESTORE_POLL_MS);
+        }
+        // Allow SettingsProvider's asynchronous disk writer to flush airplane_mode_on=0
+        // before any fallback reboot caller invokes PowerManager.reboot().
+        sleepUninterruptibly(AIRPLANE_SETTINGS_FLUSH_MS);
     }
 
     private static boolean waitForInitDone() {
