@@ -92,7 +92,7 @@ public final class SimTrayObserver extends UEventObserver {
         TelephonyManager tm = mAppContext.getSystemService(TelephonyManager.class);
         int simState = (tm != null) ? tm.getSimState() : TelephonyManager.SIM_STATE_UNKNOWN;
         CSLog.i(TAG, "SIM tray closed (current simState=" + simState
-                + "); cycling modem subsystem to reprobe UICC without reboot");
+                + "); reprobing UICC without reboot");
         ModemHotApplier.reprobeSimAsync(mAppContext);
     }
 }
