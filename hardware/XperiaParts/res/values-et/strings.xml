@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Jõudluse, puuteekraani, NFC ja modemi seaded</string>
+
+    <string name="perf_category">Jõudlus</string>
+    <string name="perf_profile">Jõudlusprofiil</string>
+    <string name="perf_profile_failed">Jõudlusprofiili ei saanud muuta</string>
+    <string name="perf_profile_performance_title">Jõudlusprofiil</string>
+    <string name="perf_profile_performance_warning">See võimaldab suurtel tuumadel töötada 2,04 GHz asemel sagedusel 2,46 GHz. Telefon läheb koormuse all soojemaks ja tarbib rohkem voolu, mis võib kulunud aku korral põhjustada madala laetuse juures äkilise väljalülitumise. Madala aku ja termiline kaitse jäävad aktiivseks. Kui märkate väljalülitumisi, lülitage tagasi režiimile Tasakaalustatud või Akusäästja.</string>
+    <string name="perf_profile_use_performance">Kasuta Jõudlust</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Akusäästja \u2014 Suured tuumad 1,57 GHz, GPU 515 MHz</item>
+        <item>Tasakaalustatud \u2014 Suured tuumad 2,04 GHz, GPU 670 MHz</item>
+        <item>Jõudlus \u2014 Suured tuumad 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Puuteekraan</string>
+    <string name="glove_mode">Kindarežiim</string>
+    <string name="glove_mode_summary">Suurenda puutetundlikkust kinnaste kandmisel</string>
+    <string name="touch_power_saving">Puuteekraani energiasääst</string>
+    <string name="touch_power_saving_summary">Vähenda puute lugemissagedust aku säästmiseks</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC kontroller</string>
+    <string name="nfc_variant_auto_active">Tuvasta automaatselt (aktiivne: %1$s)</string>
+    <string name="nfc_reboot_title">Rakendamiseks taaskäivitage</string>
+    <string name="nfc_reboot_message">NFC draiver valitakse käivitamisel, seega jõustub muudatus pärast telefoni taaskäivitamist.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Tuvasta automaatselt</item>
+        <item>NXP PN553 (globaalne)</item>
+        <item>Sony CXD224x / FeliCa (Jaapan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem ja IMS</string>
+    <string name="modem_status_title">Modemi olek</string>
+    <string name="modem_status_summary">Kuva aktiivne operaatori kohandus ja modemi konfiguratsioon</string>
+    <string name="ims_title">IMS-i funktsioonid</string>
+    <string name="ims_summary">Luba VoLTE ja Wi-Fi-kõned, kui teie operaator neid toetab</string>
+    <string name="ims_disable_title">Kas keelata IMS-i funktsioonid?</string>
+    <string name="ims_disable_message">Kaotate operaatoripõhised funktsioonid, nagu VoLTE ja Wi-Fi-kõned, ning seade lülitub vaikimisi modemi konfiguratsioonile põhilise mobiilse andmesidega.</string>
+    <string name="ims_disable_button">Keela</string>
+    <string name="ims_enable_title">Kas lubada IMS-i funktsioonid?</string>
+    <string name="ims_enable_message">See võimaldab teie seadmel kasutada operaatoripõhiseid funktsioone, nagu VoLTE ja Wi-Fi-kõned, kui teie operaator neid toetab.\n\nKui leitakse sobiv operaatori modemi konfiguratsioon, rakendatakse see automaatselt ilma taaskäivitamiseta.</string>
+    <string name="ims_enable_button">Luba</string>
+    <string name="modem_title">Rakenda modem käivitamisel uuesti</string>
+    <string name="modem_summary">Lahendus operaatoritele, kelle IMS-i modemi konfiguratsioon tuleb pärast iga taaskäivitamist uuesti rakendada</string>
+    <string name="sony_modem_notification">Modemi käivitamise teavitus</string>
+    <string name="sony_modem_notification_summary">Kuva pärast käivitamist Customization Selector olekuteavitus</string>
+    <string name="modem_switcher_activity">Modemi lüliti</string>
+    <string name="modem_switcher_activity_summary">Vali operaatori modemi konfiguratsioon käsitsi</string>
+    <string name="network_switcher_service">Automaatne võrgulüliti</string>
+    <string name="ns_summary">Käivita ajutiselt 3G-võrgus ja lülitu pärast registreerimist tagasi LTE-le SIM-kaartide puhul, millel esmane LTE-ühendus ebaõnnestub</string>
+    <string name="sim_slot">SIM-pesa</string>
+    <string name="sim_slot_summary">Eelistatud SIM-pesa:</string>
+    <string name="sim_slot_invalid">Vigane</string>
+    <string name="logs">Modemi logid</string>
+    <string name="logs_summary">Kuva Customization Selector diagnostikalogid</string>
+</resources>

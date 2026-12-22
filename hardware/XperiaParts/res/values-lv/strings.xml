@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Veiktspējas, skārienekrāna, NFC un modema iestatījumi</string>
+
+    <string name="perf_category">Veiktspēja</string>
+    <string name="perf_profile">Veiktspējas profils</string>
+    <string name="perf_profile_failed">Neizdevās mainīt veiktspējas profilu</string>
+    <string name="perf_profile_performance_title">Veiktspējas profils</string>
+    <string name="perf_profile_performance_warning">Tas ļauj lielajiem kodoliem darboties 2,46 GHz frekvencē 2,04 GHz vietā. Slodzes apstākļos tālrunis vairāk sasilst un patērē vairāk strāvas, kas nolietotam akumulatoram zemā uzlādes līmenī var izraisīt pēkšņu izslēgšanos. Zema akumulatora līmeņa un termiskā aizsardzība paliek aktīva. Ja novērojat izslēgšanos, pārslēdzieties atpakaļ uz Sabalansēts vai Akumulatora taupīšana.</string>
+    <string name="perf_profile_use_performance">Izmantot Veiktspēju</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Akumulatora taupīšana \u2014 Lielie kodoli 1,57 GHz, GPU 515 MHz</item>
+        <item>Sabalansēts \u2014 Lielie kodoli 2,04 GHz, GPU 670 MHz</item>
+        <item>Veiktspēja \u2014 Lielie kodoli 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Skārienekrāns</string>
+    <string name="glove_mode">Cimdu režīms</string>
+    <string name="glove_mode_summary">Palielināt pieskārienu jutību, valkājot cimdus</string>
+    <string name="touch_power_saving">Skārienekrāna enerģijas taupīšana</string>
+    <string name="touch_power_saving_summary">Samazināt pieskārienu aptaujas biežumu, lai taupītu akumulatoru</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC kontrolleris</string>
+    <string name="nfc_variant_auto_active">Noteikt automātiski (aktīvs: %1$s)</string>
+    <string name="nfc_reboot_title">Restartējiet, lai lietotu</string>
+    <string name="nfc_reboot_message">NFC draiveris tiek izvēlēts sāknēšanas laikā, tāpēc šīs izmaiņas stāsies spēkā pēc tālruņa restartēšanas.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Noteikt automātiski</item>
+        <item>NXP PN553 (globālais)</item>
+        <item>Sony CXD224x / FeliCa (Japāna)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modems un IMS</string>
+    <string name="modem_status_title">Modema statuss</string>
+    <string name="modem_status_summary">Skatīt aktīvo operatora pielāgojumu un modema konfigurāciju</string>
+    <string name="ims_title">IMS funkcijas</string>
+    <string name="ims_summary">Iespējot VoLTE un Wi-Fi zvanus, ja tos atbalsta jūsu operators</string>
+    <string name="ims_disable_title">Vai atspējot IMS funkcijas?</string>
+    <string name="ims_disable_message">Jūs zaudēsiet operatoram specifiskas funkcijas, piemēram, VoLTE un Wi-Fi zvanus, un ierīce pārslēgsies uz noklusējuma modema konfigurāciju ar pamata mobilajiem datiem.</string>
+    <string name="ims_disable_button">Atspējot</string>
+    <string name="ims_enable_title">Vai iespējot IMS funkcijas?</string>
+    <string name="ims_enable_message">Tas ļauj jūsu ierīcei izmantot operatoram specifiskas funkcijas, piemēram, VoLTE un Wi-Fi zvanus, ja tos atbalsta jūsu operators.\n\nJa tiks atrasta atbilstoša operatora modema konfigurācija, tā tiks lietota automātiski bez restartēšanas.</string>
+    <string name="ims_enable_button">Iespējot</string>
+    <string name="modem_title">Atkārtoti lietot modemu sāknēšanā</string>
+    <string name="modem_summary">Risinājums operatoriem, kuru IMS modema konfigurācija ir jālieto atkārtoti pēc katras restartēšanas</string>
+    <string name="sony_modem_notification">Modema sāknēšanas paziņojums</string>
+    <string name="sony_modem_notification_summary">Rādīt Customization Selector statusa paziņojumu pēc sāknēšanas</string>
+    <string name="modem_switcher_activity">Modema pārslēdzējs</string>
+    <string name="modem_switcher_activity_summary">Manuāli izvēlēties operatora modema konfigurāciju</string>
+    <string name="network_switcher_service">Automātiskais tīkla pārslēdzējs</string>
+    <string name="ns_summary">Īslaicīgi sāknēt 3G tīklā un pēc reģistrācijas pārslēgties atpakaļ uz LTE SIM kartēm, kurām neizdodas sākotnējā pieslēgšanās LTE</string>
+    <string name="sim_slot">SIM slots</string>
+    <string name="sim_slot_summary">Vēlamais SIM slots:</string>
+    <string name="sim_slot_invalid">Nederīgs</string>
+    <string name="logs">Modema žurnāli</string>
+    <string name="logs_summary">Skatīt Customization Selector diagnostikas žurnālus</string>
+</resources>

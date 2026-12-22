@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Instellingen voor prestaties, touchscreen, NFC en modem</string>
+
+    <string name="perf_category">Prestaties</string>
+    <string name="perf_profile">Prestatieprofiel</string>
+    <string name="perf_profile_failed">Kan het prestatieprofiel niet wijzigen</string>
+    <string name="perf_profile_performance_title">Prestatieprofiel</string>
+    <string name="perf_profile_performance_warning">Hiermee blijven de grote kernen op 2,46 GHz in plaats van 2,04 GHz. De telefoon wordt warmer en verbruikt meer stroom onder belasting, wat bij een versleten batterij kan leiden tot plotseling uitschakelen bij een laag batterijniveau. Beveiliging tegen een lege batterij en oververhitting blijft actief. Schakel terug naar Gebalanceerd of Batterijbesparing als de telefoon plotseling uitschakelt.</string>
+    <string name="perf_profile_use_performance">Prestaties gebruiken</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Batterijbesparing \u2014 Grote kernen 1,57 GHz, GPU 515 MHz</item>
+        <item>Gebalanceerd \u2014 Grote kernen 2,04 GHz, GPU 670 MHz</item>
+        <item>Prestaties \u2014 Grote kernen 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Touchscreen</string>
+    <string name="glove_mode">Handschoenmodus</string>
+    <string name="glove_mode_summary">Aanraakgevoeligheid verhogen bij het dragen van handschoenen</string>
+    <string name="touch_power_saving">Energiebesparing voor aanraking</string>
+    <string name="touch_power_saving_summary">Aanraakfrequentie verlagen om batterij te besparen</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC-controller</string>
+    <string name="nfc_variant_auto_active">Automatisch detecteren (actief: %1$s)</string>
+    <string name="nfc_reboot_title">Opnieuw opstarten om toe te passen</string>
+    <string name="nfc_reboot_message">Het NFC-stuurprogramma wordt bij het opstarten gekozen, dus deze wijziging wordt van kracht nadat je de telefoon opnieuw hebt opgestart.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Automatisch detecteren</item>
+        <item>NXP PN553 (wereldwijd)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Modemstatus</string>
+    <string name="modem_status_summary">Actieve provideraanpassing en modemconfiguratie bekijken</string>
+    <string name="ims_title">IMS-functies</string>
+    <string name="ims_summary">VoLTE en bellen via Wi-Fi inschakelen wanneer ondersteund door je provider</string>
+    <string name="ims_disable_title">IMS-functies uitschakelen?</string>
+    <string name="ims_disable_message">Je verliest providerspecifieke functies zoals VoLTE en bellen via Wi-Fi, en je apparaat schakelt over naar de standaard modemconfiguratie met basis mobiele gegevens.</string>
+    <string name="ims_disable_button">Uitschakelen</string>
+    <string name="ims_enable_title">IMS-functies inschakelen?</string>
+    <string name="ims_enable_message">Hiermee kan je apparaat providerspecifieke functies zoals VoLTE en bellen via Wi-Fi gebruiken wanneer je provider dit ondersteunt.\n\nAls een bijbehorende modemconfiguratie voor je provider wordt gevonden, wordt deze automatisch toegepast zonder opnieuw op te starten.</string>
+    <string name="ims_enable_button">Inschakelen</string>
+    <string name="modem_title">Modem opnieuw toepassen bij opstarten</string>
+    <string name="modem_summary">Tijdelijke oplossing voor providers waarbij de IMS-modemconfiguratie na elke herstart opnieuw moet worden toegepast</string>
+    <string name="sony_modem_notification">Modemmelding bij opstarten</string>
+    <string name="sony_modem_notification_summary">Statusmelding van Customization Selector weergeven na het opstarten</string>
+    <string name="modem_switcher_activity">Modemkiezer</string>
+    <string name="modem_switcher_activity_summary">Handmatig een modemconfiguratie van een provider kiezen</string>
+    <string name="network_switcher_service">Automatische netwerkwisselaar</string>
+    <string name="ns_summary">Tijdelijk opstarten op 3G en na registratie terugschakelen naar LTE voor SIM-kaarten waarbij de eerste LTE-verbinding mislukt</string>
+    <string name="sim_slot">SIM-sleuf</string>
+    <string name="sim_slot_summary">Voorkeur voor SIM-sleuf:</string>
+    <string name="sim_slot_invalid">Ongeldig</string>
+    <string name="logs">Modemlogboeken</string>
+    <string name="logs_summary">Diagnostische logboeken van Customization Selector bekijken</string>
+</resources>

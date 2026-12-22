@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Teljesítmény, érintőképernyő, NFC és modem beállításai</string>
+
+    <string name="perf_category">Teljesítmény</string>
+    <string name="perf_profile">Teljesítményprofil</string>
+    <string name="perf_profile_failed">Nem sikerült megváltoztatni a teljesítményprofilt</string>
+    <string name="perf_profile_performance_title">Teljesítményprofil</string>
+    <string name="perf_profile_performance_warning">Ez lehetővé teszi, hogy a nagy magok 2,04 GHz helyett 2,46 GHz-en maradjanak. A telefon jobban melegszik és több áramot vesz fel terhelés alatt, ami elhasználódott akkumulátor esetén alacsony töltöttségnél hirtelen kikapcsolást okozhat. Az alacsony töltöttségű és a hővédelem aktív marad. Ha kikapcsolásokat tapasztal, váltson vissza Kiegyensúlyozott vagy Akkumulátorkímélő módra.</string>
+    <string name="perf_profile_use_performance">Teljesítmény használata</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Akkumulátorkímélő \u2014 Nagy magok 1,57 GHz, GPU 515 MHz</item>
+        <item>Kiegyensúlyozott \u2014 Nagy magok 2,04 GHz, GPU 670 MHz</item>
+        <item>Teljesítmény \u2014 Nagy magok 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Érintőképernyő</string>
+    <string name="glove_mode">Kesztyű mód</string>
+    <string name="glove_mode_summary">Érintésérzékenység növelése kesztyű viselésekor</string>
+    <string name="touch_power_saving">Érintőképernyő energiatakarékossága</string>
+    <string name="touch_power_saving_summary">Az érintés-mintavételezési frekvencia csökkentése az akkumulátor kímélése érdekében</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC-vezérlő</string>
+    <string name="nfc_variant_auto_active">Automatikus felismerés (aktív: %1$s)</string>
+    <string name="nfc_reboot_title">Újraindítás az alkalmazáshoz</string>
+    <string name="nfc_reboot_message">Az NFC-illesztőprogram rendszerindításkor kerül kiválasztásra, így a módosítás a telefon újraindítása után lép életbe.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Automatikus felismerés</item>
+        <item>NXP PN553 (globális)</item>
+        <item>Sony CXD224x / FeliCa (Japán)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem és IMS</string>
+    <string name="modem_status_title">Modem állapota</string>
+    <string name="modem_status_summary">Aktív szolgáltatói testreszabás és modemkonfiguráció megtekintése</string>
+    <string name="ims_title">IMS-funkciók</string>
+    <string name="ims_summary">VoLTE és Wi-Fi-hívások engedélyezése, ha a szolgáltatója támogatja őket</string>
+    <string name="ims_disable_title">Letiltja az IMS-funkciókat?</string>
+    <string name="ims_disable_message">Elveszíti a szolgáltatóspecifikus funkciókat, például a VoLTE és a Wi-Fi-hívásokat, és az eszköz az alapértelmezett modemkonfigurációra vált, alapvető mobiladat-kapcsolattal.</string>
+    <string name="ims_disable_button">Letiltás</string>
+    <string name="ims_enable_title">Engedélyezi az IMS-funkciókat?</string>
+    <string name="ims_enable_message">Ez lehetővé teszi az eszköz számára a szolgáltatóspecifikus funkciók, például a VoLTE és a Wi-Fi-hívások használatát, ha a szolgáltatója támogatja őket.\n\nHa megfelelő szolgáltatói modemkonfiguráció található, az automatikusan alkalmazásra kerül újraindítás nélkül.</string>
+    <string name="ims_enable_button">Engedélyezés</string>
+    <string name="modem_title">Modem újbóli alkalmazása rendszerindításkor</string>
+    <string name="modem_summary">Kerülő megoldás olyan szolgáltatókhoz, amelyek IMS-modemkonfigurációját minden újraindítás után újra kell alkalmazni</string>
+    <string name="sony_modem_notification">Modem rendszerindítási értesítés</string>
+    <string name="sony_modem_notification_summary">Customization Selector állapotértesítés megjelenítése rendszerindítás után</string>
+    <string name="modem_switcher_activity">Modemváltó</string>
+    <string name="modem_switcher_activity_summary">Szolgáltatói modemkonfiguráció manuális kiválasztása</string>
+    <string name="network_switcher_service">Automatikus hálózatváltó</string>
+    <string name="ns_summary">Ideiglenes indítás 3G hálózaton, majd visszaváltás LTE-re a regisztráció után olyan SIM-kártyák esetén, amelyeknél sikertelen a kezdeti LTE-csatlakozás</string>
+    <string name="sim_slot">SIM-kártyahely</string>
+    <string name="sim_slot_summary">Preferált SIM-kártyahely:</string>
+    <string name="sim_slot_invalid">Érvénytelen</string>
+    <string name="logs">Modemnaplók</string>
+    <string name="logs_summary">Customization Selector diagnosztikai naplóinak megtekintése</string>
+</resources>

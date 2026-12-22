@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Stillingar fyrir afköst, snertiskjá, NFC og mótald</string>
+
+    <string name="perf_category">Afköst</string>
+    <string name="perf_profile">Afkastasnið</string>
+    <string name="perf_profile_failed">Gat ekki breytt afkastasniði</string>
+    <string name="perf_profile_performance_title">Afkastasnið</string>
+    <string name="perf_profile_performance_warning">Þetta gerir stóru kjörnunum kleift að haldast á 2,46 GHz í stað 2,04 GHz. Síminn hitnar meira og dregur meiri straum undir álagi, sem á slitinni rafhlöðu getur valdið skyndilegri slökkvun við lága hleðslu. Vörn gegn lágri hleðslu og ofhitnun helst virk. Skiptu aftur yfir í Jafnvægi eða Rafhlöðusparnað ef síminn slekkur á sér.</string>
+    <string name="perf_profile_use_performance">Nota Afköst</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Rafhlöðusparnaður \u2014 Stórir kjarnar 1,57 GHz, GPU 515 MHz</item>
+        <item>Jafnvægi \u2014 Stórir kjarnar 2,04 GHz, GPU 670 MHz</item>
+        <item>Afköst \u2014 Stórir kjarnar 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Snertiskjár</string>
+    <string name="glove_mode">Hanskastilling</string>
+    <string name="glove_mode_summary">Auka snertinæmni þegar þú ert í hönskum</string>
+    <string name="touch_power_saving">Orkusparnaður snertiskjás</string>
+    <string name="touch_power_saving_summary">Lækka könnunartíðni snertiskjás til að spara rafhlöðu</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC-stýring</string>
+    <string name="nfc_variant_auto_active">Greina sjálfkrafa (virkt: %1$s)</string>
+    <string name="nfc_reboot_title">Endurræsa til að virkja</string>
+    <string name="nfc_reboot_message">NFC-rekillinn er valinn við ræsingu, svo breytingin tekur gildi eftir að þú endurræsir símann.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Greina sjálfkrafa</item>
+        <item>NXP PN553 (alþjóðlegt)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Mótald og IMS</string>
+    <string name="modem_status_title">Staða mótalds</string>
+    <string name="modem_status_summary">Skoða virka sérsniðningu símafyrirtækis og mótaldsskipan</string>
+    <string name="ims_title">IMS-eiginleikar</string>
+    <string name="ims_summary">Virkja VoLTE og Wi-Fi símtöl þegar símafyrirtækið þitt styður þau</string>
+    <string name="ims_disable_title">Slökkva á IMS-eiginleikum?</string>
+    <string name="ims_disable_message">Þú missir sértæka eiginleika símafyrirtækis eins og VoLTE og Wi-Fi símtöl, og tækið skiptir yfir í sjálfgefna mótaldsskipan með grunngagnasambandi.</string>
+    <string name="ims_disable_button">Slökkva</string>
+    <string name="ims_enable_title">Kveikja á IMS-eiginleikum?</string>
+    <string name="ims_enable_message">Þetta gerir tækinu kleift að nota sértæka eiginleika símafyrirtækis eins og VoLTE og Wi-Fi símtöl þegar símafyrirtækið þitt styður þau.\n\nEf samsvarandi mótaldsskipan fyrir símafyrirtækið finnst verður hún virkjuð sjálfkrafa án endurræsingar.</string>
+    <string name="ims_enable_button">Kveikja</string>
+    <string name="modem_title">Endurvirkja mótald við ræsingu</string>
+    <string name="modem_summary">Hjáleið fyrir símafyrirtæki þar sem endurvirkja þarf IMS-mótaldsskipan eftir hverja endurræsingu</string>
+    <string name="sony_modem_notification">Ræsingartilkynning mótalds</string>
+    <string name="sony_modem_notification_summary">Sýna stöðutilkynningu frá Customization Selector eftir ræsingu</string>
+    <string name="modem_switcher_activity">Mótaldsval</string>
+    <string name="modem_switcher_activity_summary">Velja mótaldsskipan símafyrirtækis handvirkt</string>
+    <string name="network_switcher_service">Sjálfvirkur netkerfisskiptir</string>
+    <string name="ns_summary">Ræsa tímabundið á 3G og skipta aftur yfir á LTE eftir skráningu fyrir SIM-kort sem mistakast við fyrstu LTE-tengingu</string>
+    <string name="sim_slot">SIM-kortarauf</string>
+    <string name="sim_slot_summary">Valin SIM-kortarauf:</string>
+    <string name="sim_slot_invalid">Ógilt</string>
+    <string name="logs">Mótaldsannálar</string>
+    <string name="logs_summary">Skoða greiningarannála fyrir Customization Selector</string>
+</resources>

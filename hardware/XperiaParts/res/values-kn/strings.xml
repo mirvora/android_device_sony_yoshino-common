@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">ಕಾರ್ಯಕ್ಷಮತೆ, ಟಚ್‌ಸ್ಕ್ರೀನ್, NFC ಮತ್ತು ಮೋಡೆಮ್ ಸೆಟ್ಟಿಂಗ್‌ಗಳು</string>
+
+    <string name="perf_category">ಕಾರ್ಯಕ್ಷಮತೆ</string>
+    <string name="perf_profile">ಕಾರ್ಯಕ್ಷಮತೆ ಪ್ರೊಫೈಲ್</string>
+    <string name="perf_profile_failed">ಕಾರ್ಯಕ್ಷಮತೆ ಪ್ರೊಫೈಲ್ ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string name="perf_profile_performance_title">ಕಾರ್ಯಕ್ಷಮತೆ ಪ್ರೊಫೈಲ್</string>
+    <string name="perf_profile_performance_warning">ಇದು ದೊಡ್ಡ ಕೋರ್‌ಗಳನ್ನು 2.04 GHz ಬದಲಿಗೆ 2.46 GHz ನಲ್ಲಿ ಇರಿಸಲು ಅನುಮತಿಸುತ್ತದೆ. ಲೋಡ್‌ನಡಿಯಲ್ಲಿ ಫೋನ್ ಹೆಚ್ಚು ಬಿಸಿಯಾಗುತ್ತದೆ ಮತ್ತು ಹೆಚ್ಚು ಕರೆಂಟ್ ಬಳಸುತ್ತದೆ, ಇದು ಹಳೆಯ ಬ್ಯಾಟರಿಯಲ್ಲಿ ಕಡಿಮೆ ಚಾರ್ಜ್ ಇದ್ದಾಗ ಹಠಾತ್ ಶಟ್‌ಡೌನ್‌ಗೆ ಕಾರಣವಾಗಬಹುದು. ಕಡಿಮೆ ಬ್ಯಾಟರಿ ಮತ್ತು ಉಷ್ಣ ರಕ್ಷಣೆ ಸಕ್ರಿಯವಾಗಿರುತ್ತದೆ. ಶಟ್‌ಡೌನ್ ಕಂಡುಬಂದರೆ ಸಮತೋಲಿತ ಅಥವಾ ಬ್ಯಾಟರಿ ಸೇವರ್‌ಗೆ ಹಿಂತಿರುಗಿ.</string>
+    <string name="perf_profile_use_performance">ಕಾರ್ಯಕ್ಷಮತೆ ಬಳಸಿ</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ಬ್ಯಾಟರಿ ಸೇವರ್ \u2014 ದೊಡ್ಡ ಕೋರ್‌ಗಳು 1.57 GHz, GPU 515 MHz</item>
+        <item>ಸಮತೋಲಿತ \u2014 ದೊಡ್ಡ ಕೋರ್‌ಗಳು 2.04 GHz, GPU 670 MHz</item>
+        <item>ಕಾರ್ಯಕ್ಷಮತೆ \u2014 ದೊಡ್ಡ ಕೋರ್‌ಗಳು 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ಟಚ್‌ಸ್ಕ್ರೀನ್</string>
+    <string name="glove_mode">ಗ್ಲೌಸ್ ಮೋಡ್</string>
+    <string name="glove_mode_summary">ಗ್ಲೌಸ್ ಧರಿಸಿದಾಗ ಟಚ್ ಸೂಕ್ಷ್ಮತೆಯನ್ನು ಹೆಚ್ಚಿಸಿ</string>
+    <string name="touch_power_saving">ಟಚ್ ಪವರ್ ಸೇವಿಂಗ್</string>
+    <string name="touch_power_saving_summary">ಬ್ಯಾಟರಿ ಉಳಿಸಲು ಟಚ್ ಪೋಲಿಂಗ್ ದರವನ್ನು ಕಡಿಮೆ ಮಾಡಿ</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC ನಿಯಂತ್ರಕ</string>
+    <string name="nfc_variant_auto_active">ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪತ್ತೆಹಚ್ಚಿ (ಸಕ್ರಿಯ: %1$s)</string>
+    <string name="nfc_reboot_title">ಅನ್ವಯಿಸಲು ರೀಬೂಟ್ ಮಾಡಿ</string>
+    <string name="nfc_reboot_message">NFC ಡ್ರೈವರ್ ಅನ್ನು ಬೂಟ್ ಸಮಯದಲ್ಲಿ ಆಯ್ಕೆ ಮಾಡಲಾಗುತ್ತದೆ, ಆದ್ದರಿಂದ ನೀವು ಫೋನ್ ಅನ್ನು ರೀಸ್ಟಾರ್ಟ್ ಮಾಡಿದ ನಂತರ ಇದು ಜಾರಿಗೆ ಬರುತ್ತದೆ.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಪತ್ತೆಹಚ್ಚಿ</item>
+        <item>NXP PN553 (ಜಾಗತಿಕ)</item>
+        <item>Sony CXD224x / FeliCa (ಜಪಾನ್)</item>
+    </string-array>
+
+    <string name="modem_ims_category">ಮೋಡೆಮ್ ಮತ್ತು IMS</string>
+    <string name="modem_status_title">ಮೋಡೆಮ್ ಸ್ಥಿತಿ</string>
+    <string name="modem_status_summary">ಸಕ್ರಿಯ ಕ್ಯಾರಿಯರ್ ಕಸ್ಟಮೈಸೇಶನ್ ಮತ್ತು ಮೋಡೆಮ್ ಸಂರಚನೆಯನ್ನು ವೀಕ್ಷಿಸಿ</string>
+    <string name="ims_title">IMS ವೈಶಿಷ್ಟ್ಯಗಳು</string>
+    <string name="ims_summary">ನಿಮ್ಮ ಕ್ಯಾರಿಯರ್ ಬೆಂಬಲಿಸಿದಾಗ VoLTE ಮತ್ತು Wi-Fi ಕರೆಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="ims_disable_title">IMS ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ನಿಷ್ಕ್ರಿಯಗೊಳಿಸುವುದೇ?</string>
+    <string name="ims_disable_message">VoLTE ಮತ್ತು Wi-Fi ಕರೆಗಳಂತಹ ಕ್ಯಾರಿಯರ್-ನಿರ್ದಿಷ್ಟ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ನೀವು ಕಳೆದುಕೊಳ್ಳುತ್ತೀರಿ, ಮತ್ತು ನಿಮ್ಮ ಸಾಧನವು ಮೂಲಭೂತ ಮೊಬೈಲ್ ಡೇಟಾದೊಂದಿಗೆ ಡೀಫಾಲ್ಟ್ ಮೋಡೆಮ್ ಸಂರಚನೆಗೆ ಬದಲಾಗುತ್ತದೆ.</string>
+    <string name="ims_disable_button">ನಿಷ್ಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="ims_enable_title">IMS ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವುದೇ?</string>
+    <string name="ims_enable_message">ನಿಮ್ಮ ಕ್ಯಾರಿಯರ್ ಬೆಂಬಲಿಸಿದಾಗ VoLTE ಮತ್ತು Wi-Fi ಕರೆಗಳಂತಹ ಕ್ಯಾರಿಯರ್-ನಿರ್ದಿಷ್ಟ ವೈಶಿಷ್ಟ್ಯಗಳನ್ನು ಬಳಸಲು ಇದು ನಿಮ್ಮ ಸಾಧನಕ್ಕೆ ಅನುಮತಿಸುತ್ತದೆ.\n\nಹೊಂದಾಣಿಕೆಯಾಗುವ ಕ್ಯಾರಿಯರ್ ಮೋಡೆಮ್ ಸಂರಚನೆ ಕಂಡುಬಂದರೆ, ರೀಸ್ಟಾರ್ಟ್ ಮಾಡದೆಯೇ ಅದು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ಅನ್ವಯವಾಗುತ್ತದೆ.</string>
+    <string name="ims_enable_button">ಸಕ್ರಿಯಗೊಳಿಸಿ</string>
+    <string name="modem_title">ಬೂಟ್‌ನಲ್ಲಿ ಮೋಡೆಮ್ ಮರು-ಅನ್ವಯಿಸಿ</string>
+    <string name="modem_summary">ಪ್ರತಿ ರೀಬೂಟ್ ನಂತರ IMS ಮೋಡೆಮ್ ಸಂರಚನೆಯನ್ನು ಮರು-ಅನ್ವಯಿಸಬೇಕಾದ ಕ್ಯಾರಿಯರ್‌ಗಳಿಗೆ ಪರಿಹಾರ</string>
+    <string name="sony_modem_notification">ಮೋಡೆಮ್ ಬೂಟ್ ಅಧಿಸೂಚನೆ</string>
+    <string name="sony_modem_notification_summary">ಬೂಟ್ ಆದ ನಂತರ Customization Selector ಸ್ಥಿತಿ ಅಧಿಸೂಚನೆಯನ್ನು ತೋರಿಸಿ</string>
+    <string name="modem_switcher_activity">ಮೋಡೆಮ್ ಸ್ವಿಚರ್</string>
+    <string name="modem_switcher_activity_summary">ಕ್ಯಾರಿಯರ್ ಮೋಡೆಮ್ ಸಂರಚನೆಯನ್ನು ಹಸ್ತಚಾಲಿತವಾಗಿ ಆಯ್ಕೆಮಾಡಿ</string>
+    <string name="network_switcher_service">ಸ್ವಯಂ ನೆಟ್‌ವರ್ಕ್ ಸ್ವಿಚರ್</string>
+    <string name="ns_summary">ಆರಂಭಿಕ LTE ಸಂಪರ್ಕದಲ್ಲಿ ವಿಫಲವಾಗುವ SIM ಗಳಿಗಾಗಿ ತಾತ್ಕಾಲಿಕವಾಗಿ 3G ನಲ್ಲಿ ಬೂಟ್ ಮಾಡಿ ಮತ್ತು ನೋಂದಣಿಯ ನಂತರ LTE ಗೆ ಹಿಂತಿರುಗಿ</string>
+    <string name="sim_slot">SIM ಸ್ಲಾಟ್</string>
+    <string name="sim_slot_summary">ಆದ್ಯತೆಯ SIM ಸ್ಲಾಟ್:</string>
+    <string name="sim_slot_invalid">ಅಮಾನ್ಯ</string>
+    <string name="logs">ಮೋಡೆಮ್ ಲಾಗ್‌ಗಳು</string>
+    <string name="logs_summary">Customization Selector ರೋಗನಿರ್ಣಯ ಲಾಗ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಿ</string>
+</resources>

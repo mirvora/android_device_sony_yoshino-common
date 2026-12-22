@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">పనితీరు, టచ్‌స్క్రీన్, NFC మరియు మోడెమ్ సెట్టింగ్‌లు</string>
+
+    <string name="perf_category">పనితీరు</string>
+    <string name="perf_profile">పనితీరు ప్రొఫైల్</string>
+    <string name="perf_profile_failed">పనితీరు ప్రొఫైల్ మార్చడం సాధ్యం కాలేదు</string>
+    <string name="perf_profile_performance_title">పనితీరు ప్రొఫైల్</string>
+    <string name="perf_profile_performance_warning">ఇది పెద్ద కోర్లను 2.04 GHz కు బదులుగా 2.46 GHz వద్ద ఉండటానికి అనుమతిస్తుంది. లోడ్ ఉన్నప్పుడు ఫోన్ ఎక్కువగా వేడెక్కుతుంది మరియు ఎక్కువ కరెంట్ తీసుకుంటుంది, ఇది పాత బ్యాటరీలో తక్కువ ఛార్జ్ వద్ద ఆకస్మికంగా షట్‌డౌన్ కావడానికి కారణం కావచ్చు. తక్కువ బ్యాటరీ మరియు ఉష్ణ రక్షణ సక్రియంగా ఉంటాయి. షట్‌డౌన్‌లు కనిపిస్తే తిరిగి సమతుల్యం లేదా బ్యాటరీ సేవర్‌కు మారండి.</string>
+    <string name="perf_profile_use_performance">పనితీరును ఉపయోగించు</string>
+
+    <string-array name="perf_profile_entries">
+        <item>బ్యాటరీ సేవర్ \u2014 పెద్ద కోర్లు 1.57 GHz, GPU 515 MHz</item>
+        <item>సమతుల్యం \u2014 పెద్ద కోర్లు 2.04 GHz, GPU 670 MHz</item>
+        <item>పనితీరు \u2014 పెద్ద కోర్లు 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">టచ్‌స్క్రీన్</string>
+    <string name="glove_mode">గ్లౌజ్ మోడ్</string>
+    <string name="glove_mode_summary">గ్లౌజులు ధరించినప్పుడు టచ్ సున్నితత్వాన్ని పెంచండి</string>
+    <string name="touch_power_saving">టచ్ పవర్ సేవింగ్</string>
+    <string name="touch_power_saving_summary">బ్యాటరీని ఆదా చేయడానికి టచ్ పోలింగ్ రేటును తగ్గించండి</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC కంట్రోలర్</string>
+    <string name="nfc_variant_auto_active">స్వయంచాలకంగా గుర్తించు (సక్రియం: %1$s)</string>
+    <string name="nfc_reboot_title">వర్తింపజేయడానికి రీబూట్ చేయండి</string>
+    <string name="nfc_reboot_message">NFC డ్రైవర్ బూట్ సమయంలో ఎంపిక చేయబడుతుంది, కాబట్టి మీరు ఫోన్‌ను రీస్టార్ట్ చేసిన తర్వాత ఇది అమల్లోకి వస్తుంది.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>స్వయంచాలకంగా గుర్తించు</item>
+        <item>NXP PN553 (గ్లోబల్)</item>
+        <item>Sony CXD224x / FeliCa (జపాన్)</item>
+    </string-array>
+
+    <string name="modem_ims_category">మోడెమ్ మరియు IMS</string>
+    <string name="modem_status_title">మోడెమ్ స్థితి</string>
+    <string name="modem_status_summary">సక్రియ క్యారియర్ అనుకూలీకరణ మరియు మోడెమ్ కాన్ఫిగరేషన్‌ను వీక్షించండి</string>
+    <string name="ims_title">IMS ఫీచర్లు</string>
+    <string name="ims_summary">మీ క్యారియర్ మద్దతు ఇచ్చినప్పుడు VoLTE మరియు Wi-Fi కాలింగ్‌ను ప్రారంభించండి</string>
+    <string name="ims_disable_title">IMS ఫీచర్లను నిలిపివేయాలా?</string>
+    <string name="ims_disable_message">మీరు VoLTE మరియు Wi-Fi కాలింగ్ వంటి క్యారియర్-నిర్దిష్ట ఫీచర్లను కోల్పోతారు మరియు మీ పరికరం ప్రాథమిక మొబైల్ డేటాతో డిఫాల్ట్ మోడెమ్ కాన్ఫిగరేషన్‌కు మారుతుంది.</string>
+    <string name="ims_disable_button">నిలిపివేయి</string>
+    <string name="ims_enable_title">IMS ఫీచర్లను ప్రారంభించాలా?</string>
+    <string name="ims_enable_message">మీ క్యారియర్ మద్దతు ఇచ్చినప్పుడు VoLTE మరియు Wi-Fi కాలింగ్ వంటి క్యారియర్-నిర్దిష్ట ఫీచర్లను ఉపయోగించడానికి ఇది మీ పరికరాన్ని అనుమతిస్తుంది.\n\nసరిపోయే క్యారియర్ మోడెమ్ కాన్ఫిగరేషన్ కనుగొనబడితే, రీస్టార్ట్ చేయకుండానే అది స్వయంచాలకంగా వర్తించబడుతుంది.</string>
+    <string name="ims_enable_button">ప్రారంభించు</string>
+    <string name="modem_title">బూట్‌లో మోడెమ్‌ను మళ్లీ వర్తింపజేయి</string>
+    <string name="modem_summary">ప్రతి రీబూట్ తర్వాత IMS మోడెమ్ కాన్ఫిగరేషన్‌ను మళ్లీ వర్తింపజేయాల్సిన క్యారియర్‌ల కోసం ప్రత్యామ్నాయ పరిష్కారం</string>
+    <string name="sony_modem_notification">మోడెమ్ బూట్ నోటిఫికేషన్</string>
+    <string name="sony_modem_notification_summary">బూట్ తర్వాత Customization Selector స్థితి నోటిఫికేషన్‌ను చూపించు</string>
+    <string name="modem_switcher_activity">మోడెమ్ స్విచర్</string>
+    <string name="modem_switcher_activity_summary">క్యారియర్ మోడెమ్ కాన్ఫిగరేషన్‌ను మాన్యువల్‌గా ఎంచుకోండి</string>
+    <string name="network_switcher_service">ఆటో నెట్‌వర్క్ స్విచర్</string>
+    <string name="ns_summary">ప్రారంభ LTE అనుసంధానంలో విఫలమయ్యే SIM ల కోసం తాత్కాలికంగా 3G లో బూట్ చేసి రిజిస్ట్రేషన్ తర్వాత తిరిగి LTE కి మారండి</string>
+    <string name="sim_slot">SIM స్లాట్</string>
+    <string name="sim_slot_summary">ప్రాధాన్య SIM స్లాట్:</string>
+    <string name="sim_slot_invalid">చెల్లనిది</string>
+    <string name="logs">మోడెమ్ లాగ్‌లు</string>
+    <string name="logs_summary">Customization Selector డయాగ్నోస్టిక్ లాగ్‌లను వీక్షించండి</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Izilungiselelo zokusebenza, isikrini sokuthinta, i-NFC nemodem</string>
+
+    <string name="perf_category">Ukusebenza</string>
+    <string name="perf_profile">Iphrofayela yokusebenza</string>
+    <string name="perf_profile_failed">Ayikwazanga ukushintsha iphrofayela yokusebenza</string>
+    <string name="perf_profile_performance_title">Iphrofayela yokusebenza</string>
+    <string name="perf_profile_performance_warning">Lokhu kuvumela ama-core amakhulu ukuthi ahlale ku-2.46 GHz esikhundleni sika-2.04 GHz. Ifoni iyashisa kakhulu futhi idonse amandla amaningi uma isebenza kanzima, okungabangela ukuzicisha kungazelelwe uma ibhethri eselidala seliphansi. Ukuvikelwa kwebhethri eliphansi nokushisa kuhlala kusebenza. Buyela kokuthi Okulinganiselwe noma Isilondolozi sebhethri uma ubona ukuzicisha.</string>
+    <string name="perf_profile_use_performance">Sebenzisa Ukusebenza</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Isilondolozi sebhethri \u2014 Ama-core amakhulu 1.57 GHz, GPU 515 MHz</item>
+        <item>Okulinganiselwe \u2014 Ama-core amakhulu 2.04 GHz, GPU 670 MHz</item>
+        <item>Ukusebenza \u2014 Ama-core amakhulu 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Isikrini sokuthinta</string>
+    <string name="glove_mode">Imodi yamagilavu</string>
+    <string name="glove_mode_summary">Khulisa ukuzwela kokuthinta uma ugqoke amagilavu</string>
+    <string name="touch_power_saving">Ukonga amandla okuthinta</string>
+    <string name="touch_power_saving_summary">Yehlisa izinga lokuhlola ukuthinta ukuze wonge ibhethri</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Isilawuli se-NFC</string>
+    <string name="nfc_variant_auto_active">Thola ngokuzenzakalelayo (okusebenzayo: %1$s)</string>
+    <string name="nfc_reboot_title">Qala kabusha ukuze usebenzise</string>
+    <string name="nfc_reboot_message">Idrayiva ye-NFC ikhethwa uma ifoni iqala, ngakho lokhu kuzosebenza ngemva kokuqala ifoni kabusha.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Thola ngokuzenzakalelayo</item>
+        <item>NXP PN553 (emhlabeni jikelele)</item>
+        <item>Sony CXD224x / FeliCa (e-Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Imodem ne-IMS</string>
+    <string name="modem_status_title">Isimo semodem</string>
+    <string name="modem_status_summary">Buka ukwenza ngokwezifiso komnikezeli wenethiwekhi osebenzayo nokumiswa kwemodem</string>
+    <string name="ims_title">Izici ze-IMS</string>
+    <string name="ims_summary">Nika amandla i-VoLTE namakholi e-Wi-Fi uma kusekelwa umnikezeli wakho wenethiwekhi</string>
+    <string name="ims_disable_title">Khubaza izici ze-IMS?</string>
+    <string name="ims_disable_message">Uzolahlekelwa izici eziqondene nomnikezeli wenethiwekhi njenge-VoLTE namakholi e-Wi-Fi, futhi idivayisi yakho izoshintshela ekumisweni kwemodem okuzenzakalelayo okunedatha yeselula eyisisekelo.</string>
+    <string name="ims_disable_button">Khubaza</string>
+    <string name="ims_enable_title">Nika amandla izici ze-IMS?</string>
+    <string name="ims_enable_message">Lokhu kuvumela idivayisi yakho ukuthi isebenzise izici eziqondene nomnikezeli wenethiwekhi njenge-VoLTE namakholi e-Wi-Fi uma kusekelwa umnikezeli wakho wenethiwekhi.\n\nUma kutholakala ukumiswa kwemodem komnikezeli okufanayo, kuzosetshenziswa ngokuzenzakalelayo ngaphandle kokuqala kabusha.</string>
+    <string name="ims_enable_button">Nika amandla</string>
+    <string name="modem_title">Phinda usebenzise imodem ekuqaleni</string>
+    <string name="modem_summary">Isixazululo sabanikezeli benethiwekhi ukumiswa kwabo kwemodem ye-IMS okufanele kuphindwe kusetshenziswe njalo ngemva kokuqala kabusha</string>
+    <string name="sony_modem_notification">Isaziso sokuqala kwemodem</string>
+    <string name="sony_modem_notification_summary">Bonisa isaziso sesimo se-Customization Selector ngemva kokuqala</string>
+    <string name="modem_switcher_activity">Isishintshi semodem</string>
+    <string name="modem_switcher_activity_summary">Khetha mathupha ukumiswa kwemodem komnikezeli wenethiwekhi</string>
+    <string name="network_switcher_service">Isishintshi senethiwekhi esizenzakalelayo</string>
+    <string name="ns_summary">Qala okwesikhashana ku-3G bese ubuyela ku-LTE ngemva kokubhalisa kuma-SIM ahluleka ukuxhuma ku-LTE ekuqaleni</string>
+    <string name="sim_slot">Isikhala se-SIM</string>
+    <string name="sim_slot_summary">Isikhala se-SIM esincanyelwayo:</string>
+    <string name="sim_slot_invalid">Akulungile</string>
+    <string name="logs">Amalogi emodem</string>
+    <string name="logs_summary">Buka amalogi okuhlola e-Customization Selector</string>
+</resources>

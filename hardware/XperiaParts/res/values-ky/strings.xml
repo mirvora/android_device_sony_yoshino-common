@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Өндүрүмдүүлүк, сенсордук экран, NFC жана модем жөндөөлөрү</string>
+
+    <string name="perf_category">Өндүрүмдүүлүк</string>
+    <string name="perf_profile">Өндүрүмдүүлүк профили</string>
+    <string name="perf_profile_failed">Өндүрүмдүүлүк профилин өзгөртүү мүмкүн болгон жок</string>
+    <string name="perf_profile_performance_title">Өндүрүмдүүлүк профили</string>
+    <string name="perf_profile_performance_warning">Бул чоң ядролордун 2.04 GHz ордуна 2.46 GHz жыштыгында иштешине мүмкүндүк берет. Телефон жүктөмдө көбүрөөк ысып, көбүрөөк ток сарптайт; эскирген батареяда кубат азайганда капыстан өчүп калышы мүмкүн. Төмөн кубаттан жана ысып кетүүдөн коргоо иштей берет. Өчүп калуулар байкалса, «Тең салмактуу» же «Батареяны үнөмдөө» профилине кайтыңыз.</string>
+    <string name="perf_profile_use_performance">«Өндүрүмдүүлүк» профилин колдонуу</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Батареяны үнөмдөө \u2014 Чоң ядролор 1.57 GHz, GPU 515 MHz</item>
+        <item>Тең салмактуу \u2014 Чоң ядролор 2.04 GHz, GPU 670 MHz</item>
+        <item>Өндүрүмдүүлүк \u2014 Чоң ядролор 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Сенсордук экран</string>
+    <string name="glove_mode">Мээлей режими</string>
+    <string name="glove_mode_summary">Мээлей кийгенде сенсордун сезгичтигин жогорулатуу</string>
+    <string name="touch_power_saving">Сенсор кубатын үнөмдөө</string>
+    <string name="touch_power_saving_summary">Батареяны үнөмдөө үчүн тийүүнү сурамжылоо жыштыгын азайтуу</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC контроллери</string>
+    <string name="nfc_variant_auto_active">Автоматтык түрдө аныктоо (жигердүү: %1$s)</string>
+    <string name="nfc_reboot_title">Колдонуу үчүн кайра иштетиңиз</string>
+    <string name="nfc_reboot_message">NFC драйвери жүктөө учурунда тандалат, андыктан бул өзгөрүү телефонду кайра иштеткенден кийин күчүнө кирет.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Автоматтык түрдө аныктоо</item>
+        <item>NXP PN553 (дүйнөлүк)</item>
+        <item>Sony CXD224x / FeliCa (Япония)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Модем жана IMS</string>
+    <string name="modem_status_title">Модем абалы</string>
+    <string name="modem_status_summary">Жигердүү оператор ыңгайлаштыруусун жана модем конфигурациясын көрүү</string>
+    <string name="ims_title">IMS функциялары</string>
+    <string name="ims_summary">Операторуңуз колдосо, VoLTE жана Wi-Fi аркылуу чалууну күйгүзүү</string>
+    <string name="ims_disable_title">IMS функцияларын өчүрөсүзбү?</string>
+    <string name="ims_disable_message">VoLTE жана Wi-Fi аркылуу чалуу сыяктуу операторго тиешелүү функцияларды жоготосуз, ал эми түзмөгүңүз негизги мобилдик дайындары бар демейки модем конфигурациясына өтөт.</string>
+    <string name="ims_disable_button">Өчүрүү</string>
+    <string name="ims_enable_title">IMS функцияларын күйгүзөсүзбү?</string>
+    <string name="ims_enable_message">Бул операторуңуз колдогондо түзмөгүңүзгө VoLTE жана Wi-Fi аркылуу чалуу сыяктуу операторго тиешелүү функцияларды колдонууга мүмкүндүк берет.\n\nШайкеш келген оператордун модем конфигурациясы табылса, ал кайра иштетпей эле автоматтык түрдө колдонулат.</string>
+    <string name="ims_enable_button">Күйгүзүү</string>
+    <string name="modem_title">Жүктөлгөндө модемди кайра колдонуу</string>
+    <string name="modem_summary">Ар бир кайра иштетүүдөн кийин IMS модем конфигурациясын кайра колдонуу талап кылынган операторлор үчүн айланып өтүүчү чечим</string>
+    <string name="sony_modem_notification">Модемдин жүктөө билдирмеси</string>
+    <string name="sony_modem_notification_summary">Жүктөлгөндөн кийин Customization Selector абалы тууралуу билдирмени көрсөтүү</string>
+    <string name="modem_switcher_activity">Модем которгучу</string>
+    <string name="modem_switcher_activity_summary">Оператордун модем конфигурациясын кол менен тандоо</string>
+    <string name="network_switcher_service">Автоматтык тармак которгучу</string>
+    <string name="ns_summary">Баштапкы LTE туташуусу ишке ашпаган SIM-карталар үчүн убактылуу 3G менен жүктөлүп, катталгандан кийин LTE тармагына кайра өтүү</string>
+    <string name="sim_slot">SIM уячасы</string>
+    <string name="sim_slot_summary">Артыкчылыктуу SIM уячасы:</string>
+    <string name="sim_slot_invalid">Жараксыз</string>
+    <string name="logs">Модем журналдары</string>
+    <string name="logs_summary">Customization Selector диагностикалык журналдарын көрүү</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Suorituskyvyn, kosketusnäytön, NFC:n ja modeemin asetukset</string>
+
+    <string name="perf_category">Suorituskyky</string>
+    <string name="perf_profile">Suorituskykyprofiili</string>
+    <string name="perf_profile_failed">Suorituskykyprofiilia ei voitu vaihtaa</string>
+    <string name="perf_profile_performance_title">Suorituskykyprofiili</string>
+    <string name="perf_profile_performance_warning">Tämä sallii suurten ydinten pysyä 2,46 GHz:n taajuudella 2,04 GHz:n sijaan. Puhelin lämpenee enemmän ja kuluttaa enemmän virtaa kuormituksessa, mikä voi kuluneella akulla aiheuttaa äkillisen sammumisen alhaisella varaustasolla. Alhaisen akun ja lämpösuojauksen suojaukset pysyvät käytössä. Vaihda takaisin Tasapainotettu- tai Virransäästö-tilaan, jos sammumisia ilmenee.</string>
+    <string name="perf_profile_use_performance">Käytä suorituskykytilaa</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Virransäästö \u2014 Suuret ytimet 1,57 GHz, GPU 515 MHz</item>
+        <item>Tasapainotettu \u2014 Suuret ytimet 2,04 GHz, GPU 670 MHz</item>
+        <item>Suorituskyky \u2014 Suuret ytimet 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Kosketusnäyttö</string>
+    <string name="glove_mode">Käsinetila</string>
+    <string name="glove_mode_summary">Lisää kosketusherkkyyttä käsineitä käytettäessä</string>
+    <string name="touch_power_saving">Kosketusnäytön virransäästö</string>
+    <string name="touch_power_saving_summary">Pienennä kosketuksen kyselytaajuutta akun säästämiseksi</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC-ohjain</string>
+    <string name="nfc_variant_auto_active">Tunnista automaattisesti (käytössä: %1$s)</string>
+    <string name="nfc_reboot_title">Ota käyttöön käynnistämällä uudelleen</string>
+    <string name="nfc_reboot_message">NFC-ajuri valitaan käynnistyksen yhteydessä, joten muutos tulee voimaan puhelimen uudelleenkäynnistyksen jälkeen.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Tunnista automaattisesti</item>
+        <item>NXP PN553 (globaali)</item>
+        <item>Sony CXD224x / FeliCa (Japani)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modeemi ja IMS</string>
+    <string name="modem_status_title">Modeemin tila</string>
+    <string name="modem_status_summary">Näytä aktiivinen operaattorimukautus ja modeemimääritys</string>
+    <string name="ims_title">IMS-ominaisuudet</string>
+    <string name="ims_summary">Ota VoLTE ja Wi-Fi-puhelut käyttöön, jos operaattorisi tukee niitä</string>
+    <string name="ims_disable_title">Poistetaanko IMS-ominaisuudet käytöstä?</string>
+    <string name="ims_disable_message">Menetät operaattorikohtaiset ominaisuudet, kuten VoLTE- ja Wi-Fi-puhelut, ja laite vaihtaa oletusmodeemimääritykseen, jossa on vain perusmobiilidata.</string>
+    <string name="ims_disable_button">Poista käytöstä</string>
+    <string name="ims_enable_title">Otetaanko IMS-ominaisuudet käyttöön?</string>
+    <string name="ims_enable_message">Tämä sallii laitteen käyttää operaattorikohtaisia ominaisuuksia, kuten VoLTE- ja Wi-Fi-puheluita, kun operaattorisi tukee niitä.\n\nJos vastaava operaattorin modeemimääritys löytyy, se otetaan käyttöön automaattisesti ilman uudelleenkäynnistystä.</string>
+    <string name="ims_enable_button">Ota käyttöön</string>
+    <string name="modem_title">Ota modeemi uudelleen käyttöön käynnistyksessä</string>
+    <string name="modem_summary">Kiertotapa operaattoreille, joiden IMS-modeemimääritys on otettava uudelleen käyttöön jokaisen uudelleenkäynnistyksen jälkeen</string>
+    <string name="sony_modem_notification">Modeemin käynnistysilmoitus</string>
+    <string name="sony_modem_notification_summary">Näytä Customization Selector -tilailmoitus käynnistyksen jälkeen</string>
+    <string name="modem_switcher_activity">Modeemin valitsin</string>
+    <string name="modem_switcher_activity_summary">Valitse operaattorin modeemimääritys manuaalisesti</string>
+    <string name="network_switcher_service">Automaattinen verkonvaihtaja</string>
+    <string name="ns_summary">Käynnistä väliaikaisesti 3G-verkossa ja vaihda takaisin LTE-verkkoon rekisteröitymisen jälkeen SIM-korteille, joiden ensimmäinen LTE-liittyminen epäonnistuu</string>
+    <string name="sim_slot">SIM-korttipaikka</string>
+    <string name="sim_slot_summary">Ensisijainen SIM-korttipaikka:</string>
+    <string name="sim_slot_invalid">Virheellinen</string>
+    <string name="logs">Modeemilokit</string>
+    <string name="logs_summary">Näytä Customization Selector -diagnostiikkalokit</string>
+</resources>

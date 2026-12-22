@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Errendimenduaren, ukipen-pantailaren, NFCren eta modemaren ezarpenak</string>
+
+    <string name="perf_category">Errendimendua</string>
+    <string name="perf_profile">Errendimendu-profila</string>
+    <string name="perf_profile_failed">Ezin izan da errendimendu-profila aldatu</string>
+    <string name="perf_profile_performance_title">Errendimendu-profila</string>
+    <string name="perf_profile_performance_warning">Honek nukleo handiak 2,04 GHz-en ordez 2,46 GHz-en mantentzea ahalbidetzen du. Telefonoa gehiago berotzen da eta korronte gehiago kontsumitzen du kargapean; bateria higatuta badago, bateria baxuan bat-batean itzaltzea eragin dezake. Bateria baxuaren eta tenperaturaren babesak aktibo jarraitzen dute. Itzaltzeak ikusten badituzu, itzuli Orekatua edo Bateria-aurrezlea profilera.</string>
+    <string name="perf_profile_use_performance">Erabili Errendimendua</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Bateria-aurrezlea \u2014 Nukleo handiak 1,57 GHz, GPU 515 MHz</item>
+        <item>Orekatua \u2014 Nukleo handiak 2,04 GHz, GPU 670 MHz</item>
+        <item>Errendimendua \u2014 Nukleo handiak 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Ukipen-pantaila</string>
+    <string name="glove_mode">Eskularru modua</string>
+    <string name="glove_mode_summary">Handitu ukipen-sentikortasuna eskularruak jantzita dituzunean</string>
+    <string name="touch_power_saving">Ukipenaren energia-aurreztea</string>
+    <string name="touch_power_saving_summary">Murriztu ukipenaren laginketa-maiztasuna bateria aurrezteko</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC kontrolatzailea</string>
+    <string name="nfc_variant_auto_active">Detektatu automatikoki (aktibo: %1$s)</string>
+    <string name="nfc_reboot_title">Berrabiarazi aplikatzeko</string>
+    <string name="nfc_reboot_message">NFC kontrolatzailea abioan hautatzen da; beraz, aldaketa telefonoa berrabiarazi ondoren aplikatuko da.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Detektatu automatikoki</item>
+        <item>NXP PN553 (globala)</item>
+        <item>Sony CXD224x / FeliCa (Japonia)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modema eta IMS</string>
+    <string name="modem_status_title">Modemaren egoera</string>
+    <string name="modem_status_summary">Ikusi operadorearen pertsonalizazio aktiboa eta modemaren konfigurazioa</string>
+    <string name="ims_title">IMS eginbideak</string>
+    <string name="ims_summary">Gaitu VoLTE eta Wi-Fi deiak zure operadoreak onartzen baditu</string>
+    <string name="ims_disable_title">Desgaitu IMS eginbideak?</string>
+    <string name="ims_disable_message">Operadorearen berariazko eginbideak galduko dituzu, hala nola VoLTE eta Wi-Fi deiak, eta gailua modemaren konfigurazio lehenetsira aldatuko da oinarrizko datu mugikorrekin.</string>
+    <string name="ims_disable_button">Desgaitu</string>
+    <string name="ims_enable_title">Gaitu IMS eginbideak?</string>
+    <string name="ims_enable_message">Honek zure gailuari operadorearen berariazko eginbideak erabiltzea ahalbidetzen dio, hala nola VoLTE eta Wi-Fi deiak, zure operadoreak onartzen baditu.\n\nOperadorearekin bat datorren modem-konfigurazioa aurkitzen bada, automatikoki aplikatuko da berrabiarazi gabe.</string>
+    <string name="ims_enable_button">Gaitu</string>
+    <string name="modem_title">Berriro aplikatu modema abioan</string>
+    <string name="modem_summary">Berrabiarazte bakoitzaren ondoren IMS modemaren konfigurazioa berriro aplikatu behar duten operadoreentzako konponbidea</string>
+    <string name="sony_modem_notification">Modemaren abio-jakinarazpena</string>
+    <string name="sony_modem_notification_summary">Erakutsi Customization Selector egoera-jakinarazpena abiatu ondoren</string>
+    <string name="modem_switcher_activity">Modem-hautatzailea</string>
+    <string name="modem_switcher_activity_summary">Aukeratu eskuz operadorearen modem-konfigurazioa</string>
+    <string name="network_switcher_service">Sare-aldagailu automatikoa</string>
+    <string name="ns_summary">Abiatu aldi baterako 3G sarean eta itzuli LTEra erregistratu ondoren hasierako LTE konexioan huts egiten duten SIM txarteletarako</string>
+    <string name="sim_slot">SIM erretena</string>
+    <string name="sim_slot_summary">Hobetsitako SIM erretena:</string>
+    <string name="sim_slot_invalid">Baliogabea</string>
+    <string name="logs">Modemaren erregistroak</string>
+    <string name="logs_summary">Ikusi Customization Selector diagnostiko-erregistroak</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Werkverrigting-, raakskerm-, NFC- en modeminstellings</string>
+
+    <string name="perf_category">Werkverrigting</string>
+    <string name="perf_profile">Werkverrigtingprofiel</string>
+    <string name="perf_profile_failed">Kon nie die werkverrigtingprofiel verander nie</string>
+    <string name="perf_profile_performance_title">Werkverrigtingprofiel</string>
+    <string name="perf_profile_performance_warning">Dit laat die groot kerns op 2.46 GHz bly in plaas van 2.04 GHz. Die foon word warmer en trek meer stroom onder las, wat op \'n verslete battery \'n skielike afskakeling by lae lading kan veroorsaak. Laebattery- en termiese beskerming bly aktief. Skakel terug na Gebalanseerd of Batterybespaarder as jy afskakelings opmerk.</string>
+    <string name="perf_profile_use_performance">Gebruik Werkverrigting</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Batterybespaarder \u2014 Groot kerns 1.57 GHz, GPU 515 MHz</item>
+        <item>Gebalanseerd \u2014 Groot kerns 2.04 GHz, GPU 670 MHz</item>
+        <item>Werkverrigting \u2014 Groot kerns 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Raakskerm</string>
+    <string name="glove_mode">Handskoenmodus</string>
+    <string name="glove_mode_summary">Verhoog raaksensitiwiteit wanneer handskoene gedra word</string>
+    <string name="touch_power_saving">Raakkragbesparing</string>
+    <string name="touch_power_saving_summary">Verlaag raakpeilingsfrekwensie om battery te bespaar</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC-beheerder</string>
+    <string name="nfc_variant_auto_active">Bespeur outomaties (aktief: %1$s)</string>
+    <string name="nfc_reboot_title">Herbegin om toe te pas</string>
+    <string name="nfc_reboot_message">Die NFC-drywer word tydens opstart gekies, dus tree dit in werking nadat jy die foon herbegin het.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Bespeur outomaties</item>
+        <item>NXP PN553 (wêreldwyd)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Modemstatus</string>
+    <string name="modem_status_summary">Bekyk aktiewe diensverskafferaanpassing en modemopstelling</string>
+    <string name="ims_title">IMS-kenmerke</string>
+    <string name="ims_summary">Aktiveer VoLTE en Wi-Fi-oproepe wanneer dit deur jou diensverskaffer ondersteun word</string>
+    <string name="ims_disable_title">Deaktiveer IMS-kenmerke?</string>
+    <string name="ims_disable_message">Jy sal diensverskafferspesifieke kenmerke soos VoLTE en Wi-Fi-oproepe verloor, en jou toestel sal oorskakel na die verstekmodemopstelling met basiese mobiele data.</string>
+    <string name="ims_disable_button">Deaktiveer</string>
+    <string name="ims_enable_title">Aktiveer IMS-kenmerke?</string>
+    <string name="ims_enable_message">Dit stel jou toestel in staat om diensverskafferspesifieke kenmerke soos VoLTE en Wi-Fi-oproepe te gebruik wanneer dit deur jou diensverskaffer ondersteun word.\n\nAs \'n bypassende diensverskaffer-modemopstelling gevind word, sal dit outomaties sonder herbegin toegepas word.</string>
+    <string name="ims_enable_button">Aktiveer</string>
+    <string name="modem_title">Pas modem weer toe by opstart</string>
+    <string name="modem_summary">Omweg vir diensverskaffers wie se IMS-modemopstelling ná elke herbegin weer toegepas moet word</string>
+    <string name="sony_modem_notification">Modem-opstartkennisgewing</string>
+    <string name="sony_modem_notification_summary">Wys Customization Selector-statuskennisgewing ná opstart</string>
+    <string name="modem_switcher_activity">Modemskakelaar</string>
+    <string name="modem_switcher_activity_summary">Kies \'n diensverskaffer-modemopstelling handmatig</string>
+    <string name="network_switcher_service">Outomatiese netwerkskakelaar</string>
+    <string name="ns_summary">Begin tydelik op 3G en skakel terug na LTE ná registrasie vir SIM-kaarte waarvan die aanvanklike LTE-koppeling misluk</string>
+    <string name="sim_slot">SIM-gleuf</string>
+    <string name="sim_slot_summary">Voorkeur-SIM-gleuf:</string>
+    <string name="sim_slot_invalid">Ongeldig</string>
+    <string name="logs">Modemlogboeke</string>
+    <string name="logs_summary">Bekyk Customization Selector-diagnostiese logboeke</string>
+</resources>

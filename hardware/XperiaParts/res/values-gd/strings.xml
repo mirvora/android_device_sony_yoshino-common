@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Roghainnean dèanadais, sgrìn-suathaidh, NFC is mòideim</string>
+
+    <string name="perf_category">Dèanadas</string>
+    <string name="perf_profile">Pròifil dèanadais</string>
+    <string name="perf_profile_failed">Cha b\' urrainn dhuinn a\' phròifil dèanadais atharrachadh</string>
+    <string name="perf_profile_performance_title">Pròifil dèanadais</string>
+    <string name="perf_profile_performance_warning">Leigidh seo leis na cridheachan mòra fuireach aig 2.46 GHz an àite 2.04 GHz. Bidh am fòn nas blàithe is tarraingidh e barrachd srutha fo luchd, agus air bataraidh caithte faodaidh seo am fòn a dhùnadh sìos gu h-obann nuair a bhios an teàrnadh ìosal. Fanaidh dìon a\' bhataraidh ìosail is dìon teothachd gnìomhach. Tionndaidh air ais gu Cothromaichte no Caomhnadh bataraidh ma dh\'fhaiceas tu dùnadh sìos obann.</string>
+    <string name="perf_profile_use_performance">Cleachd Dèanadas</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Caomhnadh bataraidh \u2014 Cridheachan mòra 1.57 GHz, GPU 515 MHz</item>
+        <item>Cothromaichte \u2014 Cridheachan mòra 2.04 GHz, GPU 670 MHz</item>
+        <item>Dèanadas \u2014 Cridheachan mòra 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Sgrìn-suathaidh</string>
+    <string name="glove_mode">Modh mhiotagan</string>
+    <string name="glove_mode_summary">Meudaich mothalachd suathaidh nuair a bhios miotagan ort</string>
+    <string name="touch_power_saving">Caomhnadh cumhachd suathaidh</string>
+    <string name="touch_power_saving_summary">Lùghdaich ìre shamplachaidh suathaidh gus bataraidh a chaomhnadh</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Rianadair NFC</string>
+    <string name="nfc_variant_auto_active">Lorg gu fèin-obrachail (gnìomhach: %1$s)</string>
+    <string name="nfc_reboot_title">Ath-thòisich gus a chur an sàs</string>
+    <string name="nfc_reboot_message">Thèid draibhear NFC a thaghadh aig àm tòiseachaidh, mar sin thèid seo an sàs an dèidh dhut am fòn ath-thòiseachadh.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Lorg gu fèin-obrachail</item>
+        <item>NXP PN553 (cruinneil)</item>
+        <item>Sony CXD224x / FeliCa (An t-Seapan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Mòideam is IMS</string>
+    <string name="modem_status_title">Staid a\' mhòideim</string>
+    <string name="modem_status_summary">Seall gnàthachadh gnìomhach an t-solaraiche is rèiteachadh a\' mhòideim</string>
+    <string name="ims_title">Feartan IMS</string>
+    <string name="ims_summary">Cuir VoLTE is gairmean Wi-Fi an comas ma chuireas do sholaraiche taic riutha</string>
+    <string name="ims_disable_title">A bheil thu airson feartan IMS a chur à comas?</string>
+    <string name="ims_disable_message">Caillidh tu feartan sònraichte don t-solaraiche leithid VoLTE is gairmean Wi-Fi, agus tionndaidhidh an t-inneal agad gu rèiteachadh bunaiteach a\' mhòideim le dàta gluasadach bunasach.</string>
+    <string name="ims_disable_button">Cuir à comas</string>
+    <string name="ims_enable_title">A bheil thu airson feartan IMS a chur an comas?</string>
+    <string name="ims_enable_message">Leigidh seo leis an inneal agad feartan sònraichte don t-solaraiche a chleachdadh leithid VoLTE is gairmean Wi-Fi ma chuireas do sholaraiche taic riutha.\n\nMa lorgar rèiteachadh mòideim a fhreagras air an t-solaraiche, thèid a chur an sàs gu fèin-obrachail gun ath-thòiseachadh.</string>
+    <string name="ims_enable_button">Cuir an comas</string>
+    <string name="modem_title">Cuir am mòideam an sàs a-rithist aig àm tòiseachaidh</string>
+    <string name="modem_summary">Fuasgladh airson solaraichean far am feumar rèiteachadh a\' mhòideim IMS a chur an sàs a-rithist an dèidh gach ath-thòiseachaidh</string>
+    <string name="sony_modem_notification">Brath tòiseachaidh a\' mhòideim</string>
+    <string name="sony_modem_notification_summary">Seall brath staid Customization Selector an dèidh tòiseachaidh</string>
+    <string name="modem_switcher_activity">Suidsear a\' mhòideim</string>
+    <string name="modem_switcher_activity_summary">Tagh rèiteachadh mòideim solaraiche a làimh</string>
+    <string name="network_switcher_service">Suidsear lìonraidh fèin-obrachail</string>
+    <string name="ns_summary">Tòisich air 3G rè ùine ghoirid is tionndaidh air ais gu LTE an dèidh clàraidh airson cairtean SIM a dh\'fhàilligeas ceangal tòiseachaidh LTE</string>
+    <string name="sim_slot">Sloc SIM</string>
+    <string name="sim_slot_summary">Sloc SIM as fheàrr leat:</string>
+    <string name="sim_slot_invalid">Mì-dhligheach</string>
+    <string name="logs">Logaichean a\' mhòideim</string>
+    <string name="logs_summary">Seall logaichean breithneachaidh Customization Selector</string>
+</resources>

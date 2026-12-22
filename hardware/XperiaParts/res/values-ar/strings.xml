@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">إعدادات الأداء وشاشة اللمس وNFC والمودم</string>
+
+    <string name="perf_category">الأداء</string>
+    <string name="perf_profile">ملف تعريف الأداء</string>
+    <string name="perf_profile_failed">تعذّر تغيير ملف تعريف الأداء</string>
+    <string name="perf_profile_performance_title">ملف تعريف الأداء</string>
+    <string name="perf_profile_performance_warning">يسمح ذلك للنوى الكبيرة بالبقاء عند تردد 2.46 GHz بدلاً من 2.04 GHz. سترتفع حرارة الهاتف ويسحب تياراً أعلى تحت الضغط، مما قد يسبب إيقاف تشغيل مفاجئاً عند انخفاض الشحن في البطارية المستهلكة. تبقى الحماية من انخفاض البطارية وارتفاع الحرارة نشطة. عُد إلى «متوازن» أو «توفير شحن البطارية» إذا لاحظت إيقاف تشغيل مفاجئاً.</string>
+    <string name="perf_profile_use_performance">استخدام وضع «الأداء»</string>
+
+    <string-array name="perf_profile_entries">
+        <item>توفير شحن البطارية \u2014 النوى الكبيرة 1.57 GHz، ‏GPU 515 MHz</item>
+        <item>متوازن \u2014 النوى الكبيرة 2.04 GHz، ‏GPU 670 MHz</item>
+        <item>الأداء \u2014 النوى الكبيرة 2.46 GHz، ‏GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">شاشة اللمس</string>
+    <string name="glove_mode">وضع القفازات</string>
+    <string name="glove_mode_summary">زيادة حساسية اللمس عند ارتداء القفازات</string>
+    <string name="touch_power_saving">توفير طاقة اللمس</string>
+    <string name="touch_power_saving_summary">تقليل معدل استطلاع اللمس لتوفير البطارية</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">وحدة تحكم NFC</string>
+    <string name="nfc_variant_auto_active">الاكتشاف تلقائياً (النشط: %1$s)</string>
+    <string name="nfc_reboot_title">أعد التشغيل للتطبيق</string>
+    <string name="nfc_reboot_message">يتم اختيار برنامج تشغيل NFC عند الإقلاع، لذا سيسري هذا التغيير بعد إعادة تشغيل الهاتف.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>الاكتشاف تلقائياً</item>
+        <item>NXP PN553 (عالمي)</item>
+        <item>Sony CXD224x / FeliCa (اليابان)</item>
+    </string-array>
+
+    <string name="modem_ims_category">المودم وIMS</string>
+    <string name="modem_status_title">حالة المودم</string>
+    <string name="modem_status_summary">عرض تخصيص شركة الاتصالات النشط وتكوين المودم</string>
+    <string name="ims_title">ميزات IMS</string>
+    <string name="ims_summary">تفعيل VoLTE والمكالمات عبر Wi-Fi عندما تدعمها شركة الاتصالات</string>
+    <string name="ims_disable_title">تعطيل ميزات IMS؟</string>
+    <string name="ims_disable_message">ستفقد الميزات الخاصة بشركة الاتصالات مثل VoLTE والمكالمات عبر Wi-Fi، وسيتحول جهازك إلى تكوين المودم الافتراضي مع بيانات الجوال الأساسية.</string>
+    <string name="ims_disable_button">تعطيل</string>
+    <string name="ims_enable_title">تفعيل ميزات IMS؟</string>
+    <string name="ims_enable_message">يسمح ذلك لجهازك باستخدام الميزات الخاصة بشركة الاتصالات مثل VoLTE والمكالمات عبر Wi-Fi عندما تدعمها شركة الاتصالات.\n\nإذا تم العثور على تكوين مودم مطابق لشركة الاتصالات، فسيتم تطبيقه تلقائياً دون إعادة التشغيل.</string>
+    <string name="ims_enable_button">تفعيل</string>
+    <string name="modem_title">إعادة تطبيق المودم عند الإقلاع</string>
+    <string name="modem_summary">حل بديل لشركات الاتصالات التي تتطلب إعادة تطبيق تكوين مودم IMS بعد كل إعادة تشغيل</string>
+    <string name="sony_modem_notification">إشعار إقلاع المودم</string>
+    <string name="sony_modem_notification_summary">عرض إشعار حالة Customization Selector بعد الإقلاع</string>
+    <string name="modem_switcher_activity">مبدّل المودم</string>
+    <string name="modem_switcher_activity_summary">اختيار تكوين مودم شركة الاتصالات يدوياً</string>
+    <string name="network_switcher_service">مبدّل الشبكة التلقائي</string>
+    <string name="ns_summary">الإقلاع مؤقتاً على شبكة 3G ثم التبديل إلى LTE بعد التسجيل لبطاقات SIM التي تفشل في الاتصال الأولي بشبكة LTE</string>
+    <string name="sim_slot">فتحة SIM</string>
+    <string name="sim_slot_summary">فتحة SIM المفضلة:</string>
+    <string name="sim_slot_invalid">غير صالح</string>
+    <string name="logs">سجلات المودم</string>
+    <string name="logs_summary">عرض سجلات تشخيص Customization Selector</string>
+</resources>

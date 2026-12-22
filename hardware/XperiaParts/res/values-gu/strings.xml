@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">પ્રદર્શન, ટચસ્ક્રીન, NFC અને મોડેમ સેટિંગ્સ</string>
+
+    <string name="perf_category">પ્રદર્શન</string>
+    <string name="perf_profile">પ્રદર્શન પ્રોફાઇલ</string>
+    <string name="perf_profile_failed">પ્રદર્શન પ્રોફાઇલ બદલી શકાઈ નથી</string>
+    <string name="perf_profile_performance_title">પ્રદર્શન પ્રોફાઇલ</string>
+    <string name="perf_profile_performance_warning">આ મોટા કોરને 2.04 GHz ને બદલે 2.46 GHz પર રહેવા દે છે. લોડ હેઠળ ફોન વધુ ગરમ થાય છે અને વધુ કરંટ ખેંચે છે, જે જૂની બૅટરીમાં ઓછા ચાર્જ પર અચાનક બંધ થવાનું કારણ બની શકે છે. ઓછી બૅટરી અને થર્મલ સુરક્ષા સક્રિય રહે છે. જો ફોન અચાનક બંધ થતો હોય, તો પાછા સંતુલિત અથવા બૅટરી સેવર પર સ્વિચ કરો.</string>
+    <string name="perf_profile_use_performance">પ્રદર્શનનો ઉપયોગ કરો</string>
+
+    <string-array name="perf_profile_entries">
+        <item>બૅટરી સેવર \u2014 મોટા કોર 1.57 GHz, GPU 515 MHz</item>
+        <item>સંતુલિત \u2014 મોટા કોર 2.04 GHz, GPU 670 MHz</item>
+        <item>પ્રદર્શન \u2014 મોટા કોર 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ટચસ્ક્રીન</string>
+    <string name="glove_mode">ગ્લવ મોડ</string>
+    <string name="glove_mode_summary">ગ્લવ્સ પહેર્યા હોય ત્યારે ટચ સંવેદનશીલતા વધારો</string>
+    <string name="touch_power_saving">ટચ પાવર સેવિંગ</string>
+    <string name="touch_power_saving_summary">બૅટરી બચાવવા માટે ટચ પોલિંગ દર ઘટાડો</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC નિયંત્રક</string>
+    <string name="nfc_variant_auto_active">આપમેળે શોધો (સક્રિય: %1$s)</string>
+    <string name="nfc_reboot_title">લાગુ કરવા માટે રીબૂટ કરો</string>
+    <string name="nfc_reboot_message">NFC ડ્રાઇવર બૂટ સમયે પસંદ કરવામાં આવે છે, તેથી તમે ફોન રીસ્ટાર્ટ કર્યા પછી આ લાગુ પડશે.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>આપમેળે શોધો</item>
+        <item>NXP PN553 (વૈશ્વિક)</item>
+        <item>Sony CXD224x / FeliCa (જાપાન)</item>
+    </string-array>
+
+    <string name="modem_ims_category">મોડેમ અને IMS</string>
+    <string name="modem_status_title">મોડેમ સ્થિતિ</string>
+    <string name="modem_status_summary">સક્રિય કૅરિયર કસ્ટમાઇઝેશન અને મોડેમ ગોઠવણી જુઓ</string>
+    <string name="ims_title">IMS સુવિધાઓ</string>
+    <string name="ims_summary">તમારા કૅરિયર દ્વારા સમર્થિત હોય ત્યારે VoLTE અને Wi-Fi કૉલિંગ સક્ષમ કરો</string>
+    <string name="ims_disable_title">IMS સુવિધાઓ અક્ષમ કરવી?</string>
+    <string name="ims_disable_message">તમે VoLTE અને Wi-Fi કૉલિંગ જેવી કૅરિયર-વિશિષ્ટ સુવિધાઓ ગુમાવશો, અને તમારું ઉપકરણ મૂળભૂત મોબાઇલ ડેટા સાથે ડિફૉલ્ટ મોડેમ ગોઠવણી પર સ્વિચ થઈ જશે.</string>
+    <string name="ims_disable_button">અક્ષમ કરો</string>
+    <string name="ims_enable_title">IMS સુવિધાઓ સક્ષમ કરવી?</string>
+    <string name="ims_enable_message">આ તમારા ઉપકરણને તમારા કૅરિયર દ્વારા સમર્થિત હોય ત્યારે VoLTE અને Wi-Fi કૉલિંગ જેવી કૅરિયર-વિશિષ્ટ સુવિધાઓનો ઉપયોગ કરવાની મંજૂરી આપે છે.\n\nજો મેળ ખાતી કૅરિયર મોડેમ ગોઠવણી મળી આવે, તો તે રીસ્ટાર્ટ કર્યા વિના આપમેળે લાગુ થઈ જશે.</string>
+    <string name="ims_enable_button">સક્ષમ કરો</string>
+    <string name="modem_title">બૂટ પર મોડેમ ફરીથી લાગુ કરો</string>
+    <string name="modem_summary">જે કૅરિયરનું IMS મોડેમ ગોઠવણી દરેક રીબૂટ પછી ફરીથી લાગુ કરવું પડે છે તેમના માટે ઉકેલ</string>
+    <string name="sony_modem_notification">મોડેમ બૂટ સૂચના</string>
+    <string name="sony_modem_notification_summary">બૂટ પછી Customization Selector સ્થિતિ સૂચના બતાવો</string>
+    <string name="modem_switcher_activity">મોડેમ સ્વિચર</string>
+    <string name="modem_switcher_activity_summary">મેન્યુઅલી કૅરિયર મોડેમ ગોઠવણી પસંદ કરો</string>
+    <string name="network_switcher_service">ઓટો નેટવર્ક સ્વિચર</string>
+    <string name="ns_summary">પ્રારંભિક LTE જોડાણમાં નિષ્ફળ જતા SIM માટે અસ્થાયી રૂપે 3G પર બૂટ કરો અને નોંધણી પછી પાછા LTE પર સ્વિચ કરો</string>
+    <string name="sim_slot">SIM સ્લોટ</string>
+    <string name="sim_slot_summary">પસંદગીનો SIM સ્લોટ:</string>
+    <string name="sim_slot_invalid">અમાન્ય</string>
+    <string name="logs">મોડેમ લૉગ્સ</string>
+    <string name="logs_summary">Customization Selector નિદાન લૉગ્સ જુઓ</string>
+</resources>

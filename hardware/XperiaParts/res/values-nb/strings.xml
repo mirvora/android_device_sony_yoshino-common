@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Innstillinger for ytelse, berøringsskjerm, NFC og modem</string>
+
+    <string name="perf_category">Ytelse</string>
+    <string name="perf_profile">Ytelsesprofil</string>
+    <string name="perf_profile_failed">Kunne ikke endre ytelsesprofilen</string>
+    <string name="perf_profile_performance_title">Ytelsesprofil</string>
+    <string name="perf_profile_performance_warning">Dette lar de store kjernene holde 2,46 GHz i stedet for 2,04 GHz. Telefonen blir varmere og trekker mer strøm under belastning, noe som med et slitt batteri kan føre til plutselig avslåing ved lavt batterinivå. Beskyttelse mot lavt batteri og overoppheting forblir aktiv. Bytt tilbake til Balansert eller Batterisparing hvis telefonen slår seg av.</string>
+    <string name="perf_profile_use_performance">Bruk Ytelse</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Batterisparing \u2014 Store kjerner 1,57 GHz, GPU 515 MHz</item>
+        <item>Balansert \u2014 Store kjerner 2,04 GHz, GPU 670 MHz</item>
+        <item>Ytelse \u2014 Store kjerner 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Berøringsskjerm</string>
+    <string name="glove_mode">Hanskemodus</string>
+    <string name="glove_mode_summary">Øk berøringsfølsomheten når du bruker hansker</string>
+    <string name="touch_power_saving">Strømsparing for berøringsskjerm</string>
+    <string name="touch_power_saving_summary">Reduser oppdateringsfrekvensen for berøring for å spare batteri</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC-kontroller</string>
+    <string name="nfc_variant_auto_active">Oppdag automatisk (aktiv: %1$s)</string>
+    <string name="nfc_reboot_title">Start på nytt for å bruke</string>
+    <string name="nfc_reboot_message">NFC-driveren velges ved oppstart, så dette trer i kraft etter at du har startet telefonen på nytt.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Oppdag automatisk</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Modemstatus</string>
+    <string name="modem_status_summary">Vis aktiv operatørtilpasning og modemkonfigurasjon</string>
+    <string name="ims_title">IMS-funksjoner</string>
+    <string name="ims_summary">Aktiver VoLTE og Wi-Fi-anrop når det støttes av operatøren din</string>
+    <string name="ims_disable_title">Deaktivere IMS-funksjoner?</string>
+    <string name="ims_disable_message">Du vil miste operatørspesifikke funksjoner som VoLTE og Wi-Fi-anrop, og enheten vil bytte til standard modemkonfigurasjon med grunnleggende mobildata.</string>
+    <string name="ims_disable_button">Deaktiver</string>
+    <string name="ims_enable_title">Aktivere IMS-funksjoner?</string>
+    <string name="ims_enable_message">Dette lar enheten bruke operatørspesifikke funksjoner som VoLTE og Wi-Fi-anrop når det støttes av operatøren din.\n\nHvis en samsvarende modemkonfigurasjon for operatøren blir funnet, blir den tatt i bruk automatisk uten omstart.</string>
+    <string name="ims_enable_button">Aktiver</string>
+    <string name="modem_title">Bruk modemkonfigurasjon på nytt ved oppstart</string>
+    <string name="modem_summary">Løsning for operatører der IMS-modemkonfigurasjonen må tas i bruk på nytt etter hver omstart</string>
+    <string name="sony_modem_notification">Varsel ved modemoppstart</string>
+    <string name="sony_modem_notification_summary">Vis statusvarsel fra Customization Selector etter oppstart</string>
+    <string name="modem_switcher_activity">Modemvelger</string>
+    <string name="modem_switcher_activity_summary">Velg modemkonfigurasjon for operatør manuelt</string>
+    <string name="network_switcher_service">Automatisk nettverksbytter</string>
+    <string name="ns_summary">Start midlertidig på 3G og bytt tilbake til LTE etter registrering for SIM-kort som mislykkes ved første LTE-tilkobling</string>
+    <string name="sim_slot">SIM-kortspor</string>
+    <string name="sim_slot_summary">Foretrukket SIM-kortspor:</string>
+    <string name="sim_slot_invalid">Ugyldig</string>
+    <string name="logs">Modemlogger</string>
+    <string name="logs_summary">Vis diagnoselogger for Customization Selector</string>
+</resources>

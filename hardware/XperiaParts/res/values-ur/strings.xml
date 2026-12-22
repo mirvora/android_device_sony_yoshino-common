@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">کارکردگی، ٹچ اسکرین، NFC اور موڈیم کی ترتیبات</string>
+
+    <string name="perf_category">کارکردگی</string>
+    <string name="perf_profile">کارکردگی پروفائل</string>
+    <string name="perf_profile_failed">کارکردگی پروفائل تبدیل نہیں ہو سکی</string>
+    <string name="perf_profile_performance_title">کارکردگی پروفائل</string>
+    <string name="perf_profile_performance_warning">اس سے بڑے کورز 2.04 GHz کے بجائے 2.46 GHz پر رہ سکتے ہیں۔ لوڈ کے دوران فون زیادہ گرم ہوتا ہے اور زیادہ کرنٹ کھینچتا ہے، جو پرانی بیٹری پر کم چارج ہونے کی صورت میں اچانک بند ہونے کا سبب بن سکتا ہے۔ کم بیٹری اور حرارت سے تحفظ فعال رہتا ہے۔ اگر اچانک بند ہونے کے مسائل نظر آئیں تو متوازن یا بیٹری سیور پر واپس آ جائیں۔</string>
+    <string name="perf_profile_use_performance">کارکردگی استعمال کریں</string>
+
+    <string-array name="perf_profile_entries">
+        <item>بیٹری سیور \u2014 بڑے کورز 1.57 GHz، ‏GPU 515 MHz</item>
+        <item>متوازن \u2014 بڑے کورز 2.04 GHz، ‏GPU 670 MHz</item>
+        <item>کارکردگی \u2014 بڑے کورز 2.46 GHz، ‏GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ٹچ اسکرین</string>
+    <string name="glove_mode">دستانہ موڈ</string>
+    <string name="glove_mode_summary">دستانے پہنے ہونے پر ٹچ کی حساسیت بڑھائیں</string>
+    <string name="touch_power_saving">ٹچ توانائی کی بچت</string>
+    <string name="touch_power_saving_summary">بیٹری بچانے کے لیے ٹچ پولنگ ریٹ کم کریں</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC کنٹرولر</string>
+    <string name="nfc_variant_auto_active">خودکار طور پر شناخت کریں (فعال: %1$s)</string>
+    <string name="nfc_reboot_title">لاگو کرنے کے لیے دوبارہ شروع کریں</string>
+    <string name="nfc_reboot_message">NFC ڈرائیور بوٹ کے وقت منتخب ہوتا ہے، اس لیے یہ تبدیلی فون دوبارہ شروع کرنے کے بعد نافذ ہوگی۔</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>خودکار طور پر شناخت کریں</item>
+        <item>NXP PN553 (عالمی)</item>
+        <item>Sony CXD224x / FeliCa (جاپان)</item>
+    </string-array>
+
+    <string name="modem_ims_category">موڈیم اور IMS</string>
+    <string name="modem_status_title">موڈیم کی حالت</string>
+    <string name="modem_status_summary">فعال کیریئر حسبِ ضرورت ترتیبات اور موڈیم کنفیگریشن دیکھیں</string>
+    <string name="ims_title">IMS خصوصیات</string>
+    <string name="ims_summary">جب آپ کا کیریئر سپورٹ کرے تو VoLTE اور Wi-Fi کالنگ فعال کریں</string>
+    <string name="ims_disable_title">IMS خصوصیات غیر فعال کریں؟</string>
+    <string name="ims_disable_message">آپ کیریئر کی مخصوص خصوصیات جیسے VoLTE اور Wi-Fi کالنگ سے محروم ہو جائیں گے، اور آپ کا آلہ بنیادی موبائل ڈیٹا کے ساتھ ڈیفالٹ موڈیم کنفیگریشن پر منتقل ہو جائے گا۔</string>
+    <string name="ims_disable_button">غیر فعال کریں</string>
+    <string name="ims_enable_title">IMS خصوصیات فعال کریں؟</string>
+    <string name="ims_enable_message">اس سے آپ کا آلہ کیریئر کی مخصوص خصوصیات جیسے VoLTE اور Wi-Fi کالنگ استعمال کر سکتا ہے جب آپ کا کیریئر انہیں سپورٹ کرے۔\n\nاگر مطابقت رکھنے والی کیریئر موڈیم کنفیگریشن مل جائے تو یہ دوبارہ شروع کیے بغیر خودکار طور پر لاگو ہو جائے گی۔</string>
+    <string name="ims_enable_button">فعال کریں</string>
+    <string name="modem_title">بوٹ پر موڈیم دوبارہ لاگو کریں</string>
+    <string name="modem_summary">ان کیریئرز کے لیے متبادل حل جن کی IMS موڈیم کنفیگریشن ہر بار دوبارہ شروع کرنے کے بعد دوبارہ لاگو کرنی پڑتی ہے</string>
+    <string name="sony_modem_notification">موڈیم بوٹ اطلاع</string>
+    <string name="sony_modem_notification_summary">بوٹ کے بعد Customization Selector کی حالت کی اطلاع دکھائیں</string>
+    <string name="modem_switcher_activity">موڈیم سوئچر</string>
+    <string name="modem_switcher_activity_summary">دستی طور پر کیریئر موڈیم کنفیگریشن منتخب کریں</string>
+    <string name="network_switcher_service">خودکار نیٹ ورک سوئچر</string>
+    <string name="ns_summary">ان SIM کارڈز کے لیے جو ابتدائی LTE کنکشن میں ناکام رہتے ہیں، عارضی طور پر 3G پر بوٹ کریں اور رجسٹریشن کے بعد LTE پر واپس آ جائیں</string>
+    <string name="sim_slot">SIM سلاٹ</string>
+    <string name="sim_slot_summary">ترجیحی SIM سلاٹ:</string>
+    <string name="sim_slot_invalid">غیر درست</string>
+    <string name="logs">موڈیم لاگز</string>
+    <string name="logs_summary">Customization Selector کے تشخیصی لاگز دیکھیں</string>
+</resources>

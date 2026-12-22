@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">कार्यप्रदर्शन, टचस्क्रीन, NFC आणि मॉडेम सेटिंग्ज</string>
+
+    <string name="perf_category">कार्यप्रदर्शन</string>
+    <string name="perf_profile">कार्यप्रदर्शन प्रोफाइल</string>
+    <string name="perf_profile_failed">कार्यप्रदर्शन प्रोफाइल बदलता आली नाही</string>
+    <string name="perf_profile_performance_title">कार्यप्रदर्शन प्रोफाइल</string>
+    <string name="perf_profile_performance_warning">यामुळे मोठे कोअर 2.04 GHz ऐवजी 2.46 GHz वर राहू शकतात. लोड असताना फोन अधिक गरम होतो आणि अधिक वीज वापरतो, ज्यामुळे जुन्या बॅटरीवर कमी चार्ज असताना फोन अचानक बंद होऊ शकतो. कमी बॅटरी आणि उष्णता संरक्षण सक्रिय राहते. फोन अचानक बंद होत असल्यास पुन्हा संतुलित किंवा बॅटरी सेव्हरवर स्विच करा.</string>
+    <string name="perf_profile_use_performance">कार्यप्रदर्शन वापरा</string>
+
+    <string-array name="perf_profile_entries">
+        <item>बॅटरी सेव्हर \u2014 मोठे कोअर 1.57 GHz, GPU 515 MHz</item>
+        <item>संतुलित \u2014 मोठे कोअर 2.04 GHz, GPU 670 MHz</item>
+        <item>कार्यप्रदर्शन \u2014 मोठे कोअर 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">टचस्क्रीन</string>
+    <string name="glove_mode">ग्लोव्ह मोड</string>
+    <string name="glove_mode_summary">हातमोजे घातलेले असताना टच संवेदनशीलता वाढवा</string>
+    <string name="touch_power_saving">टच पॉवर सेव्हिंग</string>
+    <string name="touch_power_saving_summary">बॅटरी वाचवण्यासाठी टच पोलिंग दर कमी करा</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC नियंत्रक</string>
+    <string name="nfc_variant_auto_active">आपोआप शोधा (सक्रिय: %1$s)</string>
+    <string name="nfc_reboot_title">लागू करण्यासाठी रीबूट करा</string>
+    <string name="nfc_reboot_message">NFC ड्रायव्हर बूटच्या वेळी निवडला जातो, त्यामुळे तुम्ही फोन रीस्टार्ट केल्यानंतर हे लागू होईल.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>आपोआप शोधा</item>
+        <item>NXP PN553 (जागतिक)</item>
+        <item>Sony CXD224x / FeliCa (जपान)</item>
+    </string-array>
+
+    <string name="modem_ims_category">मॉडेम आणि IMS</string>
+    <string name="modem_status_title">मॉडेम स्थिती</string>
+    <string name="modem_status_summary">सक्रिय कॅरियर कस्टमायझेशन आणि मॉडेम कॉन्फिगरेशन पहा</string>
+    <string name="ims_title">IMS वैशिष्ट्ये</string>
+    <string name="ims_summary">तुमच्या कॅरियरद्वारे समर्थित असताना VoLTE आणि Wi-Fi कॉलिंग सक्षम करा</string>
+    <string name="ims_disable_title">IMS वैशिष्ट्ये अक्षम करायची?</string>
+    <string name="ims_disable_message">तुम्ही VoLTE आणि Wi-Fi कॉलिंगसारखी कॅरियर-विशिष्ट वैशिष्ट्ये गमावाल, आणि तुमचे डिव्हाइस मूलभूत मोबाइल डेटासह डीफॉल्ट मॉडेम कॉन्फिगरेशनवर स्विच होईल.</string>
+    <string name="ims_disable_button">अक्षम करा</string>
+    <string name="ims_enable_title">IMS वैशिष्ट्ये सक्षम करायची?</string>
+    <string name="ims_enable_message">यामुळे तुमच्या कॅरियरद्वारे समर्थित असताना तुमच्या डिव्हाइसला VoLTE आणि Wi-Fi कॉलिंगसारखी कॅरियर-विशिष्ट वैशिष्ट्ये वापरता येतात.\n\nजुळणारे कॅरियर मॉडेम कॉन्फिगरेशन आढळल्यास, ते रीस्टार्ट न करता आपोआप लागू होईल.</string>
+    <string name="ims_enable_button">सक्षम करा</string>
+    <string name="modem_title">बूटवर मॉडेम पुन्हा लागू करा</string>
+    <string name="modem_summary">ज्या कॅरियरचे IMS मॉडेम कॉन्फिगरेशन प्रत्येक रीबूटनंतर पुन्हा लागू करावे लागते त्यांच्यासाठी उपाय</string>
+    <string name="sony_modem_notification">मॉडेम बूट सूचना</string>
+    <string name="sony_modem_notification_summary">बूटनंतर Customization Selector स्थिती सूचना दाखवा</string>
+    <string name="modem_switcher_activity">मॉडेम स्विचर</string>
+    <string name="modem_switcher_activity_summary">मॅन्युअली कॅरियर मॉडेम कॉन्फिगरेशन निवडा</string>
+    <string name="network_switcher_service">ऑटो नेटवर्क स्विचर</string>
+    <string name="ns_summary">प्रारंभिक LTE जोडणीत अयशस्वी होणाऱ्या SIM साठी तात्पुरते 3G वर बूट करा आणि नोंदणीनंतर परत LTE वर स्विच करा</string>
+    <string name="sim_slot">SIM स्लॉट</string>
+    <string name="sim_slot_summary">प्राधान्य असलेला SIM स्लॉट:</string>
+    <string name="sim_slot_invalid">अवैध</string>
+    <string name="logs">मॉडेम लॉग</string>
+    <string name="logs_summary">Customization Selector निदान लॉग पहा</string>
+</resources>

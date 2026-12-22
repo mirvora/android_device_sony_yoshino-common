@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">性能、触摸屏、NFC 和基带设置</string>
+
+    <string name="perf_category">性能</string>
+    <string name="perf_profile">性能配置</string>
+    <string name="perf_profile_failed">无法更改性能配置</string>
+    <string name="perf_profile_performance_title">性能模式</string>
+    <string name="perf_profile_performance_warning">开启后，大核频率可保持在 2.46 GHz（默认 2.04 GHz）。高负载下机身发热和功耗会明显增加，若电池已老化，低电量时可能会意外关机。低电量和温控保护仍会保持启用。如遇到异常关机，请切换回均衡模式或省电模式。</string>
+    <string name="perf_profile_use_performance">使用性能模式</string>
+
+    <string-array name="perf_profile_entries">
+        <item>省电模式 \u2014 大核 1.57 GHz，GPU 515 MHz</item>
+        <item>均衡模式 \u2014 大核 2.04 GHz，GPU 670 MHz</item>
+        <item>性能模式 \u2014 大核 2.46 GHz，GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">触摸屏</string>
+    <string name="glove_mode">手套模式</string>
+    <string name="glove_mode_summary">佩戴手套时提高触控灵敏度</string>
+    <string name="touch_power_saving">触控省电</string>
+    <string name="touch_power_saving_summary">降低触控采样率以节省电量</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC 控制器</string>
+    <string name="nfc_variant_auto_active">自动检测（当前：%1$s）</string>
+    <string name="nfc_reboot_title">重启后生效</string>
+    <string name="nfc_reboot_message">NFC 驱动在开机时加载，更改将在重启手机后生效。</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>自动检测</item>
+        <item>NXP PN553（国际版）</item>
+        <item>Sony CXD224x / FeliCa（日版）</item>
+    </string-array>
+
+    <string name="modem_ims_category">基带与 IMS</string>
+    <string name="modem_status_title">基带状态</string>
+    <string name="modem_status_summary">查看当前生效的运营商定制与基带配置</string>
+    <string name="ims_title">IMS 功能</string>
+    <string name="ims_summary">在运营商支持时启用 VoLTE 和 Wi-Fi 通话</string>
+    <string name="ims_disable_title">停用 IMS 功能？</string>
+    <string name="ims_disable_message">停用后将失去 VoLTE 和 Wi-Fi 通话等运营商专属功能，设备将切换至仅提供基础移动数据的默认基带配置。</string>
+    <string name="ims_disable_button">停用</string>
+    <string name="ims_enable_title">启用 IMS 功能？</string>
+    <string name="ims_enable_message">启用后，若运营商支持，设备即可使用 VoLTE 和 Wi-Fi 通话等运营商专属功能。\n\n如果检测到匹配的运营商基带配置，系统将自动应用，无需重启。</string>
+    <string name="ims_enable_button">启用</string>
+    <string name="modem_title">开机重新应用基带</string>
+    <string name="modem_summary">针对部分运营商每次重启后需重新应用 IMS 基带配置的兼容方案</string>
+    <string name="sony_modem_notification">基带开机通知</string>
+    <string name="sony_modem_notification_summary">开机后显示 Customization Selector 状态通知</string>
+    <string name="modem_switcher_activity">基带切换器</string>
+    <string name="modem_switcher_activity_summary">手动选择运营商基带配置</string>
+    <string name="network_switcher_service">自动网络切换</string>
+    <string name="ns_summary">开机时先接入 3G，注册网络后再切回 LTE，适用于初始 LTE 附着失败的 SIM 卡</string>
+    <string name="sim_slot">SIM 卡槽</string>
+    <string name="sim_slot_summary">首选 SIM 卡槽：</string>
+    <string name="sim_slot_invalid">无效</string>
+    <string name="logs">基带日志</string>
+    <string name="logs_summary">查看 Customization Selector 诊断日志</string>
+</resources>

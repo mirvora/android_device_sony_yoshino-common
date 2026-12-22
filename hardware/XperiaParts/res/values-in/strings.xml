@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Setelan performa, layar sentuh, NFC, dan modem</string>
+
+    <string name="perf_category">Performa</string>
+    <string name="perf_profile">Profil performa</string>
+    <string name="perf_profile_failed">Tidak dapat mengubah profil performa</string>
+    <string name="perf_profile_performance_title">Profil performa</string>
+    <string name="perf_profile_performance_warning">Opsi ini membuat core besar tetap berjalan pada 2,46 GHz alih-alih 2,04 GHz. Ponsel akan lebih hangat dan menarik arus lebih besar saat beban tinggi, yang pada baterai yang sudah aus dapat menyebabkan ponsel mati mendadak saat daya rendah. Perlindungan baterai lemah dan suhu tetap aktif. Beralihlah kembali ke Seimbang atau Penghemat baterai jika ponsel mengalami mati mendadak.</string>
+    <string name="perf_profile_use_performance">Gunakan Performa</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Penghemat baterai \u2014 Core besar 1,57 GHz, GPU 515 MHz</item>
+        <item>Seimbang \u2014 Core besar 2,04 GHz, GPU 670 MHz</item>
+        <item>Performa \u2014 Core besar 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Layar sentuh</string>
+    <string name="glove_mode">Mode sarung tangan</string>
+    <string name="glove_mode_summary">Tingkatkan sensitivitas sentuhan saat memakai sarung tangan</string>
+    <string name="touch_power_saving">Penghemat daya sentuh</string>
+    <string name="touch_power_saving_summary">Kurangi laju polling sentuhan untuk menghemat baterai</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Pengontrol NFC</string>
+    <string name="nfc_variant_auto_active">Deteksi otomatis (aktif: %1$s)</string>
+    <string name="nfc_reboot_title">Mulai ulang untuk menerapkan</string>
+    <string name="nfc_reboot_message">Driver NFC dipilih saat boot, sehingga perubahan ini mulai berlaku setelah Anda memulai ulang ponsel.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Deteksi otomatis</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Jepang)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Status modem</string>
+    <string name="modem_status_summary">Lihat kustomisasi operator dan konfigurasi modem yang aktif</string>
+    <string name="ims_title">Fitur IMS</string>
+    <string name="ims_summary">Aktifkan VoLTE dan panggilan Wi-Fi jika didukung oleh operator Anda</string>
+    <string name="ims_disable_title">Nonaktifkan fitur IMS?</string>
+    <string name="ims_disable_message">Anda akan kehilangan fitur khusus operator seperti VoLTE dan panggilan Wi-Fi, dan perangkat akan beralih ke konfigurasi modem bawaan dengan data seluler dasar.</string>
+    <string name="ims_disable_button">Nonaktifkan</string>
+    <string name="ims_enable_title">Aktifkan fitur IMS?</string>
+    <string name="ims_enable_message">Opsi ini memungkinkan perangkat menggunakan fitur khusus operator seperti VoLTE dan panggilan Wi-Fi jika didukung oleh operator Anda.\n\nJika konfigurasi modem operator yang cocok ditemukan, konfigurasi akan diterapkan secara otomatis tanpa memulai ulang.</string>
+    <string name="ims_enable_button">Aktifkan</string>
+    <string name="modem_title">Terapkan ulang modem saat boot</string>
+    <string name="modem_summary">Solusi sementara untuk operator yang konfigurasi modem IMS-nya harus diterapkan ulang setiap kali mulai ulang</string>
+    <string name="sony_modem_notification">Notifikasi boot modem</string>
+    <string name="sony_modem_notification_summary">Tampilkan notifikasi status Customization Selector setelah boot</string>
+    <string name="modem_switcher_activity">Pengalih modem</string>
+    <string name="modem_switcher_activity_summary">Pilih konfigurasi modem operator secara manual</string>
+    <string name="network_switcher_service">Pengalih jaringan otomatis</string>
+    <string name="ns_summary">Boot sementara di 3G lalu beralih kembali ke LTE setelah terdaftar untuk kartu SIM yang gagal terhubung ke LTE saat awal</string>
+    <string name="sim_slot">Slot SIM</string>
+    <string name="sim_slot_summary">Slot SIM pilihan:</string>
+    <string name="sim_slot_invalid">Tidak valid</string>
+    <string name="logs">Log modem</string>
+    <string name="logs_summary">Lihat log diagnostik Customization Selector</string>
+</resources>

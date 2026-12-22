@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">পারফরম্যান্স, টাচস্ক্রিন, NFC এবং মডেম সেটিংস</string>
+
+    <string name="perf_category">পারফরম্যান্স</string>
+    <string name="perf_profile">পারফরম্যান্স প্রোফাইল</string>
+    <string name="perf_profile_failed">পারফরম্যান্স প্রোফাইল পরিবর্তন করা যায়নি</string>
+    <string name="perf_profile_performance_title">পারফরম্যান্স প্রোফাইল</string>
+    <string name="perf_profile_performance_warning">এটি বড় কোরগুলোকে 2.04 GHz এর পরিবর্তে 2.46 GHz-এ থাকতে দেয়। লোডের সময় ফোন বেশি গরম হয় এবং বেশি কারেন্ট টানে, যা পুরোনো ব্যাটারিতে কম চার্জে হঠাৎ বন্ধ হয়ে যাওয়ার কারণ হতে পারে। কম ব্যাটারি এবং তাপীয় সুরক্ষা সক্রিয় থাকে। হঠাৎ বন্ধ হতে দেখলে ভারসাম্যপূর্ণ বা ব্যাটারি সেভারে ফিরে যান।</string>
+    <string name="perf_profile_use_performance">পারফরম্যান্স ব্যবহার করুন</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ব্যাটারি সেভার \u2014 বড় কোর 1.57 GHz, GPU 515 MHz</item>
+        <item>ভারসাম্যপূর্ণ \u2014 বড় কোর 2.04 GHz, GPU 670 MHz</item>
+        <item>পারফরম্যান্স \u2014 বড় কোর 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">টাচস্ক্রিন</string>
+    <string name="glove_mode">গ্লাভ মোড</string>
+    <string name="glove_mode_summary">গ্লাভস পরে থাকলে টাচ সংবেদনশীলতা বাড়ান</string>
+    <string name="touch_power_saving">টাচ পাওয়ার সেভিং</string>
+    <string name="touch_power_saving_summary">ব্যাটারি বাঁচাতে টাচ পোলিং রেট কমান</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC কন্ট্রোলার</string>
+    <string name="nfc_variant_auto_active">স্বয়ংক্রিয়ভাবে শনাক্ত করুন (সক্রিয়: %1$s)</string>
+    <string name="nfc_reboot_title">প্রয়োগ করতে রিবুট করুন</string>
+    <string name="nfc_reboot_message">বুট হওয়ার সময় NFC ড্রাইভার নির্বাচন করা হয়, তাই ফোন রিস্টার্ট করার পর এটি কার্যকর হবে।</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>স্বয়ংক্রিয়ভাবে শনাক্ত করুন</item>
+        <item>NXP PN553 (বৈশ্বিক)</item>
+        <item>Sony CXD224x / FeliCa (জাপান)</item>
+    </string-array>
+
+    <string name="modem_ims_category">মডেম ও IMS</string>
+    <string name="modem_status_title">মডেম স্ট্যাটাস</string>
+    <string name="modem_status_summary">সক্রিয় ক্যারিয়ার কাস্টমাইজেশন এবং মডেম কনফিগারেশন দেখুন</string>
+    <string name="ims_title">IMS বৈশিষ্ট্য</string>
+    <string name="ims_summary">আপনার ক্যারিয়ার সমর্থন করলে VoLTE এবং Wi-Fi কলিং সক্ষম করুন</string>
+    <string name="ims_disable_title">IMS বৈশিষ্ট্য অক্ষম করবেন?</string>
+    <string name="ims_disable_message">আপনি VoLTE এবং Wi-Fi কলিংয়ের মতো ক্যারিয়ার-নির্দিষ্ট বৈশিষ্ট্যগুলো হারাবেন এবং আপনার ডিভাইস সাধারণ মোবাইল ডেটাসহ ডিফল্ট মডেম কনফিগারেশনে চলে যাবে।</string>
+    <string name="ims_disable_button">অক্ষম করুন</string>
+    <string name="ims_enable_title">IMS বৈশিষ্ট্য সক্ষম করবেন?</string>
+    <string name="ims_enable_message">এটি আপনার ক্যারিয়ার সমর্থন করলে আপনার ডিভাইসকে VoLTE এবং Wi-Fi কলিংয়ের মতো ক্যারিয়ার-নির্দিষ্ট বৈশিষ্ট্য ব্যবহার করতে দেয়।\n\nকোনো মিল থাকা ক্যারিয়ার মডেম কনফিগারেশন পাওয়া গেলে, রিস্টার্ট ছাড়াই তা স্বয়ংক্রিয়ভাবে প্রয়োগ হবে।</string>
+    <string name="ims_enable_button">সক্ষম করুন</string>
+    <string name="modem_title">বুটে মডেম পুনরায় প্রয়োগ করুন</string>
+    <string name="modem_summary">যেসব ক্যারিয়ারের IMS মডেম কনফিগারেশন প্রতিটি রিবুটের পর পুনরায় প্রয়োগ করতে হয়, তাদের জন্য সমাধান</string>
+    <string name="sony_modem_notification">মডেম বুট বিজ্ঞপ্তি</string>
+    <string name="sony_modem_notification_summary">বুট হওয়ার পর Customization Selector স্ট্যাটাস বিজ্ঞপ্তি দেখান</string>
+    <string name="modem_switcher_activity">মডেম সুইচার</string>
+    <string name="modem_switcher_activity_summary">ম্যানুয়ালি একটি ক্যারিয়ার মডেম কনফিগারেশন বেছে নিন</string>
+    <string name="network_switcher_service">স্বয়ংক্রিয় নেটওয়ার্ক সুইচার</string>
+    <string name="ns_summary">যেসব SIM প্রাথমিক LTE সংযোগে ব্যর্থ হয়, সেগুলোর জন্য সাময়িকভাবে 3G-তে বুট করুন এবং নিবন্ধনের পর পুনরায় LTE-তে ফিরুন</string>
+    <string name="sim_slot">SIM স্লট</string>
+    <string name="sim_slot_summary">পছন্দের SIM স্লট:</string>
+    <string name="sim_slot_invalid">অবৈধ</string>
+    <string name="logs">মডেম লগ</string>
+    <string name="logs_summary">Customization Selector ডায়াগনস্টিক লগ দেখুন</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">הגדרות ביצועים, מסך מגע, NFC ומודם</string>
+
+    <string name="perf_category">ביצועים</string>
+    <string name="perf_profile">פרופיל ביצועים</string>
+    <string name="perf_profile_failed">לא ניתן לשנות את פרופיל הביצועים</string>
+    <string name="perf_profile_performance_title">פרופיל ביצועים</string>
+    <string name="perf_profile_performance_warning">פעולה זו מאפשרת לליבות הגדולות להישאר בתדר 2.46 GHz במקום 2.04 GHz. הטלפון יתחמם יותר ויצרוך יותר זרם תחת עומס, דבר שעלול לגרום לכיבוי פתאומי בסוללה שחוקה כאשר רמת הטעינה נמוכה. ההגנה מפני סוללה חלשה והתחממות יתר נשארת פעילה. אם מתרחשים כיבויים, חזור לפרופיל מאוזן או חיסכון בסוללה.</string>
+    <string name="perf_profile_use_performance">השתמש בפרופיל ביצועים</string>
+
+    <string-array name="perf_profile_entries">
+        <item>חיסכון בסוללה \u2014 ליבות גדולות 1.57 GHz, ‏GPU 515 MHz</item>
+        <item>מאוזן \u2014 ליבות גדולות 2.04 GHz, ‏GPU 670 MHz</item>
+        <item>ביצועים \u2014 ליבות גדולות 2.46 GHz, ‏GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">מסך מגע</string>
+    <string name="glove_mode">מצב כפפות</string>
+    <string name="glove_mode_summary">הגדלת רגישות המגע בעת לבישת כפפות</string>
+    <string name="touch_power_saving">חיסכון בצריכת המגע</string>
+    <string name="touch_power_saving_summary">הפחתת קצב הדגימה של המגע לחיסכון בסוללה</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">בקר NFC</string>
+    <string name="nfc_variant_auto_active">זיהוי אוטומטי (פעיל: %1$s)</string>
+    <string name="nfc_reboot_title">הפעלה מחדש להחלה</string>
+    <string name="nfc_reboot_message">מנהל ההתקן של NFC נבחר בעת האתחול, ולכן שינוי זה ייכנס לתוקף לאחר הפעלה מחדש של הטלפון.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>זיהוי אוטומטי</item>
+        <item>NXP PN553 (גלובלי)</item>
+        <item>Sony CXD224x / FeliCa (יפן)</item>
+    </string-array>
+
+    <string name="modem_ims_category">מודם ו-IMS</string>
+    <string name="modem_status_title">מצב המודם</string>
+    <string name="modem_status_summary">הצגת התאמת המפעיל הפעילה ותצורת המודם</string>
+    <string name="ims_title">תכונות IMS</string>
+    <string name="ims_summary">הפעלת VoLTE ושיחות Wi-Fi כאשר יש תמיכה מצד המפעיל שלך</string>
+    <string name="ims_disable_title">להשבית את תכונות IMS?</string>
+    <string name="ims_disable_message">תאבד תכונות ייחודיות למפעיל כגון VoLTE ושיחות Wi-Fi, והמכשיר יעבור לתצורת המודם המוגדרת כברירת מחדל עם נתונים סלולריים בסיסיים.</string>
+    <string name="ims_disable_button">השבת</string>
+    <string name="ims_enable_title">להפעיל את תכונות IMS?</string>
+    <string name="ims_enable_message">פעולה זו מאפשרת למכשיר להשתמש בתכונות ייחודיות למפעיל כגון VoLTE ושיחות Wi-Fi כאשר הן נתמכות על ידי המפעיל שלך.\n\nאם תימצא תצורת מודם מתאימה למפעיל, היא תוחל באופן אוטומטי ללא צורך בהפעלה מחדש.</string>
+    <string name="ims_enable_button">הפעל</string>
+    <string name="modem_title">החלת מודם מחדש באתחול</string>
+    <string name="modem_summary">פתרון עוקף למפעילים שתצורת מודם ה-IMS שלהם דורשת החלה מחדש לאחר כל הפעלה מחדש</string>
+    <string name="sony_modem_notification">התראת אתחול מודם</string>
+    <string name="sony_modem_notification_summary">הצגת התראת מצב של Customization Selector לאחר האתחול</string>
+    <string name="modem_switcher_activity">מחליף מודם</string>
+    <string name="modem_switcher_activity_summary">בחירה ידנית של תצורת מודם מפעיל</string>
+    <string name="network_switcher_service">מחליף רשת אוטומטי</string>
+    <string name="ns_summary">אתחול זמני ב-3G ומעבר חזרה ל-LTE לאחר רישום ברשת עבור כרטיסי SIM שבהם חיבור LTE ראשוני נכשל</string>
+    <string name="sim_slot">חריץ SIM</string>
+    <string name="sim_slot_summary">חריץ SIM מועדף:</string>
+    <string name="sim_slot_invalid">לא תקין</string>
+    <string name="logs">יומני מודם</string>
+    <string name="logs_summary">הצגת יומני אבחון של Customization Selector</string>
+</resources>

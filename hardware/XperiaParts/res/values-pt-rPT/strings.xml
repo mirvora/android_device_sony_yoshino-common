@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Definições de desempenho, ecrã tátil, NFC e modem</string>
+
+    <string name="perf_category">Desempenho</string>
+    <string name="perf_profile">Perfil de desempenho</string>
+    <string name="perf_profile_failed">Não foi possível alterar o perfil de desempenho</string>
+    <string name="perf_profile_performance_title">Perfil de desempenho</string>
+    <string name="perf_profile_performance_warning">Isto permite que os núcleos grandes se mantenham a 2,46 GHz em vez de 2,04 GHz. O telemóvel aquece mais e consome mais corrente sob carga, o que numa bateria desgastada pode provocar um encerramento súbito com carga baixa. As proteções térmica e de bateria fraca permanecem ativas. Volte a Equilibrado ou Poupança de bateria se notar encerramentos.</string>
+    <string name="perf_profile_use_performance">Usar Desempenho</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Poupança de bateria \u2014 Núcleos grandes 1,57 GHz, GPU 515 MHz</item>
+        <item>Equilibrado \u2014 Núcleos grandes 2,04 GHz, GPU 670 MHz</item>
+        <item>Desempenho \u2014 Núcleos grandes 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Ecrã tátil</string>
+    <string name="glove_mode">Modo de luvas</string>
+    <string name="glove_mode_summary">Aumentar a sensibilidade ao toque ao usar luvas</string>
+    <string name="touch_power_saving">Poupança de energia tátil</string>
+    <string name="touch_power_saving_summary">Reduzir a taxa de amostragem tátil para poupar bateria</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Controlador NFC</string>
+    <string name="nfc_variant_auto_active">Detetar automaticamente (ativo: %1$s)</string>
+    <string name="nfc_reboot_title">Reiniciar para aplicar</string>
+    <string name="nfc_reboot_message">O controlador NFC é escolhido no arranque, pelo que esta alteração entra em vigor após reiniciar o telemóvel.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Detetar automaticamente</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Japão)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem e IMS</string>
+    <string name="modem_status_title">Estado do modem</string>
+    <string name="modem_status_summary">Ver a personalização do operador e a configuração de modem ativas</string>
+    <string name="ims_title">Funcionalidades IMS</string>
+    <string name="ims_summary">Ativar VoLTE e chamadas Wi-Fi quando suportados pelo seu operador</string>
+    <string name="ims_disable_title">Desativar funcionalidades IMS?</string>
+    <string name="ims_disable_message">Irá perder funcionalidades específicas do operador, como VoLTE e chamadas Wi-Fi, e o seu dispositivo irá mudar para a configuração de modem predefinida com dados móveis básicos.</string>
+    <string name="ims_disable_button">Desativar</string>
+    <string name="ims_enable_title">Ativar funcionalidades IMS?</string>
+    <string name="ims_enable_message">Isto permite ao seu dispositivo utilizar funcionalidades específicas do operador, como VoLTE e chamadas Wi-Fi, quando suportados pelo seu operador.\n\nSe for encontrada uma configuração de modem correspondente ao operador, será aplicada automaticamente sem reiniciar.</string>
+    <string name="ims_enable_button">Ativar</string>
+    <string name="modem_title">Reaplicar modem no arranque</string>
+    <string name="modem_summary">Solução alternativa para operadores cuja configuração de modem IMS tem de ser reaplicada após cada reinício</string>
+    <string name="sony_modem_notification">Notificação de arranque do modem</string>
+    <string name="sony_modem_notification_summary">Mostrar notificação de estado do Customization Selector após o arranque</string>
+    <string name="modem_switcher_activity">Seletor de modem</string>
+    <string name="modem_switcher_activity_summary">Escolher manualmente uma configuração de modem de operador</string>
+    <string name="network_switcher_service">Seletor automático de rede</string>
+    <string name="ns_summary">Arrancar temporariamente em 3G e voltar a LTE após o registo, para cartões SIM que falham a ligação LTE inicial</string>
+    <string name="sim_slot">Ranhura SIM</string>
+    <string name="sim_slot_summary">Ranhura SIM preferida:</string>
+    <string name="sim_slot_invalid">Inválida</string>
+    <string name="logs">Registos do modem</string>
+    <string name="logs_summary">Ver os registos de diagnóstico do Customization Selector</string>
+</resources>

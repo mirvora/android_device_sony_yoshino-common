@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">성능, 터치스크린, NFC 및 모뎀 설정</string>
+
+    <string name="perf_category">성능</string>
+    <string name="perf_profile">성능 프로필</string>
+    <string name="perf_profile_failed">성능 프로필을 변경할 수 없습니다</string>
+    <string name="perf_profile_performance_title">성능 프로필</string>
+    <string name="perf_profile_performance_warning">빅 코어가 2.04 GHz 대신 2.46 GHz로 유지됩니다. 부하가 걸릴 때 기기 발열과 소비 전류가 증가하며, 노후된 배터리에서는 잔량이 낮을 때 갑자기 전원이 꺼질 수 있습니다. 저전력 및 발열 보호 기능은 계속 유지됩니다. 갑작스러운 전원 꺼짐이 발생하면 균형 또는 배터리 절약 모드로 전환하세요.</string>
+    <string name="perf_profile_use_performance">성능 사용</string>
+
+    <string-array name="perf_profile_entries">
+        <item>배터리 절약 \u2014 빅 코어 1.57 GHz, GPU 515 MHz</item>
+        <item>균형 \u2014 빅 코어 2.04 GHz, GPU 670 MHz</item>
+        <item>성능 \u2014 빅 코어 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">터치스크린</string>
+    <string name="glove_mode">장갑 모드</string>
+    <string name="glove_mode_summary">장갑을 착용한 상태에서 터치 감도를 높입니다</string>
+    <string name="touch_power_saving">터치 절전</string>
+    <string name="touch_power_saving_summary">배터리를 절약하기 위해 터치 폴링 레이트를 낮춥니다</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC 컨트롤러</string>
+    <string name="nfc_variant_auto_active">자동 감지(사용 중: %1$s)</string>
+    <string name="nfc_reboot_title">재부팅하여 적용</string>
+    <string name="nfc_reboot_message">NFC 드라이버는 부팅 시 선택되므로 기기를 다시 시작한 후 적용됩니다.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>자동 감지</item>
+        <item>NXP PN553 (글로벌)</item>
+        <item>Sony CXD224x / FeliCa (일본)</item>
+    </string-array>
+
+    <string name="modem_ims_category">모뎀 및 IMS</string>
+    <string name="modem_status_title">모뎀 상태</string>
+    <string name="modem_status_summary">활성화된 통신사 맞춤 설정 및 모뎀 구성 보기</string>
+    <string name="ims_title">IMS 기능</string>
+    <string name="ims_summary">통신사에서 지원하는 경우 VoLTE 및 Wi-Fi 통화 활성화</string>
+    <string name="ims_disable_title">IMS 기능을 비활성화하시겠습니까?</string>
+    <string name="ims_disable_message">VoLTE 및 Wi-Fi 통화와 같은 통신사 전용 기능을 사용할 수 없게 되며, 기기가 기본 모바일 데이터만 제공하는 기본 모뎀 구성으로 전환됩니다.</string>
+    <string name="ims_disable_button">비활성화</string>
+    <string name="ims_enable_title">IMS 기능을 활성화하시겠습니까?</string>
+    <string name="ims_enable_message">통신사에서 지원하는 경우 기기에서 VoLTE 및 Wi-Fi 통화와 같은 통신사 전용 기능을 사용할 수 있습니다.\n\n일치하는 통신사 모뎀 구성이 발견되면 재부팅 없이 자동으로 적용됩니다.</string>
+    <string name="ims_enable_button">활성화</string>
+    <string name="modem_title">부팅 시 모뎀 다시 적용</string>
+    <string name="modem_summary">재부팅할 때마다 IMS 모뎀 구성을 다시 적용해야 하는 통신사를 위한 우회 기능</string>
+    <string name="sony_modem_notification">모뎀 부팅 알림</string>
+    <string name="sony_modem_notification_summary">부팅 후 Customization Selector 상태 알림 표시</string>
+    <string name="modem_switcher_activity">모뎀 전환기</string>
+    <string name="modem_switcher_activity_summary">통신사 모뎀 구성 수동 선택</string>
+    <string name="network_switcher_service">자동 네트워크 전환</string>
+    <string name="ns_summary">초기 LTE 연결에 실패하는 SIM을 위해 일시적으로 3G로 부팅한 뒤 네트워크 등록 후 LTE로 전환</string>
+    <string name="sim_slot">SIM 슬롯</string>
+    <string name="sim_slot_summary">기본 SIM 슬롯:</string>
+    <string name="sim_slot_invalid">유효하지 않음</string>
+    <string name="logs">모뎀 로그</string>
+    <string name="logs_summary">Customization Selector 진단 로그 보기</string>
+</resources>

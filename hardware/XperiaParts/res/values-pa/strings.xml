@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">ਕਾਰਗੁਜ਼ਾਰੀ, ਟੱਚਸਕ੍ਰੀਨ, NFC ਅਤੇ ਮਾਡਮ ਸੈਟਿੰਗਾਂ</string>
+
+    <string name="perf_category">ਕਾਰਗੁਜ਼ਾਰੀ</string>
+    <string name="perf_profile">ਕਾਰਗੁਜ਼ਾਰੀ ਪ੍ਰੋਫ਼ਾਈਲ</string>
+    <string name="perf_profile_failed">ਕਾਰਗੁਜ਼ਾਰੀ ਪ੍ਰੋਫ਼ਾਈਲ ਬਦਲੀ ਨਹੀਂ ਜਾ ਸਕੀ</string>
+    <string name="perf_profile_performance_title">ਕਾਰਗੁਜ਼ਾਰੀ ਪ੍ਰੋਫ਼ਾਈਲ</string>
+    <string name="perf_profile_performance_warning">ਇਹ ਵੱਡੇ ਕੋਰਾਂ ਨੂੰ 2.04 GHz ਦੀ ਬਜਾਏ 2.46 GHz ਉੱਤੇ ਰਹਿਣ ਦਿੰਦਾ ਹੈ। ਲੋਡ ਦੌਰਾਨ ਫ਼ੋਨ ਜ਼ਿਆਦਾ ਗਰਮ ਹੁੰਦਾ ਹੈ ਅਤੇ ਜ਼ਿਆਦਾ ਕਰੰਟ ਖਿੱਚਦਾ ਹੈ, ਜੋ ਪੁਰਾਣੀ ਬੈਟਰੀ ਵਿੱਚ ਘੱਟ ਚਾਰਜ ਉੱਤੇ ਅਚਾਨਕ ਬੰਦ ਹੋਣ ਦਾ ਕਾਰਨ ਬਣ ਸਕਦਾ ਹੈ। ਘੱਟ ਬੈਟਰੀ ਅਤੇ ਤਾਪਮਾਨ ਸੁਰੱਖਿਆ ਸਰਗਰਮ ਰਹਿੰਦੀ ਹੈ। ਜੇਕਰ ਅਚਾਨਕ ਬੰਦ ਹੋਣ ਦੀ ਸਮੱਸਿਆ ਆਵੇ, ਤਾਂ ਵਾਪਸ ਸੰਤੁਲਿਤ ਜਾਂ ਬੈਟਰੀ ਸੇਵਰ ਉੱਤੇ ਸਵਿੱਚ ਕਰੋ।</string>
+    <string name="perf_profile_use_performance">ਕਾਰਗੁਜ਼ਾਰੀ ਵਰਤੋ</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ਬੈਟਰੀ ਸੇਵਰ \u2014 ਵੱਡੇ ਕੋਰ 1.57 GHz, GPU 515 MHz</item>
+        <item>ਸੰਤੁਲਿਤ \u2014 ਵੱਡੇ ਕੋਰ 2.04 GHz, GPU 670 MHz</item>
+        <item>ਕਾਰਗੁਜ਼ਾਰੀ \u2014 ਵੱਡੇ ਕੋਰ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ਟੱਚਸਕ੍ਰੀਨ</string>
+    <string name="glove_mode">ਦਸਤਾਨਾ ਮੋਡ</string>
+    <string name="glove_mode_summary">ਦਸਤਾਨੇ ਪਾਏ ਹੋਣ ਸਮੇਂ ਟੱਚ ਸੰਵੇਦਨਸ਼ੀਲਤਾ ਵਧਾਓ</string>
+    <string name="touch_power_saving">ਟੱਚ ਪਾਵਰ ਸੇਵਿੰਗ</string>
+    <string name="touch_power_saving_summary">ਬੈਟਰੀ ਬਚਾਉਣ ਲਈ ਟੱਚ ਪੋਲਿੰਗ ਦਰ ਘਟਾਓ</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC ਕੰਟਰੋਲਰ</string>
+    <string name="nfc_variant_auto_active">ਆਪਣੇ-ਆਪ ਪਛਾਣੋ (ਸਰਗਰਮ: %1$s)</string>
+    <string name="nfc_reboot_title">ਲਾਗੂ ਕਰਨ ਲਈ ਰੀਬੂਟ ਕਰੋ</string>
+    <string name="nfc_reboot_message">NFC ਡਰਾਈਵਰ ਬੂਟ ਸਮੇਂ ਚੁਣਿਆ ਜਾਂਦਾ ਹੈ, ਇਸ ਲਈ ਫ਼ੋਨ ਰੀਸਟਾਰਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਇਹ ਲਾਗੂ ਹੋਵੇਗਾ।</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>ਆਪਣੇ-ਆਪ ਪਛਾਣੋ</item>
+        <item>NXP PN553 (ਗਲੋਬਲ)</item>
+        <item>Sony CXD224x / FeliCa (ਜਾਪਾਨ)</item>
+    </string-array>
+
+    <string name="modem_ims_category">ਮਾਡਮ ਅਤੇ IMS</string>
+    <string name="modem_status_title">ਮਾਡਮ ਸਥਿਤੀ</string>
+    <string name="modem_status_summary">ਸਰਗਰਮ ਕੈਰੀਅਰ ਕਸਟਮਾਈਜ਼ੇਸ਼ਨ ਅਤੇ ਮਾਡਮ ਕੌਂਫਿਗਰੇਸ਼ਨ ਵੇਖੋ</string>
+    <string name="ims_title">IMS ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ</string>
+    <string name="ims_summary">ਜਦੋਂ ਤੁਹਾਡੇ ਕੈਰੀਅਰ ਵੱਲੋਂ ਸਮਰਥਿਤ ਹੋਵੇ ਤਾਂ VoLTE ਅਤੇ Wi-Fi ਕਾਲਿੰਗ ਸਮਰੱਥ ਕਰੋ</string>
+    <string name="ims_disable_title">IMS ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਅਸਮਰੱਥ ਕਰਨੀਆਂ ਹਨ?</string>
+    <string name="ims_disable_message">ਤੁਸੀਂ VoLTE ਅਤੇ Wi-Fi ਕਾਲਿੰਗ ਵਰਗੀਆਂ ਕੈਰੀਅਰ-ਵਿਸ਼ੇਸ਼ ਸਹੂਲਤਾਂ ਗੁਆ ਦੇਵੋਗੇ, ਅਤੇ ਤੁਹਾਡਾ ਡਿਵਾਈਸ ਬੁਨਿਆਦੀ ਮੋਬਾਈਲ ਡਾਟਾ ਨਾਲ ਡਿਫ਼ੌਲਟ ਮਾਡਮ ਕੌਂਫਿਗਰੇਸ਼ਨ ਉੱਤੇ ਸਵਿੱਚ ਹੋ ਜਾਵੇਗਾ।</string>
+    <string name="ims_disable_button">ਅਸਮਰੱਥ ਕਰੋ</string>
+    <string name="ims_enable_title">IMS ਵਿਸ਼ੇਸ਼ਤਾਵਾਂ ਸਮਰੱਥ ਕਰਨੀਆਂ ਹਨ?</string>
+    <string name="ims_enable_message">ਇਹ ਤੁਹਾਡੇ ਡਿਵਾਈਸ ਨੂੰ ਤੁਹਾਡੇ ਕੈਰੀਅਰ ਵੱਲੋਂ ਸਮਰਥਿਤ ਹੋਣ ਉੱਤੇ VoLTE ਅਤੇ Wi-Fi ਕਾਲਿੰਗ ਵਰਗੀਆਂ ਕੈਰੀਅਰ-ਵਿਸ਼ੇਸ਼ ਸਹੂਲਤਾਂ ਵਰਤਣ ਦੀ ਇਜਾਜ਼ਤ ਦਿੰਦਾ ਹੈ।\n\nਜੇਕਰ ਕੋਈ ਮੇਲ ਖਾਂਦੀ ਕੈਰੀਅਰ ਮਾਡਮ ਕੌਂਫਿਗਰੇਸ਼ਨ ਮਿਲਦੀ ਹੈ, ਤਾਂ ਉਹ ਰੀਸਟਾਰਟ ਕੀਤੇ ਬਿਨਾਂ ਆਪਣੇ-ਆਪ ਲਾਗੂ ਹੋ ਜਾਵੇਗੀ।</string>
+    <string name="ims_enable_button">ਸਮਰੱਥ ਕਰੋ</string>
+    <string name="modem_title">ਬੂਟ ਸਮੇਂ ਮਾਡਮ ਦੁਬਾਰਾ ਲਾਗੂ ਕਰੋ</string>
+    <string name="modem_summary">ਉਨ੍ਹਾਂ ਕੈਰੀਅਰਾਂ ਲਈ ਹੱਲ ਜਿਨ੍ਹਾਂ ਦੀ IMS ਮਾਡਮ ਕੌਂਫਿਗਰੇਸ਼ਨ ਹਰ ਰੀਬੂਟ ਤੋਂ ਬਾਅਦ ਦੁਬਾਰਾ ਲਾਗੂ ਕਰਨੀ ਪੈਂਦੀ ਹੈ</string>
+    <string name="sony_modem_notification">ਮਾਡਮ ਬੂਟ ਸੂਚਨਾ</string>
+    <string name="sony_modem_notification_summary">ਬੂਟ ਤੋਂ ਬਾਅਦ Customization Selector ਸਥਿਤੀ ਸੂਚਨਾ ਵਿਖਾਓ</string>
+    <string name="modem_switcher_activity">ਮਾਡਮ ਸਵਿੱਚਰ</string>
+    <string name="modem_switcher_activity_summary">ਹੱਥੀਂ ਕੈਰੀਅਰ ਮਾਡਮ ਕੌਂਫਿਗਰੇਸ਼ਨ ਚੁਣੋ</string>
+    <string name="network_switcher_service">ਆਟੋ ਨੈੱਟਵਰਕ ਸਵਿੱਚਰ</string>
+    <string name="ns_summary">ਸ਼ੁਰੂਆਤੀ LTE ਕਨੈਕਸ਼ਨ ਵਿੱਚ ਅਸਫ਼ਲ ਰਹਿਣ ਵਾਲੇ SIM ਲਈ ਅਸਥਾਈ ਤੌਰ ਉੱਤੇ 3G ਉੱਤੇ ਬੂਟ ਕਰੋ ਅਤੇ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਤੋਂ ਬਾਅਦ ਵਾਪਸ LTE ਉੱਤੇ ਸਵਿੱਚ ਕਰੋ</string>
+    <string name="sim_slot">SIM ਸਲਾਟ</string>
+    <string name="sim_slot_summary">ਪਸੰਦੀਦਾ SIM ਸਲਾਟ:</string>
+    <string name="sim_slot_invalid">ਅਵੈਧ</string>
+    <string name="logs">ਮਾਡਮ ਲੌਗ</string>
+    <string name="logs_summary">Customization Selector ਡਾਇਗਨੌਸਟਿਕ ਲੌਗ ਵੇਖੋ</string>
+</resources>

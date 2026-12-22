@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Ustawienia wydajności, ekranu dotykowego, NFC i modemu</string>
+
+    <string name="perf_category">Wydajność</string>
+    <string name="perf_profile">Profil wydajności</string>
+    <string name="perf_profile_failed">Nie udało się zmienić profilu wydajności</string>
+    <string name="perf_profile_performance_title">Profil wydajności</string>
+    <string name="perf_profile_performance_warning">Pozwala to dużym rdzeniom utrzymać taktowanie 2,46 GHz zamiast 2,04 GHz. Telefon bardziej się nagrzewa i pobiera większy prąd pod obciążeniem, co przy zużytej baterii może powodować nagłe wyłączenie przy niskim poziomie naładowania. Zabezpieczenia przed niskim poziomem baterii i przegrzaniem pozostają aktywne. Jeśli wystąpią wyłączenia, wróć do profilu Zrównoważony lub Oszczędzanie baterii.</string>
+    <string name="perf_profile_use_performance">Użyj profilu Wydajność</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Oszczędzanie baterii \u2014 Duże rdzenie 1,57 GHz, GPU 515 MHz</item>
+        <item>Zrównoważony \u2014 Duże rdzenie 2,04 GHz, GPU 670 MHz</item>
+        <item>Wydajność \u2014 Duże rdzenie 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Ekran dotykowy</string>
+    <string name="glove_mode">Tryb rękawiczek</string>
+    <string name="glove_mode_summary">Zwiększ czułość dotyku podczas noszenia rękawiczek</string>
+    <string name="touch_power_saving">Oszczędzanie energii dotyku</string>
+    <string name="touch_power_saving_summary">Zmniejsz częstotliwość próbkowania dotyku, aby oszczędzać baterię</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Kontroler NFC</string>
+    <string name="nfc_variant_auto_active">Wykryj automatycznie (aktywny: %1$s)</string>
+    <string name="nfc_reboot_title">Uruchom ponownie, aby zastosować</string>
+    <string name="nfc_reboot_message">Sterownik NFC jest wybierany podczas uruchamiania, więc zmiana zacznie obowiązywać po ponownym uruchomieniu telefonu.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Wykryj automatycznie</item>
+        <item>NXP PN553 (globalny)</item>
+        <item>Sony CXD224x / FeliCa (Japonia)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem i IMS</string>
+    <string name="modem_status_title">Stan modemu</string>
+    <string name="modem_status_summary">Wyświetl aktywne ustawienia operatora i konfigurację modemu</string>
+    <string name="ims_title">Funkcje IMS</string>
+    <string name="ims_summary">Włącz VoLTE i połączenia Wi-Fi, gdy są obsługiwane przez operatora</string>
+    <string name="ims_disable_title">Wyłączyć funkcje IMS?</string>
+    <string name="ims_disable_message">Utracisz funkcje specyficzne dla operatora, takie jak VoLTE i połączenia Wi-Fi, a urządzenie przełączy się na domyślną konfigurację modemu z podstawową transmisją danych komórkowych.</string>
+    <string name="ims_disable_button">Wyłącz</string>
+    <string name="ims_enable_title">Włączyć funkcje IMS?</string>
+    <string name="ims_enable_message">Pozwala to urządzeniu korzystać z funkcji specyficznych dla operatora, takich jak VoLTE i połączenia Wi-Fi, gdy są obsługiwane przez operatora.\n\nJeśli zostanie znaleziona pasująca konfiguracja modemu operatora, zostanie ona zastosowana automatycznie bez ponownego uruchamiania.</string>
+    <string name="ims_enable_button">Włącz</string>
+    <string name="modem_title">Zastosuj modem ponownie przy rozruchu</string>
+    <string name="modem_summary">Obejście problemu dla operatorów, których konfiguracja modemu IMS musi być ponownie stosowana po każdym ponownym uruchomieniu</string>
+    <string name="sony_modem_notification">Powiadomienie o rozruchu modemu</string>
+    <string name="sony_modem_notification_summary">Pokazuj powiadomienie o stanie Customization Selector po uruchomieniu</string>
+    <string name="modem_switcher_activity">Przełącznik modemu</string>
+    <string name="modem_switcher_activity_summary">Ręcznie wybierz konfigurację modemu operatora</string>
+    <string name="network_switcher_service">Automatyczny przełącznik sieci</string>
+    <string name="ns_summary">Tymczasowo uruchamiaj w sieci 3G i przełączaj z powrotem na LTE po rejestracji dla kart SIM, które nie mogą nawiązać początkowego połączenia LTE</string>
+    <string name="sim_slot">Gniazdo SIM</string>
+    <string name="sim_slot_summary">Preferowane gniazdo SIM:</string>
+    <string name="sim_slot_invalid">Nieprawidłowe</string>
+    <string name="logs">Dzienniki modemu</string>
+    <string name="logs_summary">Wyświetl dzienniki diagnostyczne Customization Selector</string>
+</resources>

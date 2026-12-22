@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Einstellungen für Leistung, Touchscreen, NFC und Modem</string>
+
+    <string name="perf_category">Leistung</string>
+    <string name="perf_profile">Leistungsprofil</string>
+    <string name="perf_profile_failed">Leistungsprofil konnte nicht geändert werden</string>
+    <string name="perf_profile_performance_title">Leistungsprofil</string>
+    <string name="perf_profile_performance_warning">Hierdurch bleiben die großen Kerne bei 2,46 GHz statt 2,04 GHz. Das Smartphone wird unter Last wärmer und zieht mehr Strom, was bei einem gealterten Akku bei niedrigem Ladestand zu einem plötzlichen Abschalten führen kann. Schutzmechanismen für niedrigen Akkustand und Temperatur bleiben aktiv. Wechsle zurück zu Ausgewogen oder Energiesparmodus, falls Abschaltungen auftreten.</string>
+    <string name="perf_profile_use_performance">Leistung verwenden</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Energiesparmodus \u2014 Große Kerne 1,57 GHz, GPU 515 MHz</item>
+        <item>Ausgewogen \u2014 Große Kerne 2,04 GHz, GPU 670 MHz</item>
+        <item>Leistung \u2014 Große Kerne 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Touchscreen</string>
+    <string name="glove_mode">Handschuhmodus</string>
+    <string name="glove_mode_summary">Berührungsempfindlichkeit beim Tragen von Handschuhen erhöhen</string>
+    <string name="touch_power_saving">Touch-Energiesparmodus</string>
+    <string name="touch_power_saving_summary">Abtastrate des Touchscreens verringern, um Akku zu sparen</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC-Controller</string>
+    <string name="nfc_variant_auto_active">Automatisch erkennen (aktiv: %1$s)</string>
+    <string name="nfc_reboot_title">Zum Anwenden neu starten</string>
+    <string name="nfc_reboot_message">Der NFC-Treiber wird beim Systemstart ausgewählt, daher wird diese Änderung erst nach einem Neustart wirksam.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Automatisch erkennen</item>
+        <item>NXP PN553 (Global)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Modemstatus</string>
+    <string name="modem_status_summary">Aktive Anbieteranpassung und Modemkonfiguration anzeigen</string>
+    <string name="ims_title">IMS-Funktionen</string>
+    <string name="ims_summary">VoLTE und Wi-Fi-Anrufe aktivieren, sofern vom Mobilfunkanbieter unterstützt</string>
+    <string name="ims_disable_title">IMS-Funktionen deaktivieren?</string>
+    <string name="ims_disable_message">Du verlierst anbieterspezifische Funktionen wie VoLTE und Wi-Fi-Anrufe, und dein Gerät wechselt zur Standard-Modemkonfiguration mit grundlegenden mobilen Daten.</string>
+    <string name="ims_disable_button">Deaktivieren</string>
+    <string name="ims_enable_title">IMS-Funktionen aktivieren?</string>
+    <string name="ims_enable_message">Dadurch kann dein Gerät anbieterspezifische Funktionen wie VoLTE und Wi-Fi-Anrufe nutzen, sofern dein Mobilfunkanbieter dies unterstützt.\n\nWird eine passende Modemkonfiguration gefunden, wird sie automatisch ohne Neustart angewendet.</string>
+    <string name="ims_enable_button">Aktivieren</string>
+    <string name="modem_title">Modem beim Start erneut anwenden</string>
+    <string name="modem_summary">Workaround für Anbieter, deren IMS-Modemkonfiguration nach jedem Neustart erneut angewendet werden muss</string>
+    <string name="sony_modem_notification">Modem-Startbenachrichtigung</string>
+    <string name="sony_modem_notification_summary">Statusbenachrichtigung von Customization Selector nach dem Start anzeigen</string>
+    <string name="modem_switcher_activity">Modem-Umschalter</string>
+    <string name="modem_switcher_activity_summary">Modemkonfiguration eines Anbieters manuell auswählen</string>
+    <string name="network_switcher_service">Automatischer Netzumschalter</string>
+    <string name="ns_summary">Vorübergehend im 3G-Netz starten und nach der Registrierung zu LTE wechseln, für SIM-Karten mit fehlerhafter erster LTE-Verbindung</string>
+    <string name="sim_slot">SIM-Steckplatz</string>
+    <string name="sim_slot_summary">Bevorzugter SIM-Steckplatz:</string>
+    <string name="sim_slot_invalid">Ungültig</string>
+    <string name="logs">Modemprotokolle</string>
+    <string name="logs_summary">Diagnoseprotokolle von Customization Selector anzeigen</string>
+</resources>

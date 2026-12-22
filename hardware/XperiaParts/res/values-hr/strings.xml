@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Postavke performansi, zaslona osjetljivog na dodir, NFC-a i modema</string>
+
+    <string name="perf_category">Performanse</string>
+    <string name="perf_profile">Profil performansi</string>
+    <string name="perf_profile_failed">Nije moguće promijeniti profil performansi</string>
+    <string name="perf_profile_performance_title">Profil performansi</string>
+    <string name="perf_profile_performance_warning">Omogućuje velikim jezgrama da ostanu na 2,46 GHz umjesto na 2,04 GHz. Telefon se više zagrijava i troši više struje pod opterećenjem, što na istrošenoj bateriji može uzrokovati iznenadno gašenje pri niskoj napunjenosti. Zaštita od prazne baterije i toplinska zaštita ostaju aktivne. Vratite se na Uravnoteženo ili Uštedu baterije ako primijetite gašenja.</string>
+    <string name="perf_profile_use_performance">Koristi Performanse</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Ušteda baterije \u2014 Velike jezgre 1,57 GHz, GPU 515 MHz</item>
+        <item>Uravnoteženo \u2014 Velike jezgre 2,04 GHz, GPU 670 MHz</item>
+        <item>Performanse \u2014 Velike jezgre 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Zaslon osjetljiv na dodir</string>
+    <string name="glove_mode">Način rada s rukavicama</string>
+    <string name="glove_mode_summary">Povećaj osjetljivost dodira pri nošenju rukavica</string>
+    <string name="touch_power_saving">Ušteda energije zaslona na dodir</string>
+    <string name="touch_power_saving_summary">Smanji brzinu uzorkovanja dodira radi uštede baterije</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC kontroler</string>
+    <string name="nfc_variant_auto_active">Automatsko otkrivanje (aktivno: %1$s)</string>
+    <string name="nfc_reboot_title">Ponovno pokrenite za primjenu</string>
+    <string name="nfc_reboot_message">Upravljački program za NFC odabire se pri pokretanju sustava, pa će promjena stupiti na snagu nakon ponovnog pokretanja telefona.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Automatsko otkrivanje</item>
+        <item>NXP PN553 (globalno)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem i IMS</string>
+    <string name="modem_status_title">Status modema</string>
+    <string name="modem_status_summary">Prikaži aktivnu prilagodbu operatera i konfiguraciju modema</string>
+    <string name="ims_title">IMS značajke</string>
+    <string name="ims_summary">Omogući VoLTE i Wi-Fi pozive kada ih vaš operater podržava</string>
+    <string name="ims_disable_title">Onemogućiti IMS značajke?</string>
+    <string name="ims_disable_message">Izgubit ćete značajke specifične za operatera, poput VoLTE i Wi-Fi poziva, a uređaj će se prebaciti na zadanu konfiguraciju modema s osnovnim mobilnim podacima.</string>
+    <string name="ims_disable_button">Onemogući</string>
+    <string name="ims_enable_title">Omogućiti IMS značajke?</string>
+    <string name="ims_enable_message">Ovo omogućuje vašem uređaju korištenje značajki specifičnih za operatera, poput VoLTE i Wi-Fi poziva, kada ih vaš operater podržava.\n\nAko se pronađe odgovarajuća konfiguracija modema operatera, primijenit će se automatski bez ponovnog pokretanja.</string>
+    <string name="ims_enable_button">Omogući</string>
+    <string name="modem_title">Ponovno primijeni modem pri pokretanju</string>
+    <string name="modem_summary">Zaobilazno rješenje za operatere čiju IMS konfiguraciju modema treba ponovno primijeniti nakon svakog ponovnog pokretanja</string>
+    <string name="sony_modem_notification">Obavijest o pokretanju modema</string>
+    <string name="sony_modem_notification_summary">Prikaži obavijest o statusu za Customization Selector nakon pokretanja</string>
+    <string name="modem_switcher_activity">Prebacivač modema</string>
+    <string name="modem_switcher_activity_summary">Ručno odaberite konfiguraciju modema operatera</string>
+    <string name="network_switcher_service">Automatsko prebacivanje mreže</string>
+    <string name="ns_summary">Privremeno pokreni na 3G mreži i vrati se na LTE nakon registracije za SIM kartice kojima ne uspijeva početno povezivanje na LTE</string>
+    <string name="sim_slot">Utor za SIM</string>
+    <string name="sim_slot_summary">Preferirani utor za SIM:</string>
+    <string name="sim_slot_invalid">Nevažeće</string>
+    <string name="logs">Zapisnici modema</string>
+    <string name="logs_summary">Prikaži dijagnostičke zapisnike za Customization Selector</string>
+</resources>

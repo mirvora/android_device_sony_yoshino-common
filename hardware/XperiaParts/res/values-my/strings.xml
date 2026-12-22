@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">စွမ်းဆောင်ရည်၊ ထိတွေ့မျက်နှာပြင်၊ NFC နှင့် မိုဒမ် ဆက်တင်များ</string>
+
+    <string name="perf_category">စွမ်းဆောင်ရည်</string>
+    <string name="perf_profile">စွမ်းဆောင်ရည် ပရိုဖိုင်</string>
+    <string name="perf_profile_failed">စွမ်းဆောင်ရည် ပရိုဖိုင်ကို ပြောင်းလဲ၍ မရပါ</string>
+    <string name="perf_profile_performance_title">စွမ်းဆောင်ရည် ပရိုဖိုင်</string>
+    <string name="perf_profile_performance_warning">၎င်းသည် core အကြီးများကို 2.04 GHz အစား 2.46 GHz တွင် ဆက်လက်လည်ပတ်စေပါသည်။ ဝန်များချိန်တွင် ဖုန်းပိုပူလာပြီး လျှပ်စစ်စီးကြောင်း ပိုမိုသုံးစွဲမည်ဖြစ်ရာ ဘက်ထရီအားနည်းနေပြီဖြစ်သော ဖုန်းများတွင် ဘက်ထရီနိမ့်ချိန်၌ ရုတ်တရက် စက်ပိတ်သွားနိုင်ပါသည်။ ဘက်ထရီအားနည်းမှုနှင့် အပူချိန်ကာကွယ်မှုတို့သည် ဆက်လက်အသက်ဝင်နေမည်ဖြစ်သည်။ ရုတ်တရက် စက်ပိတ်ခြင်းများ ကြုံတွေ့ပါက မျှတသောမုဒ် သို့မဟုတ် ဘက်ထရီချွေတာမှုသို့ ပြန်ပြောင်းပါ။</string>
+    <string name="perf_profile_use_performance">စွမ်းဆောင်ရည်မြင့် သုံးမည်</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ဘက်ထရီချွေတာမှု \u2014 Core အကြီး 1.57 GHz၊ GPU 515 MHz</item>
+        <item>မျှတသော \u2014 Core အကြီး 2.04 GHz၊ GPU 670 MHz</item>
+        <item>စွမ်းဆောင်ရည်မြင့် \u2014 Core အကြီး 2.46 GHz၊ GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ထိတွေ့မျက်နှာပြင်</string>
+    <string name="glove_mode">လက်အိတ်မုဒ်</string>
+    <string name="glove_mode_summary">လက်အိတ်ဝတ်ထားချိန်တွင် ထိတွေ့မှု အာရုံခံနိုင်စွမ်းကို မြှင့်တင်ပါ</string>
+    <string name="touch_power_saving">ထိတွေ့မှု ပါဝါချွေတာခြင်း</string>
+    <string name="touch_power_saving_summary">ဘက်ထရီချွေတာရန် ထိတွေ့မှု တုံ့ပြန်နှုန်းကို လျှော့ချပါ</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC ထိန်းချုပ်ကိရိယာ</string>
+    <string name="nfc_variant_auto_active">အလိုအလျောက် ရှာဖွေရန် (အသုံးပြုနေသည်- %1$s)</string>
+    <string name="nfc_reboot_title">အသက်ဝင်စေရန် ပြန်လည်စတင်ပါ</string>
+    <string name="nfc_reboot_message">NFC ဒရိုင်ဘာကို စက်စဖွင့်ချိန်တွင် ရွေးချယ်သည့်အတွက် ဖုန်းကို ပြန်လည်စတင်ပြီးမှသာ ဤပြောင်းလဲမှု အသက်ဝင်ပါမည်။</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>အလိုအလျောက် ရှာဖွေရန်</item>
+        <item>NXP PN553 (ကမ္ဘာလုံးဆိုင်ရာ)</item>
+        <item>Sony CXD224x / FeliCa (ဂျပန်)</item>
+    </string-array>
+
+    <string name="modem_ims_category">မိုဒမ် နှင့် IMS</string>
+    <string name="modem_status_title">မိုဒမ် အခြေအနေ</string>
+    <string name="modem_status_summary">အသက်ဝင်နေသော ဝန်ဆောင်မှုပေးသူ စိတ်ကြိုက်ပြင်ဆင်မှုနှင့် မိုဒမ် ဖွဲ့စည်းပုံကို ကြည့်ရန်</string>
+    <string name="ims_title">IMS လုပ်ဆောင်ချက်များ</string>
+    <string name="ims_summary">သင့်ဝန်ဆောင်မှုပေးသူက ပံ့ပိုးပေးပါက VoLTE နှင့် Wi-Fi ဖုန်းခေါ်ဆိုမှုကို ဖွင့်ပါ</string>
+    <string name="ims_disable_title">IMS လုပ်ဆောင်ချက်များကို ပိတ်မလား?</string>
+    <string name="ims_disable_message">VoLTE နှင့် Wi-Fi ဖုန်းခေါ်ဆိုမှုကဲ့သို့ ဝန်ဆောင်မှုပေးသူဆိုင်ရာ လုပ်ဆောင်ချက်များ ဆုံးရှုံးမည်ဖြစ်ပြီး သင့်စက်သည် အခြေခံမိုဘိုင်းဒေတာသာပါဝင်သော မူလမိုဒမ် ဖွဲ့စည်းပုံသို့ ပြောင်းလဲသွားပါမည်။</string>
+    <string name="ims_disable_button">ပိတ်ရန်</string>
+    <string name="ims_enable_title">IMS လုပ်ဆောင်ချက်များကို ဖွင့်မလား?</string>
+    <string name="ims_enable_message">သင့်ဝန်ဆောင်မှုပေးသူက ပံ့ပိုးပေးပါက VoLTE နှင့် Wi-Fi ဖုန်းခေါ်ဆိုမှုကဲ့သို့ ဝန်ဆောင်မှုပေးသူဆိုင်ရာ လုပ်ဆောင်ချက်များကို သင့်စက်တွင် အသုံးပြုနိုင်မည်ဖြစ်သည်။\n\nကိုက်ညီသော ဝန်ဆောင်မှုပေးသူ မိုဒမ် ဖွဲ့စည်းပုံကို တွေ့ရှိပါက ပြန်လည်စတင်စရာမလိုဘဲ အလိုအလျောက် အသုံးပြုသွားပါမည်။</string>
+    <string name="ims_enable_button">ဖွင့်ရန်</string>
+    <string name="modem_title">စက်ဖွင့်ချိန်တွင် မိုဒမ်ကို ပြန်လည်အသုံးပြုရန်</string>
+    <string name="modem_summary">စက်ပြန်လည်စတင်တိုင်း IMS မိုဒမ် ဖွဲ့စည်းပုံကို ပြန်လည်အသုံးပြုရန် လိုအပ်သော ဝန်ဆောင်မှုပေးသူများအတွက် ဖြေရှင်းချက်</string>
+    <string name="sony_modem_notification">မိုဒမ် စက်ဖွင့်ခြင်း အသိပေးချက်</string>
+    <string name="sony_modem_notification_summary">စက်ဖွင့်ပြီးနောက် Customization Selector အခြေအနေ အသိပေးချက်ကို ပြသပါ</string>
+    <string name="modem_switcher_activity">မိုဒမ် ပြောင်းလဲကိရိယာ</string>
+    <string name="modem_switcher_activity_summary">ဝန်ဆောင်မှုပေးသူ မိုဒမ် ဖွဲ့စည်းပုံကို ကိုယ်တိုင်ရွေးချယ်ပါ</string>
+    <string name="network_switcher_service">အလိုအလျောက် ကွန်ရက်ပြောင်းလဲကိရိယာ</string>
+    <string name="ns_summary">ကနဦး LTE ချိတ်ဆက်မှု မအောင်မြင်သော SIM များအတွက် 3G ဖြင့် ယာယီစတင်ပြီး ကွန်ရက်မှတ်ပုံတင်ပြီးနောက် LTE သို့ ပြန်ပြောင်းပါ</string>
+    <string name="sim_slot">SIM အပေါက်</string>
+    <string name="sim_slot_summary">ဦးစားပေး SIM အပေါက်-</string>
+    <string name="sim_slot_invalid">မမှန်ကန်ပါ</string>
+    <string name="logs">မိုဒမ် မှတ်တမ်းများ</string>
+    <string name="logs_summary">Customization Selector ရောဂါရှာဖွေရေး မှတ်တမ်းများကို ကြည့်ရန်</string>
+</resources>

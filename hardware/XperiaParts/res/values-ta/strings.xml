@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">செயல்திறன், தொடுதிரை, NFC மற்றும் மோடம் அமைப்புகள்</string>
+
+    <string name="perf_category">செயல்திறன்</string>
+    <string name="perf_profile">செயல்திறன் சுயவிவரம்</string>
+    <string name="perf_profile_failed">செயல்திறன் சுயவிவரத்தை மாற்ற முடியவில்லை</string>
+    <string name="perf_profile_performance_title">செயல்திறன் சுயவிவரம்</string>
+    <string name="perf_profile_performance_warning">இது பெரிய கோர்களை 2.04 GHz-க்கு பதிலாக 2.46 GHz-இல் இருக்க அனுமதிக்கிறது. சுமையின் போது தொலைபேசி அதிகம் சூடாகும் மற்றும் அதிக மின்சாரத்தை ஈர்க்கும்; இதனால் தேய்ந்த பேட்டரியில் குறைந்த சார்ஜின் போது திடீரென அணைந்துவிடலாம். குறைந்த பேட்டரி மற்றும் வெப்பப் பாதுகாப்பு தொடர்ந்து செயலில் இருக்கும். திடீரென அணைவதைக் கண்டால் சமநிலை அல்லது பேட்டரி சேமிப்பானுக்குத் திரும்பவும்.</string>
+    <string name="perf_profile_use_performance">செயல்திறனைப் பயன்படுத்து</string>
+
+    <string-array name="perf_profile_entries">
+        <item>பேட்டரி சேமிப்பான் \u2014 பெரிய கோர்கள் 1.57 GHz, GPU 515 MHz</item>
+        <item>சமநிலை \u2014 பெரிய கோர்கள் 2.04 GHz, GPU 670 MHz</item>
+        <item>செயல்திறன் \u2014 பெரிய கோர்கள் 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">தொடுதிரை</string>
+    <string name="glove_mode">கையுறை பயன்முறை</string>
+    <string name="glove_mode_summary">கையுறைகள் அணிந்திருக்கும்போது தொடு உணர்திறனை அதிகரி</string>
+    <string name="touch_power_saving">தொடு மின் சேமிப்பு</string>
+    <string name="touch_power_saving_summary">பேட்டரியைச் சேமிக்க தொடு வாக்கெடுப்பு வீதத்தைக் குறை</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC கட்டுப்படுத்தி</string>
+    <string name="nfc_variant_auto_active">தானாகக் கண்டறி (செயலில்: %1$s)</string>
+    <string name="nfc_reboot_title">பயன்படுத்த மறுதொடக்கம் செய்க</string>
+    <string name="nfc_reboot_message">NFC இயக்கி தொடக்கத்தில் தேர்ந்தெடுக்கப்படுகிறது, எனவே தொலைபேசியை மறுதொடக்கம் செய்த பிறகு இது நடைமுறைக்கு வரும்.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>தானாகக் கண்டறி</item>
+        <item>NXP PN553 (உலகளாவிய)</item>
+        <item>Sony CXD224x / FeliCa (ஜப்பான்)</item>
+    </string-array>
+
+    <string name="modem_ims_category">மோடம் மற்றும் IMS</string>
+    <string name="modem_status_title">மோடம் நிலை</string>
+    <string name="modem_status_summary">செயலில் உள்ள சேவை வழங்குநர் தனிப்பயனாக்கம் மற்றும் மோடம் உள்ளமைவைப் பார்</string>
+    <string name="ims_title">IMS அம்சங்கள்</string>
+    <string name="ims_summary">உங்கள் சேவை வழங்குநர் ஆதரிக்கும்போது VoLTE மற்றும் Wi-Fi அழைப்பை இயக்கு</string>
+    <string name="ims_disable_title">IMS அம்சங்களை முடக்கவா?</string>
+    <string name="ims_disable_message">VoLTE மற்றும் Wi-Fi அழைப்பு போன்ற சேவை வழங்குநர் சார்ந்த அம்சங்களை நீங்கள் இழப்பீர்கள், மேலும் உங்கள் சாதனம் அடிப்படை மொபைல் டேட்டாவுடன் இயல்புநிலை மோடம் உள்ளமைவுக்கு மாறும்.</string>
+    <string name="ims_disable_button">முடக்கு</string>
+    <string name="ims_enable_title">IMS அம்சங்களை இயக்கவா?</string>
+    <string name="ims_enable_message">உங்கள் சேவை வழங்குநர் ஆதரிக்கும்போது VoLTE மற்றும் Wi-Fi அழைப்பு போன்ற சேவை வழங்குநர் சார்ந்த அம்சங்களைப் பயன்படுத்த இது உங்கள் சாதனத்தை அனுமதிக்கிறது.\n\nபொருத்தமான சேவை வழங்குநர் மோடம் உள்ளமைவு கிடைத்தால், மறுதொடக்கம் இல்லாமல் தானாகவே பயன்படுத்தப்படும்.</string>
+    <string name="ims_enable_button">இயக்கு</string>
+    <string name="modem_title">தொடக்கத்தில் மோடத்தை மீண்டும் பயன்படுத்து</string>
+    <string name="modem_summary">ஒவ்வொரு மறுதொடக்கத்திற்குப் பிறகும் IMS மோடம் உள்ளமைவை மீண்டும் பயன்படுத்த வேண்டிய சேவை வழங்குநர்களுக்கான தீர்வு</string>
+    <string name="sony_modem_notification">மோடம் தொடக்க அறிவிப்பு</string>
+    <string name="sony_modem_notification_summary">தொடக்கத்திற்குப் பிறகு Customization Selector நிலை அறிவிப்பைக் காட்டு</string>
+    <string name="modem_switcher_activity">மோடம் மாற்றி</string>
+    <string name="modem_switcher_activity_summary">சேவை வழங்குநர் மோடம் உள்ளமைவைக் கைமுறையாகத் தேர்ந்தெடு</string>
+    <string name="network_switcher_service">தானியங்கி பிணைய மாற்றி</string>
+    <string name="ns_summary">தொடக்க LTE இணைப்பில் தோல்வியடையும் SIM-களுக்கு தற்காலிகமாக 3G-இல் தொடங்கி பதிவுக்குப் பிறகு LTE-க்குத் திரும்பு</string>
+    <string name="sim_slot">SIM துளை</string>
+    <string name="sim_slot_summary">விருப்பமான SIM துளை:</string>
+    <string name="sim_slot_invalid">தவறானது</string>
+    <string name="logs">மோடம் பதிவுகள்</string>
+    <string name="logs_summary">Customization Selector கண்டறிதல் பதிவுகளைப் பார்</string>
+</resources>

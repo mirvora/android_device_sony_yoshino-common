@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">تنظیمات عملکرد، صفحه لمسی، NFC و مودم</string>
+
+    <string name="perf_category">عملکرد</string>
+    <string name="perf_profile">نمایه عملکرد</string>
+    <string name="perf_profile_failed">تغییر نمایه عملکرد انجام نشد</string>
+    <string name="perf_profile_performance_title">نمایه عملکرد</string>
+    <string name="perf_profile_performance_warning">این گزینه به هسته‌های بزرگ اجازه می‌دهد به‌جای 2.04 GHz در فرکانس 2.46 GHz باقی بمانند. گوشی تحت بار کاری بیشتر گرم می‌شود و جریان بیشتری مصرف می‌کند که در باتری فرسوده ممکن است هنگام کم بودن شارژ باعث خاموش شدن ناگهانی شود. محافظت در برابر کمبود شارژ و گرمای بیش از حد فعال باقی می‌ماند. اگر با خاموش شدن ناگهانی مواجه شدید، به «متعادل» یا «صرفه‌جویی در مصرف باتری» برگردید.</string>
+    <string name="perf_profile_use_performance">استفاده از «عملکرد»</string>
+
+    <string-array name="perf_profile_entries">
+        <item>صرفه‌جویی در مصرف باتری \u2014 هسته‌های بزرگ 1.57 GHz، ‏GPU 515 MHz</item>
+        <item>متعادل \u2014 هسته‌های بزرگ 2.04 GHz، ‏GPU 670 MHz</item>
+        <item>عملکرد \u2014 هسته‌های بزرگ 2.46 GHz، ‏GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">صفحه لمسی</string>
+    <string name="glove_mode">حالت دستکش</string>
+    <string name="glove_mode_summary">افزایش حساسیت لمس هنگام پوشیدن دستکش</string>
+    <string name="touch_power_saving">صرفه‌جویی در مصرف لمس</string>
+    <string name="touch_power_saving_summary">کاهش نرخ نمونه‌برداری لمس برای صرفه‌جویی در باتری</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">کنترلر NFC</string>
+    <string name="nfc_variant_auto_active">تشخیص خودکار (فعال: %1$s)</string>
+    <string name="nfc_reboot_title">برای اعمال راه‌اندازی مجدد کنید</string>
+    <string name="nfc_reboot_message">درایور NFC هنگام راه‌اندازی انتخاب می‌شود، بنابراین این تغییر پس از راه‌اندازی مجدد گوشی اعمال خواهد شد.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>تشخیص خودکار</item>
+        <item>NXP PN553 (جهانی)</item>
+        <item>Sony CXD224x / FeliCa (ژاپن)</item>
+    </string-array>
+
+    <string name="modem_ims_category">مودم و IMS</string>
+    <string name="modem_status_title">وضعیت مودم</string>
+    <string name="modem_status_summary">مشاهده سفارشی‌سازی فعال اپراتور و پیکربندی مودم</string>
+    <string name="ims_title">ویژگی‌های IMS</string>
+    <string name="ims_summary">فعال کردن VoLTE و تماس Wi-Fi در صورت پشتیبانی اپراتور شما</string>
+    <string name="ims_disable_title">ویژگی‌های IMS غیرفعال شوند؟</string>
+    <string name="ims_disable_message">ویژگی‌های اختصاصی اپراتور مانند VoLTE و تماس Wi-Fi را از دست خواهید داد و دستگاه شما به پیکربندی پیش‌فرض مودم با داده همراه پایه تغییر وضعیت می‌دهد.</string>
+    <string name="ims_disable_button">غیرفعال کردن</string>
+    <string name="ims_enable_title">ویژگی‌های IMS فعال شوند؟</string>
+    <string name="ims_enable_message">این کار به دستگاه شما اجازه می‌دهد در صورت پشتیبانی اپراتور، از ویژگی‌های اختصاصی اپراتور مانند VoLTE و تماس Wi-Fi استفاده کند.\n\nدر صورت یافت شدن پیکربندی مودم منطبق با اپراتور، بدون نیاز به راه‌اندازی مجدد به‌طور خودکار اعمال می‌شود.</string>
+    <string name="ims_enable_button">فعال کردن</string>
+    <string name="modem_title">اعمال مجدد مودم هنگام راه‌اندازی</string>
+    <string name="modem_summary">راه‌حل جایگزین برای اپراتورهایی که پیکربندی مودم IMS آن‌ها باید پس از هر بار راه‌اندازی مجدد دوباره اعمال شود</string>
+    <string name="sony_modem_notification">اعلان راه‌اندازی مودم</string>
+    <string name="sony_modem_notification_summary">نمایش اعلان وضعیت Customization Selector پس از راه‌اندازی</string>
+    <string name="modem_switcher_activity">تغییردهنده مودم</string>
+    <string name="modem_switcher_activity_summary">انتخاب دستی پیکربندی مودم اپراتور</string>
+    <string name="network_switcher_service">تغییردهنده خودکار شبکه</string>
+    <string name="ns_summary">راه‌اندازی موقت روی 3G و بازگشت به LTE پس از ثبت در شبکه برای کارت‌های SIM که اتصال اولیه LTE آن‌ها ناموفق است</string>
+    <string name="sim_slot">جایگاه SIM</string>
+    <string name="sim_slot_summary">جایگاه SIM ترجیحی:</string>
+    <string name="sim_slot_invalid">نامعتبر</string>
+    <string name="logs">گزارش‌های مودم</string>
+    <string name="logs_summary">مشاهده گزارش‌های عیب‌یابی Customization Selector</string>
+</resources>

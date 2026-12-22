@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">କାର୍ଯ୍ୟଦକ୍ଷତା, ଟଚ୍‌ସ୍କ୍ରିନ୍, NFC ଏବଂ ମୋଡେମ୍ ସେଟିଂସ୍</string>
+
+    <string name="perf_category">କାର୍ଯ୍ୟଦକ୍ଷତା</string>
+    <string name="perf_profile">କାର୍ଯ୍ୟଦକ୍ଷତା ପ୍ରୋଫାଇଲ୍</string>
+    <string name="perf_profile_failed">କାର୍ଯ୍ୟଦକ୍ଷତା ପ୍ରୋଫାଇଲ୍ ପରିବର୍ତ୍ତନ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string name="perf_profile_performance_title">କାର୍ଯ୍ୟଦକ୍ଷତା ପ୍ରୋଫାଇଲ୍</string>
+    <string name="perf_profile_performance_warning">ଏହା ବଡ଼ କୋର୍‌ଗୁଡ଼ିକୁ 2.04 GHz ବଦଳରେ 2.46 GHz ରେ ରହିବାକୁ ଦିଏ। ଲୋଡ୍ ସମୟରେ ଫୋନ୍ ଅଧିକ ଗରମ ହୁଏ ଏବଂ ଅଧିକ କରେଣ୍ଟ୍ ଟାଣେ, ଯାହା ପୁରୁଣା ବ୍ୟାଟେରୀରେ କମ୍ ଚାର୍ଜ ଥିବାବେଳେ ହଠାତ୍ ବନ୍ଦ ହେବାର କାରଣ ହୋଇପାରେ। କମ୍ ବ୍ୟାଟେରୀ ଏବଂ ତାପୀୟ ସୁରକ୍ଷା ସକ୍ରିୟ ରହେ। ଯଦି ହଠାତ୍ ବନ୍ଦ ହେବା ଦେଖନ୍ତି, ତେବେ ପୁଣି ସନ୍ତୁଳିତ କିମ୍ବା ବ୍ୟାଟେରୀ ସେଭର୍ କୁ ସ୍ୱିଚ୍ କରନ୍ତୁ।</string>
+    <string name="perf_profile_use_performance">କାର୍ଯ୍ୟଦକ୍ଷତା ବ୍ୟବହାର କରନ୍ତୁ</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ବ୍ୟାଟେରୀ ସେଭର୍ \u2014 ବଡ଼ କୋର୍ 1.57 GHz, GPU 515 MHz</item>
+        <item>ସନ୍ତୁଳିତ \u2014 ବଡ଼ କୋର୍ 2.04 GHz, GPU 670 MHz</item>
+        <item>କାର୍ଯ୍ୟଦକ୍ଷତା \u2014 ବଡ଼ କୋର୍ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ଟଚ୍‌ସ୍କ୍ରିନ୍</string>
+    <string name="glove_mode">ଗ୍ଲୋଭ୍ ମୋଡ୍</string>
+    <string name="glove_mode_summary">ଗ୍ଲୋଭସ୍ ପିନ୍ଧିଥିବା ବେଳେ ଟଚ୍ ସମ୍ବେଦନଶୀଳତା ବଢ଼ାନ୍ତୁ</string>
+    <string name="touch_power_saving">ଟଚ୍ ପାୱାର୍ ସେଭିଂ</string>
+    <string name="touch_power_saving_summary">ବ୍ୟାଟେରୀ ବଞ୍ଚାଇବାକୁ ଟଚ୍ ପୋଲିଂ ହାର କମାନ୍ତୁ</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC ନିୟନ୍ତ୍ରକ</string>
+    <string name="nfc_variant_auto_active">ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚିହ୍ନଟ କରନ୍ତୁ (ସକ୍ରିୟ: %1$s)</string>
+    <string name="nfc_reboot_title">ପ୍ରୟୋଗ କରିବାକୁ ରିବୁଟ୍ କରନ୍ତୁ</string>
+    <string name="nfc_reboot_message">ବୁଟ୍ ସମୟରେ NFC ଡ୍ରାଇଭର୍ ବଛାଯାଏ, ତେଣୁ ଆପଣ ଫୋନ୍ ରିଷ୍ଟାର୍ଟ କରିବା ପରେ ଏହା କାର୍ଯ୍ୟକାରୀ ହେବ।</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>ସ୍ୱୟଂଚାଳିତ ଭାବେ ଚିହ୍ନଟ କରନ୍ତୁ</item>
+        <item>NXP PN553 (ବିଶ୍ୱସ୍ତରୀୟ)</item>
+        <item>Sony CXD224x / FeliCa (ଜାପାନ)</item>
+    </string-array>
+
+    <string name="modem_ims_category">ମୋଡେମ୍ ଏବଂ IMS</string>
+    <string name="modem_status_title">ମୋଡେମ୍ ସ୍ଥିତି</string>
+    <string name="modem_status_summary">ସକ୍ରିୟ କ୍ୟାରିଅର୍ କଷ୍ଟମାଇଜେସନ୍ ଏବଂ ମୋଡେମ୍ କନଫିଗରେସନ୍ ଦେଖନ୍ତୁ</string>
+    <string name="ims_title">IMS ବୈଶିଷ୍ଟ୍ୟଗୁଡ଼ିକ</string>
+    <string name="ims_summary">ଆପଣଙ୍କ କ୍ୟାରିଅର୍ ଦ୍ୱାରା ସମର୍ଥିତ ହେଲେ VoLTE ଏବଂ Wi-Fi କଲିଂ ସକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="ims_disable_title">IMS ବୈଶିଷ୍ଟ୍ୟ ଅକ୍ଷମ କରିବେ?</string>
+    <string name="ims_disable_message">ଆପଣ VoLTE ଏବଂ Wi-Fi କଲିଂ ଭଳି କ୍ୟାରିଅର୍-ନିର୍ଦ୍ଦିଷ୍ଟ ବୈଶିଷ୍ଟ୍ୟ ହରାଇବେ, ଏବଂ ଆପଣଙ୍କ ଡିଭାଇସ୍ ସାଧାରଣ ମୋବାଇଲ୍ ଡାଟା ସହିତ ଡିଫଲ୍ଟ ମୋଡେମ୍ କନଫିଗରେସନ୍ କୁ ସ୍ୱିଚ୍ ହେବ।</string>
+    <string name="ims_disable_button">ଅକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="ims_enable_title">IMS ବୈଶିଷ୍ଟ୍ୟ ସକ୍ଷମ କରିବେ?</string>
+    <string name="ims_enable_message">ଆପଣଙ୍କ କ୍ୟାରିଅର୍ ଦ୍ୱାରା ସମର୍ଥିତ ହେଲେ ଏହା ଆପଣଙ୍କ ଡିଭାଇସ୍ କୁ VoLTE ଏବଂ Wi-Fi କଲିଂ ଭଳି କ୍ୟାରିଅର୍-ନିର୍ଦ୍ଦିଷ୍ଟ ବୈଶିଷ୍ଟ୍ୟ ବ୍ୟବହାର କରିବାକୁ ଅନୁମତି ଦିଏ।\n\nଯଦି ଏକ ମେଳ ଖାଉଥିବା କ୍ୟାରିଅର୍ ମୋଡେମ୍ କନଫିଗରେସନ୍ ମିଳେ, ତେବେ ରିଷ୍ଟାର୍ଟ ନକରି ଏହା ସ୍ୱୟଂଚାଳିତ ଭାବେ ପ୍ରୟୋଗ ହେବ।</string>
+    <string name="ims_enable_button">ସକ୍ଷମ କରନ୍ତୁ</string>
+    <string name="modem_title">ବୁଟ୍ ସମୟରେ ମୋଡେମ୍ ପୁନଃ-ପ୍ରୟୋଗ କରନ୍ତୁ</string>
+    <string name="modem_summary">ଯେଉଁ କ୍ୟାରିଅର୍ ଗୁଡ଼ିକର IMS ମୋଡେମ୍ କନଫିଗରେସନ୍ ପ୍ରତି ରିବୁଟ୍ ପରେ ପୁନଃ-ପ୍ରୟୋଗ କରିବାକୁ ପଡ଼େ, ସେମାନଙ୍କ ପାଇଁ ସମାଧାନ</string>
+    <string name="sony_modem_notification">ମୋଡେମ୍ ବୁଟ୍ ବିଜ୍ଞପ୍ତି</string>
+    <string name="sony_modem_notification_summary">ବୁଟ୍ ପରେ Customization Selector ସ୍ଥିତି ବିଜ୍ଞପ୍ତି ଦେଖାନ୍ତୁ</string>
+    <string name="modem_switcher_activity">ମୋଡେମ୍ ସ୍ୱିଚର୍</string>
+    <string name="modem_switcher_activity_summary">ମାନୁଆଲି ଏକ କ୍ୟାରିଅର୍ ମୋଡେମ୍ କନଫିଗରେସନ୍ ବାଛନ୍ତୁ</string>
+    <string name="network_switcher_service">ସ୍ୱୟଂଚାଳିତ ନେଟୱର୍କ ସ୍ୱିଚର୍</string>
+    <string name="ns_summary">ପ୍ରାରମ୍ଭିକ LTE ସଂଯୋଗରେ ବିଫଳ ହେଉଥିବା SIM ଗୁଡ଼ିକ ପାଇଁ ଅସ୍ଥାୟୀ ଭାବେ 3G ରେ ବୁଟ୍ କରନ୍ତୁ ଏବଂ ପଞ୍ଜୀକରଣ ପରେ ପୁଣି LTE କୁ ସ୍ୱିଚ୍ କରନ୍ତୁ</string>
+    <string name="sim_slot">SIM ସ୍ଲଟ୍</string>
+    <string name="sim_slot_summary">ପସନ୍ଦର SIM ସ୍ଲଟ୍:</string>
+    <string name="sim_slot_invalid">ଅବୈଧ</string>
+    <string name="logs">ମୋଡେମ୍ ଲଗ୍</string>
+    <string name="logs_summary">Customization Selector ନିଦାନ ଲଗ୍ ଦେଖନ୍ତୁ</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Performance, touchscreen, NFC and modem settings</string>
+
+    <string name="perf_category">Performance</string>
+    <string name="perf_profile">Performance profile</string>
+    <string name="perf_profile_failed">Could not change the performance profile</string>
+    <string name="perf_profile_performance_title">Performance profile</string>
+    <string name="perf_profile_performance_warning">This lets the big cores stay at 2.46 GHz instead of 2.04 GHz. The phone runs warmer and draws more current under load, which on a worn battery can cause a sudden shutdown at low charge. Low-battery and thermal protection stay active. Switch back to Balanced or Battery saver if you experience shutdowns.</string>
+    <string name="perf_profile_use_performance">Use Performance</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Battery saver \u2014 Big cores 1.57 GHz, GPU 515 MHz</item>
+        <item>Balanced \u2014 Big cores 2.04 GHz, GPU 670 MHz</item>
+        <item>Performance \u2014 Big cores 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Touchscreen</string>
+    <string name="glove_mode">Glove mode</string>
+    <string name="glove_mode_summary">Increase touch sensitivity when wearing gloves</string>
+    <string name="touch_power_saving">Touch power saving</string>
+    <string name="touch_power_saving_summary">Reduce touch polling rate to save battery</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC controller</string>
+    <string name="nfc_variant_auto_active">Detect automatically (active: %1$s)</string>
+    <string name="nfc_reboot_title">Restart to apply</string>
+    <string name="nfc_reboot_message">The NFC driver is chosen at boot, so this takes effect after you restart the phone.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Detect automatically</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Modem status</string>
+    <string name="modem_status_summary">View active network customisation and modem configuration</string>
+    <string name="ims_title">IMS features</string>
+    <string name="ims_summary">Enable VoLTE and Wi-Fi calling when supported by your network</string>
+    <string name="ims_disable_title">Disable IMS features?</string>
+    <string name="ims_disable_message">You will lose network-specific features such as VoLTE and Wi-Fi calling, and your device will switch to the default modem configuration with basic mobile data.</string>
+    <string name="ims_disable_button">Disable</string>
+    <string name="ims_enable_title">Enable IMS features?</string>
+    <string name="ims_enable_message">This allows your device to use network-specific features such as VoLTE and Wi-Fi calling when supported by your network.\n\nIf a matching network modem configuration is found, it will be applied automatically without restarting.</string>
+    <string name="ims_enable_button">Enable</string>
+    <string name="modem_title">Re-apply modem on boot</string>
+    <string name="modem_summary">Workaround for networks whose IMS modem configuration must be re-applied after each restart</string>
+    <string name="sony_modem_notification">Modem boot notification</string>
+    <string name="sony_modem_notification_summary">Show Customization Selector status notification after boot</string>
+    <string name="modem_switcher_activity">Modem switcher</string>
+    <string name="modem_switcher_activity_summary">Manually choose a network modem configuration</string>
+    <string name="network_switcher_service">Auto network switcher</string>
+    <string name="ns_summary">Temporarily boot on 3G and switch back to LTE after registration for SIMs that fail initial LTE attach</string>
+    <string name="sim_slot">SIM slot</string>
+    <string name="sim_slot_summary">Preferred SIM slot:</string>
+    <string name="sim_slot_invalid">Invalid</string>
+    <string name="logs">Modem logs</string>
+    <string name="logs_summary">View Customization Selector diagnostic logs</string>
+</resources>

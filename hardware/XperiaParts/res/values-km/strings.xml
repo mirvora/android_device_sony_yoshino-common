@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">ការកំណត់ដំណើរការ អេក្រង់ប៉ះ NFC និងម៉ូដឹម</string>
+
+    <string name="perf_category">ដំណើរការ</string>
+    <string name="perf_profile">ទម្រង់ដំណើរការ</string>
+    <string name="perf_profile_failed">មិនអាចផ្លាស់ប្តូរទម្រង់ដំណើរការបានទេ</string>
+    <string name="perf_profile_performance_title">ទម្រង់ដំណើរការខ្ពស់</string>
+    <string name="perf_profile_performance_warning">ជម្រើសនេះអនុញ្ញាតឱ្យស្នូលធំដំណើរការនៅ 2.46 GHz ជំនួសឱ្យ 2.04 GHz។ ទូរស័ព្ទនឹងក្តៅជាងមុន និងប្រើចរន្តអគ្គិសនីច្រើនជាងមុននៅពេលមានបន្ទុកខ្ពស់ ដែលអាចបណ្តាលឱ្យបិទភ្លាមៗនៅពេលថ្មទាប ប្រសិនបើថ្មចាស់។ ការការពារថ្មទាប និងកម្ដៅនៅតែដំណើរការ។ សូមប្តូរទៅតុល្យភាព ឬសន្សំថ្មវិញ ប្រសិនបើអ្នកឃើញមានការបិទភ្លាមៗ។</string>
+    <string name="perf_profile_use_performance">ប្រើដំណើរការខ្ពស់</string>
+
+    <string-array name="perf_profile_entries">
+        <item>សន្សំថ្ម \u2014 ស្នូលធំ 1.57 GHz, GPU 515 MHz</item>
+        <item>តុល្យភាព \u2014 ស្នូលធំ 2.04 GHz, GPU 670 MHz</item>
+        <item>ដំណើរការខ្ពស់ \u2014 ស្នូលធំ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">អេក្រង់ប៉ះ</string>
+    <string name="glove_mode">មុខងារស្រោមដៃ</string>
+    <string name="glove_mode_summary">បង្កើនភាពរសើបនៃការប៉ះនៅពេលពាក់ស្រោមដៃ</string>
+    <string name="touch_power_saving">សន្សំថាមពលការប៉ះ</string>
+    <string name="touch_power_saving_summary">កាត់បន្ថយអត្រាឆ្លើយតបការប៉ះដើម្បីសន្សំថ្ម</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">ឧបករណ៍បញ្ជា NFC</string>
+    <string name="nfc_variant_auto_active">រកឃើញដោយស្វ័យប្រវត្តិ (សកម្ម៖ %1$s)</string>
+    <string name="nfc_reboot_title">ចាប់ផ្តើមឡើងវិញដើម្បីអនុវត្ត</string>
+    <string name="nfc_reboot_message">កម្មវិធីបញ្ជា NFC ត្រូវបានជ្រើសរើសនៅពេលចាប់ផ្តើមប្រព័ន្ធ ដូច្នេះការផ្លាស់ប្តូរនេះនឹងមានប្រសិទ្ធភាពបន្ទាប់ពីអ្នកចាប់ផ្តើមទូរស័ព្ទឡើងវិញ។</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>រកឃើញដោយស្វ័យប្រវត្តិ</item>
+        <item>NXP PN553 (សកល)</item>
+        <item>Sony CXD224x / FeliCa (ជប៉ុន)</item>
+    </string-array>
+
+    <string name="modem_ims_category">ម៉ូដឹម និង IMS</string>
+    <string name="modem_status_title">ស្ថានភាពម៉ូដឹម</string>
+    <string name="modem_status_summary">មើលការកំណត់ផ្ទាល់ខ្លួនរបស់ក្រុមហ៊ុនទូរស័ព្ទ និងការកំណត់រចនាសម្ព័ន្ធម៉ូដឹមដែលសកម្ម</string>
+    <string name="ims_title">មុខងារ IMS</string>
+    <string name="ims_summary">បើក VoLTE និងការហៅតាម Wi-Fi នៅពេលក្រុមហ៊ុនទូរស័ព្ទរបស់អ្នកគាំទ្រ</string>
+    <string name="ims_disable_title">បិទមុខងារ IMS ឬ?</string>
+    <string name="ims_disable_message">អ្នកនឹងបាត់បង់មុខងារជាក់លាក់របស់ក្រុមហ៊ុនទូរស័ព្ទ ដូចជា VoLTE និងការហៅតាម Wi-Fi ហើយឧបករណ៍របស់អ្នកនឹងប្តូរទៅការកំណត់រចនាសម្ព័ន្ធម៉ូដឹមលំនាំដើមដែលមានតែទិន្នន័យចល័តមូលដ្ឋានប៉ុណ្ណោះ។</string>
+    <string name="ims_disable_button">បិទ</string>
+    <string name="ims_enable_title">បើកមុខងារ IMS ឬ?</string>
+    <string name="ims_enable_message">នេះអនុញ្ញាតឱ្យឧបករណ៍របស់អ្នកប្រើមុខងារជាក់លាក់របស់ក្រុមហ៊ុនទូរស័ព្ទ ដូចជា VoLTE និងការហៅតាម Wi-Fi នៅពេលក្រុមហ៊ុនទូរស័ព្ទរបស់អ្នកគាំទ្រ។\n\nប្រសិនបើរកឃើញការកំណត់រចនាសម្ព័ន្ធម៉ូដឹមរបស់ក្រុមហ៊ុនទូរស័ព្ទដែលត្រូវគ្នា វានឹងត្រូវបានអនុវត្តដោយស្វ័យប្រវត្តិដោយមិនចាំបាច់ចាប់ផ្តើមឡើងវិញទេ។</string>
+    <string name="ims_enable_button">បើក</string>
+    <string name="modem_title">អនុវត្តម៉ូដឹមឡើងវិញពេលចាប់ផ្តើម</string>
+    <string name="modem_summary">ដំណោះស្រាយបណ្ដោះអាសន្នសម្រាប់ក្រុមហ៊ុនទូរស័ព្ទដែលត្រូវអនុវត្តការកំណត់រចនាសម្ព័ន្ធម៉ូដឹម IMS ឡើងវិញរៀងរាល់ពេលចាប់ផ្តើមឡើងវិញ</string>
+    <string name="sony_modem_notification">ការជូនដំណឹងពេលចាប់ផ្តើមម៉ូដឹម</string>
+    <string name="sony_modem_notification_summary">បង្ហាញការជូនដំណឹងស្ថានភាព Customization Selector បន្ទាប់ពីចាប់ផ្តើមប្រព័ន្ធ</string>
+    <string name="modem_switcher_activity">កម្មវិធីប្តូរម៉ូដឹម</string>
+    <string name="modem_switcher_activity_summary">ជ្រើសរើសការកំណត់រចនាសម្ព័ន្ធម៉ូដឹមរបស់ក្រុមហ៊ុនទូរស័ព្ទដោយដៃ</string>
+    <string name="network_switcher_service">កម្មវិធីប្តូរបណ្តាញស្វ័យប្រវត្តិ</string>
+    <string name="ns_summary">ចាប់ផ្តើមជាបណ្តោះអាសន្នលើ 3G ហើយប្តូរត្រឡប់ទៅ LTE បន្ទាប់ពីចុះឈ្មោះបណ្តាញ សម្រាប់ស៊ីម SIM ដែលបរាជ័យក្នុងការភ្ជាប់ LTE ដំបូង</string>
+    <string name="sim_slot">រន្ធ SIM</string>
+    <string name="sim_slot_summary">រន្ធ SIM ដែលចូលចិត្ត៖</string>
+    <string name="sim_slot_invalid">មិនត្រឹមត្រូវ</string>
+    <string name="logs">កំណត់ហេតុម៉ូដឹម</string>
+    <string name="logs_summary">មើលកំណត់ហេតុវិនិច្ឆ័យរបស់ Customization Selector</string>
+</resources>

@@ -128,7 +128,8 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
 
                 int slot = Settings.System.getInt(context.getContentResolver(), NS_SLOT, -1);
                 slotPref.setSummary(
-                        getString(R.string.sim_slot_summary) + (slot == -1 ? " INVALID" : " " + (slot + 1)));
+                        getString(R.string.sim_slot_summary) + " "
+                                + (slot == -1 ? getString(R.string.sim_slot_invalid) : (slot + 1)));
 
                 slotPref.setOnPreferenceClickListener(preference -> {
                     int nSlot = Settings.System.getInt(context.getContentResolver(), NS_SLOT, -1);
@@ -140,7 +141,8 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
                             break;
                         case 1:
                             Settings.System.putInt(context.getContentResolver(), NS_SLOT, -1);
-                            slotPref.setSummary(getString(R.string.sim_slot_summary) + " INVALID");
+                            slotPref.setSummary(getString(R.string.sim_slot_summary) + " "
+                                    + getString(R.string.sim_slot_invalid));
                             nsService.setEnabled(false);
                             break;
                         case -1:
@@ -177,11 +179,9 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
                 AlertDialog.Builder builder = new AlertDialog.Builder(preference.getContext());
                 builder.setCancelable(false);
                 if (!enable) {
-                    builder.setTitle("Disable IMS features?");
-                    builder.setMessage("You will lose all the carrier specific features such as VoLTE, "
-                            + "VoWiFi and Wi-Fi calling; and your device will switch to default modem "
-                            + "config with basic mobile data feature.");
-                    builder.setPositiveButton("Disable", (dialogInterface, i) -> {
+                    builder.setTitle(R.string.ims_disable_title);
+                    builder.setMessage(R.string.ims_disable_message);
+                    builder.setPositiveButton(R.string.ims_disable_button, (dialogInterface, i) -> {
                         dialogInterface.dismiss();
                         Settings.System.putInt(context.getContentResolver(), CS_IMS, 0);
                         imsPref.setChecked(false);
@@ -190,12 +190,9 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
                         sendBroadcast(preference.getContext(), 0);
                     });
                 } else {
-                    builder.setTitle("Enable IMS features?");
-                    builder.setMessage("This allows your device to use carrier-specific "
-                            + "features such as VoLTE and Wi-Fi calling when supported by "
-                            + "your carrier.\n\nIf a matching carrier modem configuration is "
-                            + "found, it will be applied automatically without restarting.");
-                    builder.setPositiveButton("Enable", (dialogInterface, i) -> {
+                    builder.setTitle(R.string.ims_enable_title);
+                    builder.setMessage(R.string.ims_enable_message);
+                    builder.setPositiveButton(R.string.ims_enable_button, (dialogInterface, i) -> {
                         dialogInterface.dismiss();
                         Settings.System.putInt(context.getContentResolver(), CS_IMS, 1);
                         imsPref.setChecked(true);
@@ -204,7 +201,7 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
                         sendBroadcast(preference.getContext(), 0);
                     });
                 }
-                builder.setNegativeButton("Cancel", (dialogInterface, i) -> dialogInterface.dismiss());
+                builder.setNegativeButton(android.R.string.cancel, (dialogInterface, i) -> dialogInterface.dismiss());
                 builder.create().show();
                 return false;
             });

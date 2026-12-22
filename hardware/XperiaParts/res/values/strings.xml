@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Xperia Parts</string>
-    <string name="device_settings_title">Xperia Parts</string>
+    <string name="app_name" translatable="false">Xperia Parts</string>
+    <string name="device_settings_title" translatable="false">Xperia Parts</string>
     <string name="device_settings_summary">Performance, touchscreen, NFC and modem settings</string>
 
     <string name="perf_category">Performance</string>
@@ -16,7 +16,7 @@
         <item>Balanced \u2014 Big cores 2.04 GHz, GPU 670 MHz</item>
         <item>Performance \u2014 Big cores 2.46 GHz, GPU 670 MHz</item>
     </string-array>
-    <string-array name="perf_profile_values">
+    <string-array name="perf_profile_values" translatable="false">
         <item>battery</item>
         <item>balanced</item>
         <item>performance</item>
@@ -31,8 +31,8 @@
     <string name="nfc_category">NFC</string>
     <string name="nfc_variant">NFC controller</string>
     <string name="nfc_variant_auto_active">Detect automatically (active: %1$s)</string>
-    <string name="nfc_hw_nxp">NXP PN553</string>
-    <string name="nfc_hw_felica">Sony CXD224x</string>
+    <string name="nfc_hw_nxp" translatable="false">NXP PN553</string>
+    <string name="nfc_hw_felica" translatable="false">Sony CXD224x</string>
     <string name="nfc_reboot_title">Reboot to apply</string>
     <string name="nfc_reboot_message">The NFC driver is chosen at boot, so this takes effect after you restart the phone.</string>
 
@@ -41,7 +41,7 @@
         <item>NXP PN553 (global)</item>
         <item>Sony CXD224x / FeliCa (Japan)</item>
     </string-array>
-    <string-array name="nfc_variant_values">
+    <string-array name="nfc_variant_values" translatable="false">
         <item>auto</item>
         <item>nxp</item>
         <item>felica</item>
@@ -49,9 +49,15 @@
 
     <string name="modem_ims_category">Modem &amp; IMS</string>
     <string name="modem_status_title">Modem status</string>
-    <string name="modem_status_summary">View active carrier customization and modem configuration</string>
+    <string name="modem_status_summary">View active carrier customisation and modem configuration</string>
     <string name="ims_title">IMS features</string>
     <string name="ims_summary">Enable VoLTE and Wi-Fi calling when supported by your carrier</string>
+    <string name="ims_disable_title">Disable IMS features?</string>
+    <string name="ims_disable_message">You will lose carrier-specific features such as VoLTE and Wi-Fi calling, and your device will switch to the default modem configuration with basic mobile data.</string>
+    <string name="ims_disable_button">Disable</string>
+    <string name="ims_enable_title">Enable IMS features?</string>
+    <string name="ims_enable_message">This allows your device to use carrier-specific features such as VoLTE and Wi-Fi calling when supported by your carrier.\n\nIf a matching carrier modem configuration is found, it will be applied automatically without restarting.</string>
+    <string name="ims_enable_button">Enable</string>
     <string name="modem_title">Re-apply modem on boot</string>
     <string name="modem_summary">Workaround for carriers whose IMS modem configuration must be re-applied after each reboot</string>
     <string name="sony_modem_notification">Modem boot notification</string>
@@ -62,6 +68,7 @@
     <string name="ns_summary">Temporarily boot on 3G and switch back to LTE after registration for SIMs that fail initial LTE attach</string>
     <string name="sim_slot">SIM slot</string>
     <string name="sim_slot_summary">Preferred SIM slot:</string>
+    <string name="sim_slot_invalid">Invalid</string>
     <string name="logs">Modem logs</string>
     <string name="logs_summary">View Customization Selector diagnostic logs</string>
 </resources>

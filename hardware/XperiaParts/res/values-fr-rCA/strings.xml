@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Paramètres de performance, d\'écran tactile, NFC et modem</string>
+
+    <string name="perf_category">Performance</string>
+    <string name="perf_profile">Profil de performance</string>
+    <string name="perf_profile_failed">Impossible de modifier le profil de performance</string>
+    <string name="perf_profile_performance_title">Profil de performance</string>
+    <string name="perf_profile_performance_warning">Cela permet aux cœurs haute performance de rester à 2,46 GHz au lieu de 2,04 GHz. Le téléphone chauffe davantage et tire plus de courant sous charge, ce qui peut provoquer un arrêt soudain à faible charge sur une batterie usée. Les protections thermiques et de batterie faible demeurent actives. Revenez à Équilibré ou à Économiseur de batterie si vous observez des arrêts.</string>
+    <string name="perf_profile_use_performance">Utiliser Performance</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Économiseur de batterie \u2014 Grands cœurs 1,57 GHz, GPU 515 MHz</item>
+        <item>Équilibré \u2014 Grands cœurs 2,04 GHz, GPU 670 MHz</item>
+        <item>Performance \u2014 Grands cœurs 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Écran tactile</string>
+    <string name="glove_mode">Mode gants</string>
+    <string name="glove_mode_summary">Augmenter la sensibilité tactile lorsque vous portez des gants</string>
+    <string name="touch_power_saving">Économie d\'énergie tactile</string>
+    <string name="touch_power_saving_summary">Réduire la fréquence d\'échantillonnage tactile pour économiser la batterie</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Contrôleur NFC</string>
+    <string name="nfc_variant_auto_active">Détecter automatiquement (actif : %1$s)</string>
+    <string name="nfc_reboot_title">Redémarrer pour appliquer</string>
+    <string name="nfc_reboot_message">Le pilote NFC est choisi au démarrage; ce paramètre prendra donc effet après le redémarrage du téléphone.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Détecter automatiquement</item>
+        <item>NXP PN553 (mondial)</item>
+        <item>Sony CXD224x / FeliCa (Japon)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">État du modem</string>
+    <string name="modem_status_summary">Afficher la personnalisation du fournisseur et la configuration du modem actives</string>
+    <string name="ims_title">Fonctionnalités IMS</string>
+    <string name="ims_summary">Activer la VoLTE et les appels Wi-Fi lorsque votre fournisseur les prend en charge</string>
+    <string name="ims_disable_title">Désactiver les fonctionnalités IMS?</string>
+    <string name="ims_disable_message">Vous perdrez les fonctionnalités propres à votre fournisseur, comme la VoLTE et les appels Wi-Fi, et votre appareil passera à la configuration de modem par défaut avec des données mobiles de base.</string>
+    <string name="ims_disable_button">Désactiver</string>
+    <string name="ims_enable_title">Activer les fonctionnalités IMS?</string>
+    <string name="ims_enable_message">Cela permet à votre appareil d\'utiliser les fonctionnalités propres à votre fournisseur, comme la VoLTE et les appels Wi-Fi, lorsqu\'il les prend en charge.\n\nSi une configuration de modem correspondant à votre fournisseur est trouvée, elle sera appliquée automatiquement sans redémarrage.</string>
+    <string name="ims_enable_button">Activer</string>
+    <string name="modem_title">Réappliquer le modem au démarrage</string>
+    <string name="modem_summary">Solution de contournement pour les fournisseurs dont la configuration de modem IMS doit être réappliquée après chaque redémarrage</string>
+    <string name="sony_modem_notification">Notification du modem au démarrage</string>
+    <string name="sony_modem_notification_summary">Afficher la notification d\'état de Customization Selector après le démarrage</string>
+    <string name="modem_switcher_activity">Sélecteur de modem</string>
+    <string name="modem_switcher_activity_summary">Choisir manuellement une configuration de modem de fournisseur</string>
+    <string name="network_switcher_service">Sélecteur de réseau automatique</string>
+    <string name="ns_summary">Démarrer temporairement en 3G et revenir en LTE après l\'enregistrement pour les cartes SIM dont la connexion LTE initiale échoue</string>
+    <string name="sim_slot">Fente SIM</string>
+    <string name="sim_slot_summary">Fente SIM préférée :</string>
+    <string name="sim_slot_invalid">Non valide</string>
+    <string name="logs">Journaux du modem</string>
+    <string name="logs_summary">Afficher les journaux de diagnostic de Customization Selector</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Performans, dokunmatik ekran, NFC ve modem ayarları</string>
+
+    <string name="perf_category">Performans</string>
+    <string name="perf_profile">Performans profili</string>
+    <string name="perf_profile_failed">Performans profili değiştirilemedi</string>
+    <string name="perf_profile_performance_title">Performans profili</string>
+    <string name="perf_profile_performance_warning">Bu seçenek, büyük çekirdeklerin 2.04 GHz yerine 2.46 GHz hızında kalmasını sağlar. Telefon yük altında daha fazla ısınır ve daha yüksek akım çeker; bu durum yıpranmış bir pilde düşük şarj seviyesinde ani kapanmalara yol açabilir. Düşük pil ve termal koruma etkin kalır. Kapanmalar görürseniz Dengeli veya Pil tasarrufu profiline geri dönün.</string>
+    <string name="perf_profile_use_performance">Performans profilini kullan</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Pil tasarrufu \u2014 Büyük çekirdekler 1.57 GHz, GPU 515 MHz</item>
+        <item>Dengeli \u2014 Büyük çekirdekler 2.04 GHz, GPU 670 MHz</item>
+        <item>Performans \u2014 Büyük çekirdekler 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Dokunmatik ekran</string>
+    <string name="glove_mode">Eldiven modu</string>
+    <string name="glove_mode_summary">Eldiven takarken dokunmatik hassasiyetini artır</string>
+    <string name="touch_power_saving">Dokunmatik güç tasarrufu</string>
+    <string name="touch_power_saving_summary">Pilden tasarruf etmek için dokunmatik yoklama hızını azalt</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC denetleyicisi</string>
+    <string name="nfc_variant_auto_active">Otomatik algıla (etkin: %1$s)</string>
+    <string name="nfc_reboot_title">Uygulamak için yeniden başlatın</string>
+    <string name="nfc_reboot_message">NFC sürücüsü açılışta seçildiği için bu değişiklik telefonu yeniden başlattıktan sonra geçerli olur.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Otomatik algıla</item>
+        <item>NXP PN553 (küresel)</item>
+        <item>Sony CXD224x / FeliCa (Japonya)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem ve IMS</string>
+    <string name="modem_status_title">Modem durumu</string>
+    <string name="modem_status_summary">Etkin operatör özelleştirmesini ve modem yapılandırmasını görüntüle</string>
+    <string name="ims_title">IMS özellikleri</string>
+    <string name="ims_summary">Operatörünüz tarafından desteklendiğinde VoLTE ve Wi-Fi aramasını etkinleştir</string>
+    <string name="ims_disable_title">IMS özellikleri devre dışı bırakılsın mı?</string>
+    <string name="ims_disable_message">VoLTE ve Wi-Fi araması gibi operatöre özel özellikleri kaybedeceksiniz ve cihazınız temel mobil veri içeren varsayılan modem yapılandırmasına geçecektir.</string>
+    <string name="ims_disable_button">Devre dışı bırak</string>
+    <string name="ims_enable_title">IMS özellikleri etkinleştirilsin mi?</string>
+    <string name="ims_enable_message">Bu seçenek, operatörünüz tarafından desteklendiğinde cihazınızın VoLTE ve Wi-Fi araması gibi operatöre özel özellikleri kullanmasına olanak tanır.\n\nEşleşen bir operatör modem yapılandırması bulunursa yeniden başlatmaya gerek kalmadan otomatik olarak uygulanır.</string>
+    <string name="ims_enable_button">Etkinleştir</string>
+    <string name="modem_title">Açılışta modemi yeniden uygula</string>
+    <string name="modem_summary">Her yeniden başlatmadan sonra IMS modem yapılandırmasının yeniden uygulanması gereken operatörler için geçici çözüm</string>
+    <string name="sony_modem_notification">Modem açılış bildirimi</string>
+    <string name="sony_modem_notification_summary">Açılıştan sonra Customization Selector durum bildirimini göster</string>
+    <string name="modem_switcher_activity">Modem değiştirici</string>
+    <string name="modem_switcher_activity_summary">Operatör modem yapılandırmasını elle seç</string>
+    <string name="network_switcher_service">Otomatik ağ değiştirici</string>
+    <string name="ns_summary">İlk LTE bağlantısı başarısız olan SIM\'ler için geçici olarak 3G ile açılıp kayıt sonrasında LTE\'ye geri dön</string>
+    <string name="sim_slot">SIM yuvası</string>
+    <string name="sim_slot_summary">Tercih edilen SIM yuvası:</string>
+    <string name="sim_slot_invalid">Geçersiz</string>
+    <string name="logs">Modem günlükleri</string>
+    <string name="logs_summary">Customization Selector tanılama günlüklerini görüntüle</string>
+</resources>

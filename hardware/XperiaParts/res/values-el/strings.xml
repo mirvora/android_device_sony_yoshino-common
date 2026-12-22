@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Ρυθμίσεις απόδοσης, οθόνης αφής, NFC και μόντεμ</string>
+
+    <string name="perf_category">Απόδοση</string>
+    <string name="perf_profile">Προφίλ απόδοσης</string>
+    <string name="perf_profile_failed">Αδυναμία αλλαγής του προφίλ απόδοσης</string>
+    <string name="perf_profile_performance_title">Προφίλ απόδοσης</string>
+    <string name="perf_profile_performance_warning">Επιτρέπει στους μεγάλους πυρήνες να παραμένουν στα 2,46 GHz αντί για 2,04 GHz. Το τηλέφωνο θερμαίνεται περισσότερο και καταναλώνει περισσότερο ρεύμα υπό φόρτο, κάτι που σε φθαρμένη μπαταρία μπορεί να προκαλέσει αιφνίδιο τερματισμό λειτουργίας σε χαμηλή φόρτιση. Η προστασία χαμηλής μπαταρίας και η θερμική προστασία παραμένουν ενεργές. Επιστρέψτε σε Ισορροπημένο ή Εξοικονόμηση μπαταρίας αν παρατηρήσετε τερματισμούς λειτουργίας.</string>
+    <string name="perf_profile_use_performance">Χρήση Απόδοσης</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Εξοικονόμηση μπαταρίας \u2014 Μεγάλοι πυρήνες 1,57 GHz, GPU 515 MHz</item>
+        <item>Ισορροπημένο \u2014 Μεγάλοι πυρήνες 2,04 GHz, GPU 670 MHz</item>
+        <item>Απόδοση \u2014 Μεγάλοι πυρήνες 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Οθόνη αφής</string>
+    <string name="glove_mode">Λειτουργία γαντιών</string>
+    <string name="glove_mode_summary">Αύξηση ευαισθησίας αφής όταν φοράτε γάντια</string>
+    <string name="touch_power_saving">Εξοικονόμηση ενέργειας αφής</string>
+    <string name="touch_power_saving_summary">Μείωση ρυθμού δειγματοληψίας αφής για εξοικονόμηση μπαταρίας</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Ελεγκτής NFC</string>
+    <string name="nfc_variant_auto_active">Αυτόματη ανίχνευση (ενεργό: %1$s)</string>
+    <string name="nfc_reboot_title">Επανεκκίνηση για εφαρμογή</string>
+    <string name="nfc_reboot_message">Το πρόγραμμα οδήγησης NFC επιλέγεται κατά την εκκίνηση, επομένως αυτή η αλλαγή θα εφαρμοστεί μετά την επανεκκίνηση του τηλεφώνου.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Αυτόματη ανίχνευση</item>
+        <item>NXP PN553 (παγκόσμιο)</item>
+        <item>Sony CXD224x / FeliCa (Ιαπωνία)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Μόντεμ &amp; IMS</string>
+    <string name="modem_status_title">Κατάσταση μόντεμ</string>
+    <string name="modem_status_summary">Προβολή ενεργής προσαρμογής παρόχου και διαμόρφωσης μόντεμ</string>
+    <string name="ims_title">Λειτουργίες IMS</string>
+    <string name="ims_summary">Ενεργοποίηση κλήσεων VoLTE και Wi-Fi όταν υποστηρίζονται από τον πάροχό σας</string>
+    <string name="ims_disable_title">Απενεργοποίηση λειτουργιών IMS;</string>
+    <string name="ims_disable_message">Θα χάσετε λειτουργίες ειδικές για τον πάροχο, όπως κλήσεις VoLTE και Wi-Fi, και η συσκευή σας θα μεταβεί στην προεπιλεγμένη διαμόρφωση μόντεμ με βασικά δεδομένα κινητής τηλεφωνίας.</string>
+    <string name="ims_disable_button">Απενεργοποίηση</string>
+    <string name="ims_enable_title">Ενεργοποίηση λειτουργιών IMS;</string>
+    <string name="ims_enable_message">Αυτό επιτρέπει στη συσκευή σας να χρησιμοποιεί λειτουργίες ειδικές για τον πάροχο, όπως κλήσεις VoLTE και Wi-Fi, όταν υποστηρίζονται από τον πάροχό σας.\n\nΕάν βρεθεί συμβατή διαμόρφωση μόντεμ παρόχου, θα εφαρμοστεί αυτόματα χωρίς επανεκκίνηση.</string>
+    <string name="ims_enable_button">Ενεργοποίηση</string>
+    <string name="modem_title">Επανεφαρμογή μόντεμ στην εκκίνηση</string>
+    <string name="modem_summary">Εναλλακτική λύση για παρόχους των οποίων η διαμόρφωση μόντεμ IMS πρέπει να επανεφαρμόζεται μετά από κάθε επανεκκίνηση</string>
+    <string name="sony_modem_notification">Ειδοποίηση εκκίνησης μόντεμ</string>
+    <string name="sony_modem_notification_summary">Εμφάνιση ειδοποίησης κατάστασης Customization Selector μετά την εκκίνηση</string>
+    <string name="modem_switcher_activity">Επιλογέας μόντεμ</string>
+    <string name="modem_switcher_activity_summary">Μη αυτόματη επιλογή διαμόρφωσης μόντεμ παρόχου</string>
+    <string name="network_switcher_service">Αυτόματη εναλλαγή δικτύου</string>
+    <string name="ns_summary">Προσωρινή εκκίνηση σε 3G και επιστροφή σε LTE μετά την εγγραφή, για κάρτες SIM στις οποίες αποτυγχάνει η αρχική σύνδεση LTE</string>
+    <string name="sim_slot">Υποδοχή SIM</string>
+    <string name="sim_slot_summary">Προτιμώμενη υποδοχή SIM:</string>
+    <string name="sim_slot_invalid">Μη έγκυρο</string>
+    <string name="logs">Αρχεία καταγραφής μόντεμ</string>
+    <string name="logs_summary">Προβολή διαγνωστικών αρχείων καταγραφής Customization Selector</string>
+</resources>

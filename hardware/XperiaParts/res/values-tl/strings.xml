@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Mga setting ng performance, touchscreen, NFC, at modem</string>
+
+    <string name="perf_category">Performance</string>
+    <string name="perf_profile">Profile ng performance</string>
+    <string name="perf_profile_failed">Hindi mapalitan ang profile ng performance</string>
+    <string name="perf_profile_performance_title">Profile ng performance</string>
+    <string name="perf_profile_performance_warning">Pinapanatili nitong tumatakbo ang mga big core sa 2.46 GHz sa halip na 2.04 GHz. Mas iinit ang telepono at mas malakas ang konsumo ng kuryente kapag mabigat ang gamit, na maaaring magdulot ng biglaang pag-shutdown kapag mababa na ang charge sa lumang baterya. Mananatiling aktibo ang proteksyon sa mababang baterya at init. Bumalik sa Balanse o Pantipid ng baterya kung makaranas ka ng biglaang pag-shutdown.</string>
+    <string name="perf_profile_use_performance">Gamitin ang Performance</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Pantipid ng baterya \u2014 Mga big core 1.57 GHz, GPU 515 MHz</item>
+        <item>Balanse \u2014 Mga big core 2.04 GHz, GPU 670 MHz</item>
+        <item>Performance \u2014 Mga big core 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Touchscreen</string>
+    <string name="glove_mode">Mode ng guwantes</string>
+    <string name="glove_mode_summary">Dagdagan ang sensitivity ng pagpindot kapag nakasuot ng guwantes</string>
+    <string name="touch_power_saving">Pagtitipid ng kuryente sa pagpindot</string>
+    <string name="touch_power_saving_summary">Bawasan ang touch polling rate upang makatipid ng baterya</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Controller ng NFC</string>
+    <string name="nfc_variant_auto_active">Awtomatikong tukuyin (aktibo: %1$s)</string>
+    <string name="nfc_reboot_title">I-restart upang ilapat</string>
+    <string name="nfc_reboot_message">Pinipili ang NFC driver sa pag-boot, kaya magkakabisa ito pagkatapos mong i-restart ang telepono.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Awtomatikong tukuyin</item>
+        <item>NXP PN553 (pandaigdig)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem at IMS</string>
+    <string name="modem_status_title">Status ng modem</string>
+    <string name="modem_status_summary">Tingnan ang aktibong pagpapasadya ng carrier at configuration ng modem</string>
+    <string name="ims_title">Mga feature ng IMS</string>
+    <string name="ims_summary">I-enable ang VoLTE at pagtawag sa Wi-Fi kapag sinusuportahan ng iyong carrier</string>
+    <string name="ims_disable_title">I-disable ang mga feature ng IMS?</string>
+    <string name="ims_disable_message">Mawawala ang mga feature na partikular sa carrier tulad ng VoLTE at pagtawag sa Wi-Fi, at lilipat ang iyong device sa default na configuration ng modem na may pangunahing mobile data lamang.</string>
+    <string name="ims_disable_button">I-disable</string>
+    <string name="ims_enable_title">I-enable ang mga feature ng IMS?</string>
+    <string name="ims_enable_message">Pinapayagan nito ang iyong device na gumamit ng mga feature na partikular sa carrier tulad ng VoLTE at pagtawag sa Wi-Fi kapag sinusuportahan ng iyong carrier.\n\nKung may makitang tugmang configuration ng modem ng carrier, awtomatiko itong ilalapat nang hindi kailangang mag-restart.</string>
+    <string name="ims_enable_button">I-enable</string>
+    <string name="modem_title">Ilapat muli ang modem sa pag-boot</string>
+    <string name="modem_summary">Solusyon para sa mga carrier na kailangang ilapat muli ang configuration ng IMS modem pagkatapos ng bawat pag-restart</string>
+    <string name="sony_modem_notification">Notification sa pag-boot ng modem</string>
+    <string name="sony_modem_notification_summary">Ipakita ang notification ng status ng Customization Selector pagkatapos mag-boot</string>
+    <string name="modem_switcher_activity">Tagapagpalit ng modem</string>
+    <string name="modem_switcher_activity_summary">Manu-manong pumili ng configuration ng modem ng carrier</string>
+    <string name="network_switcher_service">Awtomatikong tagapagpalit ng network</string>
+    <string name="ns_summary">Pansamantalang mag-boot sa 3G at lumipat pabalik sa LTE pagkatapos ng pagpaparehistro para sa mga SIM na nabibigo sa unang pagkonekta sa LTE</string>
+    <string name="sim_slot">Slot ng SIM</string>
+    <string name="sim_slot_summary">Gustong slot ng SIM:</string>
+    <string name="sim_slot_invalid">Hindi wasto</string>
+    <string name="logs">Mga log ng modem</string>
+    <string name="logs_summary">Tingnan ang mga diagnostic log ng Customization Selector</string>
+</resources>

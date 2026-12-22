@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Impostazions di prestazions, schermi tatil, NFC e modem</string>
+
+    <string name="perf_category">Prestazions</string>
+    <string name="perf_profile">Profîl di prestazions</string>
+    <string name="perf_profile_failed">Impussibil cambiâ il profîl di prestazions</string>
+    <string name="perf_profile_performance_title">Profîl di prestazions</string>
+    <string name="perf_profile_performance_warning">Chest al permet ai nuclis grancj di restâ a 2,46 GHz invezit di 2,04 GHz. Il telefon al devente plui cjalt e al consume plui corint sot cjarghe; cuntune batarie fruiade chest al pues causâ un studament improvist cuant che la cjarghe e je basse. La protezion pe batarie basse e pe temperadure e reste ative. Torne a Bilanciât o Risparmi batarie se tu viodis studaments.</string>
+    <string name="perf_profile_use_performance">Dopre Prestazions</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Risparmi batarie \u2014 Nuclis grancj 1,57 GHz, GPU 515 MHz</item>
+        <item>Bilanciât \u2014 Nuclis grancj 2,04 GHz, GPU 670 MHz</item>
+        <item>Prestazions \u2014 Nuclis grancj 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Schermi tatil</string>
+    <string name="glove_mode">Modalitât guants</string>
+    <string name="glove_mode_summary">Aumente la sensibilitât al toc cuant che tu puartis i guants</string>
+    <string name="touch_power_saving">Risparmi energjetic dal toc</string>
+    <string name="touch_power_saving_summary">Ridûs la frecuence di campionament dal toc par risparmiâ batarie</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Controladôr NFC</string>
+    <string name="nfc_variant_auto_active">Rileve in automatic (atîf: %1$s)</string>
+    <string name="nfc_reboot_title">Torne a inviâ par aplicâ</string>
+    <string name="nfc_reboot_message">Il driver NFC al ven sielt al inviament, duncje chest al varà efiet dopo che tu varâs tornât a inviâ il telefon.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Rileve in automatic</item>
+        <item>NXP PN553 (globâl)</item>
+        <item>Sony CXD224x / FeliCa (Gjapon)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem e IMS</string>
+    <string name="modem_status_title">Stât dal modem</string>
+    <string name="modem_status_summary">Viôt la personalizazion ative dal operadôr e la configurazion dal modem</string>
+    <string name="ims_title">Funzions IMS</string>
+    <string name="ims_summary">Abilite VoLTE e clamadis Wi-Fi cuant che a son supuartadis dal tô operadôr</string>
+    <string name="ims_disable_title">Disabilitâ lis funzions IMS?</string>
+    <string name="ims_disable_message">Tu pierdarâs funzions specifichis dal operadôr come VoLTE e clamadis Wi-Fi, e il tô dispositîf al passarà ae configurazion predefinide dal modem cui dâts mobii di base.</string>
+    <string name="ims_disable_button">Disabilite</string>
+    <string name="ims_enable_title">Abilitâ lis funzions IMS?</string>
+    <string name="ims_enable_message">Chest al permet al tô dispositîf di doprâ funzions specifichis dal operadôr come VoLTE e clamadis Wi-Fi cuant che a son supuartadis dal tô operadôr.\n\nSe e ven cjatade une configurazion dal modem corispondente pal operadôr, e vignarà aplicade in automatic cence tornâ a inviâ.</string>
+    <string name="ims_enable_button">Abilite</string>
+    <string name="modem_title">Torne a aplicâ il modem al inviament</string>
+    <string name="modem_summary">Soluzion pai operadôrs che la lôr configurazion dal modem IMS e à di jessi tornade a aplicâ dopo ogni gnûf inviament</string>
+    <string name="sony_modem_notification">Notifiche di inviament dal modem</string>
+    <string name="sony_modem_notification_summary">Mostre la notifiche di stât di Customization Selector dopo l\'inviament</string>
+    <string name="modem_switcher_activity">Seletôr dal modem</string>
+    <string name="modem_switcher_activity_summary">Sielç a man une configurazion dal modem dal operadôr</string>
+    <string name="network_switcher_service">Seletôr automatic di rêt</string>
+    <string name="ns_summary">Invie in mût temporani su 3G e torne a LTE dopo la regjistrazion pes SIM che a falissin la conession iniziâl LTE</string>
+    <string name="sim_slot">Slot SIM</string>
+    <string name="sim_slot_summary">Slot SIM preferît:</string>
+    <string name="sim_slot_invalid">No valit</string>
+    <string name="logs">Regjistris dal modem</string>
+    <string name="logs_summary">Viôt i regjistris diagnostics di Customization Selector</string>
+</resources>

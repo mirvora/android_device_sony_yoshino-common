@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Axustes de rendimientu, pantalla táutil, NFC y módem</string>
+
+    <string name="perf_category">Rendimientu</string>
+    <string name="perf_profile">Perfil de rendimientu</string>
+    <string name="perf_profile_failed">Nun se pudo camudar el perfil de rendimientu</string>
+    <string name="perf_profile_performance_title">Perfil de rendimientu</string>
+    <string name="perf_profile_performance_warning">Esto permite que los nucleos grandes sigan a 2,46 GHz en cuenta de 2,04 GHz. El teléfonu caliéntase más y consume más corriente baxo carga, lo que nuna batería esgastada pue causar un apagáu repentín con carga baxa. La proteición térmica y de batería baxa siguen actives. Vuelve a Equilibráu o Aforru de batería si ves apagaos.</string>
+    <string name="perf_profile_use_performance">Usar Rendimientu</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Aforru de batería \u2014 Nucleos grandes 1,57 GHz, GPU 515 MHz</item>
+        <item>Equilibráu \u2014 Nucleos grandes 2,04 GHz, GPU 670 MHz</item>
+        <item>Rendimientu \u2014 Nucleos grandes 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Pantalla táutil</string>
+    <string name="glove_mode">Mou guantes</string>
+    <string name="glove_mode_summary">Aumenta la sensibilidá táutil al llevar guantes</string>
+    <string name="touch_power_saving">Aforru d\'enerxía táutil</string>
+    <string name="touch_power_saving_summary">Amenorga la frecuencia de muestréu táutil p\'aforrar batería</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Controlador NFC</string>
+    <string name="nfc_variant_auto_active">Deteutar automáticamente (activu: %1$s)</string>
+    <string name="nfc_reboot_title">Reiniciar p\'aplicar</string>
+    <string name="nfc_reboot_message">El controlador NFC escuéyese al arrancar, polo qu\'esto tendrá efeutu dempués de reiniciar el teléfonu.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Deteutar automáticamente</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Xapón)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Módem y IMS</string>
+    <string name="modem_status_title">Estáu del módem</string>
+    <string name="modem_status_summary">Ver la personalización activa de la operadora y la configuración del módem</string>
+    <string name="ims_title">Funciones IMS</string>
+    <string name="ims_summary">Activa VoLTE y llamaes per Wi-Fi cuando la to operadora lo almita</string>
+    <string name="ims_disable_title">¿Desactivar les funciones IMS?</string>
+    <string name="ims_disable_message">Vas perder funciones específiques de la operadora como VoLTE y llamaes per Wi-Fi, y el preséu va camudar a la configuración predeterminada del módem con datos móviles básicos.</string>
+    <string name="ims_disable_button">Desactivar</string>
+    <string name="ims_enable_title">¿Activar les funciones IMS?</string>
+    <string name="ims_enable_message">Esto permite que\'l preséu use funciones específiques de la operadora como VoLTE y llamaes per Wi-Fi cuando la to operadora lo almita.\n\nSi s\'alcuentra una configuración de módem coincidente pa la operadora, va aplicase automáticamente ensin reiniciar.</string>
+    <string name="ims_enable_button">Activar</string>
+    <string name="modem_title">Volver aplicar el módem al arrancar</string>
+    <string name="modem_summary">Solución alternativa pa operadores que necesiten volver aplicar la configuración del módem IMS dempués de cada reiniciu</string>
+    <string name="sony_modem_notification">Avisu d\'arranque del módem</string>
+    <string name="sony_modem_notification_summary">Amosar l\'avisu d\'estáu de Customization Selector dempués d\'arrancar</string>
+    <string name="modem_switcher_activity">Seleutor de módem</string>
+    <string name="modem_switcher_activity_summary">Escoyer manualmente una configuración de módem d\'operadora</string>
+    <string name="network_switcher_service">Camudador automáticu de rede</string>
+    <string name="ns_summary">Arrancar temporalmente en 3G y volver a LTE dempués del rexistru pa tarxetes SIM que fallen na conexón inicial a LTE</string>
+    <string name="sim_slot">Ranura SIM</string>
+    <string name="sim_slot_summary">Ranura SIM preferida:</string>
+    <string name="sim_slot_invalid">Non válidu</string>
+    <string name="logs">Rexistros del módem</string>
+    <string name="logs_summary">Ver los rexistros de diagnósticu de Customization Selector</string>
+</resources>

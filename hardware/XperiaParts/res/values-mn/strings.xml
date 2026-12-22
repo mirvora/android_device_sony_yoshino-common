@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Гүйцэтгэл, мэдрэгчтэй дэлгэц, NFC болон модемын тохиргоо</string>
+
+    <string name="perf_category">Гүйцэтгэл</string>
+    <string name="perf_profile">Гүйцэтгэлийн горим</string>
+    <string name="perf_profile_failed">Гүйцэтгэлийн горимыг өөрчилж чадсангүй</string>
+    <string name="perf_profile_performance_title">Гүйцэтгэлийн горим</string>
+    <string name="perf_profile_performance_warning">Энэ нь том цөмүүдийг 2.04 GHz-ийн оронд 2.46 GHz давтамж дээр ажиллуулна. Ачаалалтай үед утас илүү халж, илүү их гүйдэл хэрэглэх бөгөөд элэгдсэн батарейтай үед цэнэг багасах үед гэнэт унтарч болзошгүй. Бага цэнэг болон халалтын хамгаалалт идэвхтэй хэвээр байна. Хэрэв гэнэт унтарвал Тэнцвэртэй эсвэл Батарей хэмнэх горим руу буцааж шилжүүлнэ үү.</string>
+    <string name="perf_profile_use_performance">Өндөр гүйцэтгэл ашиглах</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Батарей хэмнэх \u2014 Том цөм 1.57 GHz, GPU 515 MHz</item>
+        <item>Тэнцвэртэй \u2014 Том цөм 2.04 GHz, GPU 670 MHz</item>
+        <item>Өндөр гүйцэтгэл \u2014 Том цөм 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Мэдрэгчтэй дэлгэц</string>
+    <string name="glove_mode">Бээлийтэй горим</string>
+    <string name="glove_mode_summary">Бээлий өмссөн үед дэлгэцийн мэдрэмжийг нэмэгдүүлэх</string>
+    <string name="touch_power_saving">Мэдрэгчийн цэнэг хэмнэлт</string>
+    <string name="touch_power_saving_summary">Батарей хэмнэхийн тулд мэдрэгчийн давтамжийг бууруулах</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC хянагч</string>
+    <string name="nfc_variant_auto_active">Автоматаар илрүүлэх (идэвхтэй: %1$s)</string>
+    <string name="nfc_reboot_title">Хэрэгжүүлэхийн тулд дахин асаах</string>
+    <string name="nfc_reboot_message">NFC драйвер нь систем асах үед сонгогддог тул энэ өөрчлөлт утсаа дахин асаасны дараа хэрэгжинэ.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Автоматаар илрүүлэх</item>
+        <item>NXP PN553 (олон улсын)</item>
+        <item>Sony CXD224x / FeliCa (Япон)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Модем ба IMS</string>
+    <string name="modem_status_title">Модемын төлөв</string>
+    <string name="modem_status_summary">Идэвхтэй операторын тохируулга болон модемын тохиргоог харах</string>
+    <string name="ims_title">IMS функцүүд</string>
+    <string name="ims_summary">Оператор дэмждэг бол VoLTE болон Wi-Fi дуудлагыг идэвхжүүлэх</string>
+    <string name="ims_disable_title">IMS функцүүдийг идэвхгүй болгох уу?</string>
+    <string name="ims_disable_message">Та VoLTE болон Wi-Fi дуудлага зэрэг операторын тусгай функцүүдийг ашиглах боломжгүй болж, төхөөрөмж зөвхөн үндсэн гар утасны дататай өгөгдмөл модемын тохиргоо руу шилжинэ.</string>
+    <string name="ims_disable_button">Идэвхгүй болгох</string>
+    <string name="ims_enable_title">IMS функцүүдийг идэвхжүүлэх үү?</string>
+    <string name="ims_enable_message">Энэ нь оператор дэмждэг бол VoLTE болон Wi-Fi дуудлага зэрэг тусгай функцүүдийг ашиглах боломжийг олгоно.\n\nТохирох операторын модемын тохиргоо олдвол дахин асаахгүйгээр автоматаар хэрэгжинэ.</string>
+    <string name="ims_enable_button">Идэвхжүүлэх</string>
+    <string name="modem_title">Асах үед модемыг дахин хэрэгжүүлэх</string>
+    <string name="modem_summary">Дахин асаах бүрт IMS модемын тохиргоог дахин хэрэгжүүлэх шаардлагатай операторуудад зориулсан шийдэл</string>
+    <string name="sony_modem_notification">Модем асах мэдэгдэл</string>
+    <string name="sony_modem_notification_summary">Ассаны дараа Customization Selector-ийн төлөвийн мэдэгдлийг харуулах</string>
+    <string name="modem_switcher_activity">Модем шилжүүлэгч</string>
+    <string name="modem_switcher_activity_summary">Операторын модемын тохиргоог гараар сонгох</string>
+    <string name="network_switcher_service">Сүлжээ автоматаар шилжүүлэгч</string>
+    <string name="ns_summary">Анхны LTE холболт амжилтгүй болдог SIM картуудад түр 3G дээр асаагаад сүлжээнд бүртгүүлсний дараа LTE рүү буцааж шилжүүлэх</string>
+    <string name="sim_slot">SIM үүр</string>
+    <string name="sim_slot_summary">Давуу SIM үүр:</string>
+    <string name="sim_slot_invalid">Хүчингүй</string>
+    <string name="logs">Модемын бүртгэл</string>
+    <string name="logs_summary">Customization Selector-ийн оношилгооны бүртгэлийг харах</string>
+</resources>

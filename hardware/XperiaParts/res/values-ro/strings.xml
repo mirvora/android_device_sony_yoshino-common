@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Setări de performanță, ecran tactil, NFC și modem</string>
+
+    <string name="perf_category">Performanță</string>
+    <string name="perf_profile">Profil de performanță</string>
+    <string name="perf_profile_failed">Nu s-a putut schimba profilul de performanță</string>
+    <string name="perf_profile_performance_title">Profil de performanță</string>
+    <string name="perf_profile_performance_warning">Permite nucleelor mari să rămână la 2,46 GHz în loc de 2,04 GHz. Telefonul se încălzește mai mult și consumă mai mult curent sub sarcină, ceea ce pe o baterie uzată poate provoca o oprire bruscă la nivel scăzut de încărcare. Protecția pentru baterie descărcată și protecția termică rămân active. Reveniți la Echilibrat sau Economisire baterie dacă apar opriri bruște.</string>
+    <string name="perf_profile_use_performance">Folosește Performanță</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Economisire baterie \u2014 Nuclee mari 1,57 GHz, GPU 515 MHz</item>
+        <item>Echilibrat \u2014 Nuclee mari 2,04 GHz, GPU 670 MHz</item>
+        <item>Performanță \u2014 Nuclee mari 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Ecran tactil</string>
+    <string name="glove_mode">Mod mănuși</string>
+    <string name="glove_mode_summary">Crește sensibilitatea tactilă la purtarea mănușilor</string>
+    <string name="touch_power_saving">Economisire energie ecran tactil</string>
+    <string name="touch_power_saving_summary">Reduce rata de eșantionare tactilă pentru a economisi bateria</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Controler NFC</string>
+    <string name="nfc_variant_auto_active">Detectare automată (activ: %1$s)</string>
+    <string name="nfc_reboot_title">Reporniți pentru a aplica</string>
+    <string name="nfc_reboot_message">Driverul NFC este ales la pornire, așa că această modificare are efect după repornirea telefonului.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Detectare automată</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Japonia)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Stare modem</string>
+    <string name="modem_status_summary">Afișează personalizarea activă a operatorului și configurația modemului</string>
+    <string name="ims_title">Funcții IMS</string>
+    <string name="ims_summary">Activează VoLTE și apelarea Wi-Fi când sunt acceptate de operator</string>
+    <string name="ims_disable_title">Dezactivați funcțiile IMS?</string>
+    <string name="ims_disable_message">Veți pierde funcțiile specifice operatorului, precum VoLTE și apelarea Wi-Fi, iar dispozitivul va trece la configurația implicită de modem cu date mobile de bază.</string>
+    <string name="ims_disable_button">Dezactivează</string>
+    <string name="ims_enable_title">Activați funcțiile IMS?</string>
+    <string name="ims_enable_message">Aceasta permite dispozitivului să utilizeze funcții specifice operatorului, precum VoLTE și apelarea Wi-Fi, când sunt acceptate de operator.\n\nDacă se găsește o configurație de modem compatibilă cu operatorul, aceasta va fi aplicată automat fără repornire.</string>
+    <string name="ims_enable_button">Activează</string>
+    <string name="modem_title">Reaplică modemul la pornire</string>
+    <string name="modem_summary">Soluție alternativă pentru operatorii a căror configurație de modem IMS trebuie reaplicată după fiecare repornire</string>
+    <string name="sony_modem_notification">Notificare modem la pornire</string>
+    <string name="sony_modem_notification_summary">Afișează notificarea de stare Customization Selector după pornire</string>
+    <string name="modem_switcher_activity">Comutator modem</string>
+    <string name="modem_switcher_activity_summary">Alege manual o configurație de modem pentru operator</string>
+    <string name="network_switcher_service">Comutator automat de rețea</string>
+    <string name="ns_summary">Pornește temporar pe 3G și revine la LTE după înregistrare pentru cartelele SIM la care conectarea inițială la LTE eșuează</string>
+    <string name="sim_slot">Slot SIM</string>
+    <string name="sim_slot_summary">Slot SIM preferat:</string>
+    <string name="sim_slot_invalid">Nevalid</string>
+    <string name="logs">Jurnale modem</string>
+    <string name="logs_summary">Afișează jurnalele de diagnosticare Customization Selector</string>
+</resources>

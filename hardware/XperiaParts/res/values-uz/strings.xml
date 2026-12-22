@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Unumdorlik, sensorli ekran, NFC va modem sozlamalari</string>
+
+    <string name="perf_category">Unumdorlik</string>
+    <string name="perf_profile">Unumdorlik profili</string>
+    <string name="perf_profile_failed">Unumdorlik profilini oʻzgartirib boʻlmadi</string>
+    <string name="perf_profile_performance_title">Unumdorlik profili</string>
+    <string name="perf_profile_performance_warning">Bu katta yadrolarning 2.04 GHz oʻrniga 2.46 GHz chastotasida ishlashiga imkon beradi. Telefon yuklama ostida koʻproq qiziydi va koʻproq tok sarflaydi; eskirgan batareyada quvvat kamayganda bu kutilmagan oʻchib qolishga olib kelishi mumkin. Past quvvat va qizib ketishdan himoya faol qoladi. Oʻchib qolishlar kuzatilsa, Muvozanatli yoki Quvvatni tejash profiliga qayting.</string>
+    <string name="perf_profile_use_performance">Unumdorlik profilidan foydalanish</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Quvvatni tejash \u2014 Katta yadrolar 1.57 GHz, GPU 515 MHz</item>
+        <item>Muvozanatli \u2014 Katta yadrolar 2.04 GHz, GPU 670 MHz</item>
+        <item>Unumdorlik \u2014 Katta yadrolar 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Sensorli ekran</string>
+    <string name="glove_mode">Qoʻlqop rejimi</string>
+    <string name="glove_mode_summary">Qoʻlqop kiyganda sensor sezgirligini oshirish</string>
+    <string name="touch_power_saving">Sensor quvvatini tejash</string>
+    <string name="touch_power_saving_summary">Batareyani tejash uchun sensor soʻrov chastotasini kamaytirish</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC kontrolleri</string>
+    <string name="nfc_variant_auto_active">Avtomatik aniqlash (faol: %1$s)</string>
+    <string name="nfc_reboot_title">Qoʻllash uchun qayta ishga tushiring</string>
+    <string name="nfc_reboot_message">NFC drayveri yuklanish vaqtida tanlanadi, shuning uchun bu oʻzgarish telefonni qayta ishga tushirganingizdan keyin kuchga kiradi.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Avtomatik aniqlash</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Yaponiya)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem va IMS</string>
+    <string name="modem_status_title">Modem holati</string>
+    <string name="modem_status_summary">Faol operator moslashtiruvi va modem konfiguratsiyasini koʻrish</string>
+    <string name="ims_title">IMS funksiyalari</string>
+    <string name="ims_summary">Operatoringiz qoʻllab-quvvatlaganda VoLTE va Wi-Fi orqali qoʻngʻiroqlarni yoqish</string>
+    <string name="ims_disable_title">IMS funksiyalari oʻchirilsinmi?</string>
+    <string name="ims_disable_message">VoLTE va Wi-Fi orqali qoʻngʻiroq kabi operatorga xos funksiyalarni yoʻqotasiz hamda qurilmangiz asosiy mobil internet bilan standart modem konfiguratsiyasiga oʻtadi.</string>
+    <string name="ims_disable_button">Oʻchirish</string>
+    <string name="ims_enable_title">IMS funksiyalari yoqilsinmi?</string>
+    <string name="ims_enable_message">Bu operatoringiz qoʻllab-quvvatlaganda qurilmangizga VoLTE va Wi-Fi orqali qoʻngʻiroq kabi operatorga xos funksiyalardan foydalanish imkonini beradi.\n\nMos operator modem konfiguratsiyasi topilsa, u qayta ishga tushirmasdan avtomatik ravishda qoʻllanadi.</string>
+    <string name="ims_enable_button">Yoqish</string>
+    <string name="modem_title">Yuklanishda modemni qayta qoʻllash</string>
+    <string name="modem_summary">Har bir qayta ishga tushirishdan keyin IMS modem konfiguratsiyasini qayta qoʻllash talab qilinadigan operatorlar uchun yechim</string>
+    <string name="sony_modem_notification">Modem yuklanish bildirishnomasi</string>
+    <string name="sony_modem_notification_summary">Yuklanishdan keyin Customization Selector holati haqidagi bildirishnomani koʻrsatish</string>
+    <string name="modem_switcher_activity">Modem almashtirgich</string>
+    <string name="modem_switcher_activity_summary">Operator modem konfiguratsiyasini qoʻlda tanlash</string>
+    <string name="network_switcher_service">Avtomatik tarmoq almashtirgich</string>
+    <string name="ns_summary">Dastlabki LTE ulanishi muvaffaqiyatsiz boʻladigan SIM-kartalar uchun vaqtincha 3G tarmogʻida yuklanish va roʻyxatdan oʻtgandan keyin LTE ga qaytish</string>
+    <string name="sim_slot">SIM uyasi</string>
+    <string name="sim_slot_summary">Afzal koʻrilgan SIM uyasi:</string>
+    <string name="sim_slot_invalid">Yaroqsiz</string>
+    <string name="logs">Modem jurnallari</string>
+    <string name="logs_summary">Customization Selector diagnostika jurnallarini koʻrish</string>
+</resources>

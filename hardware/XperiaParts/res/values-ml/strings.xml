@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">പ്രകടനം, ടച്ച്‌സ്ക്രീൻ, NFC, മോഡം ക്രമീകരണങ്ങൾ</string>
+
+    <string name="perf_category">പ്രകടനം</string>
+    <string name="perf_profile">പ്രകടന പ്രൊഫൈൽ</string>
+    <string name="perf_profile_failed">പ്രകടന പ്രൊഫൈൽ മാറ്റാനായില്ല</string>
+    <string name="perf_profile_performance_title">പ്രകടന പ്രൊഫൈൽ</string>
+    <string name="perf_profile_performance_warning">ഇത് വലിയ കോറുകളെ 2.04 GHz-ന് പകരം 2.46 GHz-ൽ തുടരാൻ അനുവദിക്കുന്നു. ലോഡുള്ളപ്പോൾ ഫോൺ കൂടുതൽ ചൂടാകുകയും കൂടുതൽ വൈദ്യുതി ഉപയോഗിക്കുകയും ചെയ്യും, ഇത് പഴകിയ ബാറ്ററിയിൽ ചാർജ് കുറവായിരിക്കുമ്പോൾ പെട്ടെന്ന് ഓഫാകാൻ കാരണമാകും. കുറഞ്ഞ ബാറ്ററി, താപ സംരക്ഷണങ്ങൾ സജീവമായി തുടരും. പെട്ടെന്ന് ഓഫാകുന്നത് കണ്ടാൽ സന്തുലിതം അല്ലെങ്കിൽ ബാറ്ററി സേവർ എന്നതിലേക്ക് മാറുക.</string>
+    <string name="perf_profile_use_performance">പ്രകടനം ഉപയോഗിക്കുക</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ബാറ്ററി സേവർ \u2014 വലിയ കോറുകൾ 1.57 GHz, GPU 515 MHz</item>
+        <item>സന്തുലിതം \u2014 വലിയ കോറുകൾ 2.04 GHz, GPU 670 MHz</item>
+        <item>പ്രകടനം \u2014 വലിയ കോറുകൾ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ടച്ച്‌സ്ക്രീൻ</string>
+    <string name="glove_mode">ഗ്ലൗവ് മോഡ്</string>
+    <string name="glove_mode_summary">കൈയുറകൾ ധരിക്കുമ്പോൾ ടച്ച് സംവേദനക്ഷമത വർദ്ധിപ്പിക്കുക</string>
+    <string name="touch_power_saving">ടച്ച് പവർ സേവിംഗ്</string>
+    <string name="touch_power_saving_summary">ബാറ്ററി ലാഭിക്കാൻ ടച്ച് പോളിംഗ് നിരക്ക് കുറയ്ക്കുക</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC കൺട്രോളർ</string>
+    <string name="nfc_variant_auto_active">സ്വയമേവ കണ്ടെത്തുക (സജീവം: %1$s)</string>
+    <string name="nfc_reboot_title">പ്രയോഗിക്കാൻ റീബൂട്ട് ചെയ്യുക</string>
+    <string name="nfc_reboot_message">ബൂട്ട് ചെയ്യുമ്പോഴാണ് NFC ഡ്രൈവർ തിരഞ്ഞെടുക്കുന്നത്, അതിനാൽ ഫോൺ റീസ്റ്റാർട്ട് ചെയ്തതിന് ശേഷം ഇത് പ്രാബല്യത്തിൽ വരും.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>സ്വയമേവ കണ്ടെത്തുക</item>
+        <item>NXP PN553 (ആഗോളം)</item>
+        <item>Sony CXD224x / FeliCa (ജപ്പാൻ)</item>
+    </string-array>
+
+    <string name="modem_ims_category">മോഡം &amp; IMS</string>
+    <string name="modem_status_title">മോഡം നില</string>
+    <string name="modem_status_summary">സജീവമായ കാരിയർ കസ്റ്റമൈസേഷനും മോഡം കോൺഫിഗറേഷനും കാണുക</string>
+    <string name="ims_title">IMS സവിശേഷതകൾ</string>
+    <string name="ims_summary">നിങ്ങളുടെ കാരിയർ പിന്തുണയ്ക്കുമ്പോൾ VoLTE, Wi-Fi കോളിംഗ് എന്നിവ പ്രവർത്തനക്ഷമമാക്കുക</string>
+    <string name="ims_disable_title">IMS സവിശേഷതകൾ പ്രവർത്തനരഹിതമാക്കണോ?</string>
+    <string name="ims_disable_message">VoLTE, Wi-Fi കോളിംഗ് തുടങ്ങിയ കാരിയർ-നിർദ്ദിഷ്ട സവിശേഷതകൾ നിങ്ങൾക്ക് നഷ്ടപ്പെടും, കൂടാതെ നിങ്ങളുടെ ഉപകരണം അടിസ്ഥാന മൊബൈൽ ഡാറ്റയുള്ള ഡിഫോൾട്ട് മോഡം കോൺഫിഗറേഷനിലേക്ക് മാറും.</string>
+    <string name="ims_disable_button">പ്രവർത്തനരഹിതമാക്കുക</string>
+    <string name="ims_enable_title">IMS സവിശേഷതകൾ പ്രവർത്തനക്ഷമമാക്കണോ?</string>
+    <string name="ims_enable_message">നിങ്ങളുടെ കാരിയർ പിന്തുണയ്ക്കുമ്പോൾ VoLTE, Wi-Fi കോളിംഗ് തുടങ്ങിയ കാരിയർ-നിർദ്ദിഷ്ട സവിശേഷതകൾ ഉപയോഗിക്കാൻ ഇത് നിങ്ങളുടെ ഉപകരണത്തെ അനുവദിക്കുന്നു.\n\nഅനുയോജ്യമായ കാരിയർ മോഡം കോൺഫിഗറേഷൻ കണ്ടെത്തിയാൽ, റീസ്റ്റാർട്ട് ചെയ്യാതെ തന്നെ അത് സ്വയമേവ പ്രയോഗിക്കപ്പെടും.</string>
+    <string name="ims_enable_button">പ്രവർത്തനക്ഷമമാക്കുക</string>
+    <string name="modem_title">ബൂട്ടിൽ മോഡം വീണ്ടും പ്രയോഗിക്കുക</string>
+    <string name="modem_summary">ഓരോ റീബൂട്ടിനും ശേഷം IMS മോഡം കോൺഫിഗറേഷൻ വീണ്ടും പ്രയോഗിക്കേണ്ട കാരിയറുകൾക്കുള്ള പരിഹാരം</string>
+    <string name="sony_modem_notification">മോഡം ബൂട്ട് അറിയിപ്പ്</string>
+    <string name="sony_modem_notification_summary">ബൂട്ട് ചെയ്തതിന് ശേഷം Customization Selector സ്റ്റാറ്റസ് അറിയിപ്പ് കാണിക്കുക</string>
+    <string name="modem_switcher_activity">മോഡം സ്വിച്ചർ</string>
+    <string name="modem_switcher_activity_summary">ഒരു കാരിയർ മോഡം കോൺഫിഗറേഷൻ സ്വമേധയാ തിരഞ്ഞെടുക്കുക</string>
+    <string name="network_switcher_service">ഓട്ടോ നെറ്റ്‌വർക്ക് സ്വിച്ചർ</string>
+    <string name="ns_summary">പ്രാരംഭ LTE കണക്ഷൻ പരാജയപ്പെടുന്ന SIM-കൾക്കായി താൽക്കാലികമായി 3G-യിൽ ബൂട്ട് ചെയ്ത് രജിസ്ട്രേഷന് ശേഷം LTE-യിലേക്ക് മടങ്ങുക</string>
+    <string name="sim_slot">SIM സ്ലോട്ട്</string>
+    <string name="sim_slot_summary">തിരഞ്ഞെടുത്ത SIM സ്ലോട്ട്:</string>
+    <string name="sim_slot_invalid">അസാധുവാണ്</string>
+    <string name="logs">മോഡം ലോഗുകൾ</string>
+    <string name="logs_summary">Customization Selector ഡയഗ്നോസ്റ്റിക് ലോഗുകൾ കാണുക</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">कार्यक्षमता, टचस्क्रिन, NFC र मोडेम सेटिङहरू</string>
+
+    <string name="perf_category">कार्यक्षमता</string>
+    <string name="perf_profile">कार्यक्षमता प्रोफाइल</string>
+    <string name="perf_profile_failed">कार्यक्षमता प्रोफाइल परिवर्तन गर्न सकिएन</string>
+    <string name="perf_profile_performance_title">कार्यक्षमता प्रोफाइल</string>
+    <string name="perf_profile_performance_warning">यसले ठूला कोरहरूलाई 2.04 GHz को सट्टा 2.46 GHz मा चलिरहन दिन्छ। भार पर्दा फोन अलि तात्छ र बढी करेन्ट तान्छ, जसले पुरानो ब्याट्रीमा चार्ज कम हुँदा अचानक फोन बन्द हुने समस्या निम्त्याउन सक्छ। कम ब्याट्री र तापक्रम सुरक्षा सक्रिय नै रहन्छन्। अचानक बन्द हुने समस्या देखिएमा सन्तुलित वा ब्याट्री बचतमा फर्कनुहोस्।</string>
+    <string name="perf_profile_use_performance">उच्च कार्यक्षमता प्रयोग गर्नुहोस्</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ब्याट्री बचत \u2014 ठूला कोर 1.57 GHz, GPU 515 MHz</item>
+        <item>सन्तुलित \u2014 ठूला कोर 2.04 GHz, GPU 670 MHz</item>
+        <item>उच्च कार्यक्षमता \u2014 ठूला कोर 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">टचस्क्रिन</string>
+    <string name="glove_mode">पन्जा मोड</string>
+    <string name="glove_mode_summary">पन्जा लगाउँदा टच संवेदनशीलता बढाउनुहोस्</string>
+    <string name="touch_power_saving">टच पावर बचत</string>
+    <string name="touch_power_saving_summary">ब्याट्री बचाउन टच पोलिङ दर घटाउनुहोस्</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC नियन्त्रक</string>
+    <string name="nfc_variant_auto_active">स्वतः पत्ता लगाउनुहोस् (सक्रिय: %1$s)</string>
+    <string name="nfc_reboot_title">लागू गर्न पुनः सुरु गर्नुहोस्</string>
+    <string name="nfc_reboot_message">NFC ड्राइभर बुट हुँदा छानिन्छ, त्यसैले यो परिवर्तन तपाईंले फोन पुनः सुरु गरेपछि लागू हुन्छ।</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>स्वतः पत्ता लगाउनुहोस्</item>
+        <item>NXP PN553 (विश्वव्यापी)</item>
+        <item>Sony CXD224x / FeliCa (जापान)</item>
+    </string-array>
+
+    <string name="modem_ims_category">मोडेम र IMS</string>
+    <string name="modem_status_title">मोडेम स्थिति</string>
+    <string name="modem_status_summary">सक्रिय सेवा प्रदायक अनुकूलन र मोडेम कन्फिगरेसन हेर्नुहोस्</string>
+    <string name="ims_title">IMS सुविधाहरू</string>
+    <string name="ims_summary">तपाईंको सेवा प्रदायकले समर्थन गर्दा VoLTE र Wi-Fi कलिङ सक्षम पार्नुहोस्</string>
+    <string name="ims_disable_title">IMS सुविधाहरू असक्षम पार्ने?</string>
+    <string name="ims_disable_message">तपाईंले VoLTE र Wi-Fi कलिङ जस्ता सेवा प्रदायकका विशेष सुविधाहरू गुमाउनुहुनेछ र तपाईंको उपकरण आधारभूत मोबाइल डेटा भएको पूर्वनिर्धारित मोडेम कन्फिगरेसनमा स्विच हुनेछ।</string>
+    <string name="ims_disable_button">असक्षम पार्नुहोस्</string>
+    <string name="ims_enable_title">IMS सुविधाहरू सक्षम पार्ने?</string>
+    <string name="ims_enable_message">यसले तपाईंको सेवा प्रदायकले समर्थन गर्दा VoLTE र Wi-Fi कलिङ जस्ता विशेष सुविधाहरू प्रयोग गर्न अनुमति दिन्छ।\n\nयदि मिल्दो सेवा प्रदायक मोडेम कन्फिगरेसन भेटिएमा, पुनः सुरु नगरीकन स्वतः लागू हुनेछ।</string>
+    <string name="ims_enable_button">सक्षम पार्नुहोस्</string>
+    <string name="modem_title">बुटमा मोडेम पुनः लागू गर्नुहोस्</string>
+    <string name="modem_summary">प्रत्येक पटक पुनः सुरु गरेपछि IMS मोडेम कन्फिगरेसन पुनः लागू गर्नुपर्ने सेवा प्रदायकहरूका लागि समाधान</string>
+    <string name="sony_modem_notification">मोडेम बुट सूचना</string>
+    <string name="sony_modem_notification_summary">बुट भएपछि Customization Selector स्थिति सूचना देखाउनुहोस्</string>
+    <string name="modem_switcher_activity">मोडेम स्विचर</string>
+    <string name="modem_switcher_activity_summary">सेवा प्रदायकको मोडेम कन्फिगरेसन म्यानुअल रूपमा छान्नुहोस्</string>
+    <string name="network_switcher_service">स्वतः नेटवर्क स्विचर</string>
+    <string name="ns_summary">प्रारम्भिक LTE जडान असफल हुने SIM हरूका लागि अस्थायी रूपमा 3G मा बुट गरी नेटवर्क दर्ता भएपछि LTE मा फर्कनुहोस्</string>
+    <string name="sim_slot">SIM स्लट</string>
+    <string name="sim_slot_summary">प्राथमिक SIM स्लट:</string>
+    <string name="sim_slot_invalid">अमान्य</string>
+    <string name="logs">मोडेम लगहरू</string>
+    <string name="logs_summary">Customization Selector निदान लगहरू हेर्नुहोस्</string>
+</resources>

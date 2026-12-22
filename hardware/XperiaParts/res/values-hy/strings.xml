@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Արտադրողականության, սենսորային էկրանի, NFC-ի և մոդեմի կարգավորումներ</string>
+
+    <string name="perf_category">Արտադրողականություն</string>
+    <string name="perf_profile">Արտադրողականության պրոֆիլ</string>
+    <string name="perf_profile_failed">Չհաջողվեց փոխել արտադրողականության պրոֆիլը</string>
+    <string name="perf_profile_performance_title">Արտադրողականության պրոֆիլ</string>
+    <string name="perf_profile_performance_warning">Սա թույլ է տալիս մեծ միջուկներին աշխատել 2.46 GHz հաճախականությամբ՝ 2.04 GHz-ի փոխարեն։ Հեռախոսն ավելի շատ է տաքանում և ծանրաբեռնվածության դեպքում ավելի շատ հոսանք է սպառում, ինչը մաշված մարտկոցի դեպքում կարող է հանգեցնել հանկարծակի անջատման ցածր լիցքի ժամանակ։ Ցածր լիցքից և գերտաքացումից պաշտպանությունը մնում է ակտիվ։ Եթե նկատեք անջատումներ, վերադարձեք «Հավասարակշռված» կամ «Մարտկոցի խնայողություն» պրոֆիլին։</string>
+    <string name="perf_profile_use_performance">Օգտագործել «Արտադրողականություն»</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Մարտկոցի խնայողություն \u2014 Մեծ միջուկներ 1.57 GHz, GPU 515 MHz</item>
+        <item>Հավասարակշռված \u2014 Մեծ միջուկներ 2.04 GHz, GPU 670 MHz</item>
+        <item>Արտադրողականություն \u2014 Մեծ միջուկներ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Սենսորային էկրան</string>
+    <string name="glove_mode">Ձեռնոցների ռեժիմ</string>
+    <string name="glove_mode_summary">Բարձրացնել հպման զգայունությունը ձեռնոցներ կրելիս</string>
+    <string name="touch_power_saving">Սենսորի էներգախնայողություն</string>
+    <string name="touch_power_saving_summary">Նվազեցնել հպման հարցման հաճախականությունը մարտկոցը խնայելու համար</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC կարգավորիչ</string>
+    <string name="nfc_variant_auto_active">Ավտոմատ հայտնաբերում (ակտիվ՝ %1$s)</string>
+    <string name="nfc_reboot_title">Կիրառելու համար վերագործարկեք</string>
+    <string name="nfc_reboot_message">NFC դրայվերն ընտրվում է բեռնման ժամանակ, ուստի այս փոփոխությունը կգործի հեռախոսը վերագործարկելուց հետո։</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Ավտոմատ հայտնաբերում</item>
+        <item>NXP PN553 (գլոբալ)</item>
+        <item>Sony CXD224x / FeliCa (Ճապոնիա)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Մոդեմ և IMS</string>
+    <string name="modem_status_title">Մոդեմի կարգավիճակ</string>
+    <string name="modem_status_summary">Դիտել ակտիվ օպերատորի հարմարեցումը և մոդեմի կազմաձևումը</string>
+    <string name="ims_title">IMS գործառույթներ</string>
+    <string name="ims_summary">Միացնել VoLTE և Wi-Fi զանգերը, երբ դրանք աջակցվում են ձեր օպերատորի կողմից</string>
+    <string name="ims_disable_title">Անջատե՞լ IMS գործառույթները</string>
+    <string name="ims_disable_message">Դուք կկորցնեք օպերատորին բնորոշ գործառույթները, ինչպիսիք են VoLTE-ն և Wi-Fi զանգերը, իսկ ձեր սարքը կանցնի մոդեմի լռելյայն կազմաձևման՝ հիմնական շարժական տվյալներով։</string>
+    <string name="ims_disable_button">Անջատել</string>
+    <string name="ims_enable_title">Միացնե՞լ IMS գործառույթները</string>
+    <string name="ims_enable_message">Սա թույլ է տալիս ձեր սարքին օգտագործել օպերատորին բնորոշ գործառույթներ, ինչպիսիք են VoLTE-ն և Wi-Fi զանգերը, երբ դրանք աջակցվում են ձեր օպերատորի կողմից։\n\nԵթե գտնվի համապատասխան օպերատորի մոդեմի կազմաձևում, այն կկիրառվի ավտոմատ կերպով՝ առանց վերագործարկելու։</string>
+    <string name="ims_enable_button">Միացնել</string>
+    <string name="modem_title">Կրկին կիրառել մոդեմը բեռնման ժամանակ</string>
+    <string name="modem_summary">Ժամանակավոր լուծում այն օպերատորների համար, որոնց IMS մոդեմի կազմաձևումը պետք է կրկին կիրառվի յուրաքանչյուր վերագործարկումից հետո</string>
+    <string name="sony_modem_notification">Մոդեմի բեռնման ծանուցում</string>
+    <string name="sony_modem_notification_summary">Ցուցադրել Customization Selector կարգավիճակի ծանուցումը բեռնումից հետո</string>
+    <string name="modem_switcher_activity">Մոդեմի փոխարկիչ</string>
+    <string name="modem_switcher_activity_summary">Ձեռքով ընտրել օպերատորի մոդեմի կազմաձևումը</string>
+    <string name="network_switcher_service">Ցանցի ավտոմատ փոխարկիչ</string>
+    <string name="ns_summary">Ժամանակավորապես բեռնվել 3G-ով և գրանցումից հետո վերադառնալ LTE-ի՝ այն SIM քարտերի համար, որոնց մոտ ձախողվում է նախնական LTE միացումը</string>
+    <string name="sim_slot">SIM բնիկ</string>
+    <string name="sim_slot_summary">Նախընտրելի SIM բնիկ՝</string>
+    <string name="sim_slot_invalid">Անվավեր</string>
+    <string name="logs">Մոդեմի մատյաններ</string>
+    <string name="logs_summary">Դիտել Customization Selector ախտորոշիչ մատյանները</string>
+</resources>

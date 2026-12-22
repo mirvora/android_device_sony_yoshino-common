@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Tetapan prestasi, skrin sentuh, NFC dan modem</string>
+
+    <string name="perf_category">Prestasi</string>
+    <string name="perf_profile">Profil prestasi</string>
+    <string name="perf_profile_failed">Tidak dapat menukar profil prestasi</string>
+    <string name="perf_profile_performance_title">Profil prestasi</string>
+    <string name="perf_profile_performance_warning">Ini membolehkan teras besar kekal pada 2.46 GHz dan bukannya 2.04 GHz. Telefon akan menjadi lebih panas dan menggunakan lebih banyak arus di bawah beban, yang boleh menyebabkan penutupan mengejut pada bateri yang sudah haus ketika cas rendah. Perlindungan bateri lemah dan terma kekal aktif. Tukar semula kepada Seimbang atau Penjimat bateri jika anda mengalami penutupan mengejut.</string>
+    <string name="perf_profile_use_performance">Gunakan Prestasi</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Penjimat bateri \u2014 Teras besar 1.57 GHz, GPU 515 MHz</item>
+        <item>Seimbang \u2014 Teras besar 2.04 GHz, GPU 670 MHz</item>
+        <item>Prestasi \u2014 Teras besar 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Skrin sentuh</string>
+    <string name="glove_mode">Mod sarung tangan</string>
+    <string name="glove_mode_summary">Tingkatkan kepekaan sentuhan apabila memakai sarung tangan</string>
+    <string name="touch_power_saving">Penjimatan kuasa sentuhan</string>
+    <string name="touch_power_saving_summary">Kurangkan kadar tinjauan sentuhan untuk menjimatkan bateri</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Pengawal NFC</string>
+    <string name="nfc_variant_auto_active">Kesan secara automatik (aktif: %1$s)</string>
+    <string name="nfc_reboot_title">But semula untuk menggunakan</string>
+    <string name="nfc_reboot_message">Pemacu NFC dipilih semasa but, jadi perubahan ini akan berkuat kuasa selepas anda memulakan semula telefon.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Kesan secara automatik</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Jepun)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Status modem</string>
+    <string name="modem_status_summary">Lihat penyesuaian pembawa dan konfigurasi modem yang aktif</string>
+    <string name="ims_title">Ciri IMS</string>
+    <string name="ims_summary">Dayakan VoLTE dan panggilan Wi-Fi apabila disokong oleh pembawa anda</string>
+    <string name="ims_disable_title">Lumpuhkan ciri IMS?</string>
+    <string name="ims_disable_message">Anda akan kehilangan ciri khusus pembawa seperti VoLTE dan panggilan Wi-Fi, dan peranti anda akan bertukar kepada konfigurasi modem lalai dengan data mudah alih asas.</string>
+    <string name="ims_disable_button">Lumpuhkan</string>
+    <string name="ims_enable_title">Dayakan ciri IMS?</string>
+    <string name="ims_enable_message">Ini membolehkan peranti anda menggunakan ciri khusus pembawa seperti VoLTE dan panggilan Wi-Fi apabila disokong oleh pembawa anda.\n\nJika konfigurasi modem pembawa yang sepadan ditemui, ia akan digunakan secara automatik tanpa memulakan semula.</string>
+    <string name="ims_enable_button">Dayakan</string>
+    <string name="modem_title">Gunakan semula modem semasa but</string>
+    <string name="modem_summary">Penyelesaian sementara bagi pembawa yang konfigurasi modem IMS perlu digunakan semula selepas setiap but semula</string>
+    <string name="sony_modem_notification">Pemberitahuan but modem</string>
+    <string name="sony_modem_notification_summary">Tunjukkan pemberitahuan status Customization Selector selepas but</string>
+    <string name="modem_switcher_activity">Penukar modem</string>
+    <string name="modem_switcher_activity_summary">Pilih konfigurasi modem pembawa secara manual</string>
+    <string name="network_switcher_service">Penukar rangkaian automatik</string>
+    <string name="ns_summary">But sementara pada 3G dan tukar semula ke LTE selepas pendaftaran bagi kad SIM yang gagal sambungan awal LTE</string>
+    <string name="sim_slot">Slot SIM</string>
+    <string name="sim_slot_summary">Slot SIM pilihan:</string>
+    <string name="sim_slot_invalid">Tidak sah</string>
+    <string name="logs">Log modem</string>
+    <string name="logs_summary">Lihat log diagnostik Customization Selector</string>
+</resources>

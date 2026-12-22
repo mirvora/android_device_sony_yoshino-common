@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Налады прадукцыйнасці, сэнсарнага экрана, NFC і мадэма</string>
+
+    <string name="perf_category">Прадукцыйнасць</string>
+    <string name="perf_profile">Профіль прадукцыйнасці</string>
+    <string name="perf_profile_failed">Не ўдалося змяніць профіль прадукцыйнасці</string>
+    <string name="perf_profile_performance_title">Профіль прадукцыйнасці</string>
+    <string name="perf_profile_performance_warning">Гэта дазваляе вялікім ядрам працаваць на частаце 2.46 GHz замест 2.04 GHz. Тэлефон мацней награваецца і спажывае больш току пад нагрузкай, што на зношанай батарэі можа выклікаць раптоўнае выключэнне пры нізкім зарадзе. Абарона ад нізкага зараду і перагрэву застаецца актыўнай. Пераключыцеся назад на «Збалансаваны» або «Эканомія зараду», калі заўважыце выключэнні.</string>
+    <string name="perf_profile_use_performance">Выкарыстоўваць «Прадукцыйнасць»</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Эканомія зараду \u2014 Вялікія ядры 1.57 GHz, GPU 515 MHz</item>
+        <item>Збалансаваны \u2014 Вялікія ядры 2.04 GHz, GPU 670 MHz</item>
+        <item>Прадукцыйнасць \u2014 Вялікія ядры 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Сэнсарны экран</string>
+    <string name="glove_mode">Рэжым пальчатак</string>
+    <string name="glove_mode_summary">Павысіць адчувальнасць сэнсара пры нашэнні пальчатак</string>
+    <string name="touch_power_saving">Энергазберажэнне сэнсара</string>
+    <string name="touch_power_saving_summary">Знізіць частату апытання сэнсара для эканоміі зараду батарэі</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Кантролер NFC</string>
+    <string name="nfc_variant_auto_active">Вызначаць аўтаматычна (актыўны: %1$s)</string>
+    <string name="nfc_reboot_title">Перазапусціце для прымянення</string>
+    <string name="nfc_reboot_message">Драйвер NFC выбіраецца пры загрузцы, таму змены набудуць моц пасля перазапуску тэлефона.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Вызначаць аўтаматычна</item>
+        <item>NXP PN553 (глабальны)</item>
+        <item>Sony CXD224x / FeliCa (Японія)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Мадэм і IMS</string>
+    <string name="modem_status_title">Стан мадэма</string>
+    <string name="modem_status_summary">Прагляд актыўнай кастамізацыі аператара і канфігурацыі мадэма</string>
+    <string name="ims_title">Функцыі IMS</string>
+    <string name="ims_summary">Уключыць VoLTE і выклікі па Wi-Fi, калі гэта падтрымліваецца вашым аператарам</string>
+    <string name="ims_disable_title">Адключыць функцыі IMS?</string>
+    <string name="ims_disable_message">Вы страціце спецыфічныя для аператара функцыі, такія як VoLTE і выклікі па Wi-Fi, а прылада пераключыцца на стандартную канфігурацыю мадэма з базавай мабільнай перадачай даных.</string>
+    <string name="ims_disable_button">Адключыць</string>
+    <string name="ims_enable_title">Уключыць функцыі IMS?</string>
+    <string name="ims_enable_message">Гэта дазволіць прыладзе выкарыстоўваць спецыфічныя для аператара функцыі, такія як VoLTE і выклікі па Wi-Fi, калі яны падтрымліваюцца вашым аператарам.\n\nКалі будзе знойдзена адпаведная канфігурацыя мадэма аператара, яна прыменіцца аўтаматычна без перазапуску.</string>
+    <string name="ims_enable_button">Уключыць</string>
+    <string name="modem_title">Паўторна прымяняць мадэм пры загрузцы</string>
+    <string name="modem_summary">Абыходное рашэнне для аператараў, чыю канфігурацыю мадэма IMS трэба паўторна прымяняць пасля кожнага перазапуску</string>
+    <string name="sony_modem_notification">Апавяшчэнне мадэма пры загрузцы</string>
+    <string name="sony_modem_notification_summary">Паказваць апавяшчэнне аб стане Customization Selector пасля загрузкі</string>
+    <string name="modem_switcher_activity">Пераключальнік мадэма</string>
+    <string name="modem_switcher_activity_summary">Уручную выбраць канфігурацыю мадэма аператара</string>
+    <string name="network_switcher_service">Аўтаматычны пераключальнік сеткі</string>
+    <string name="ns_summary">Часова загружацца ў 3G і пераключацца назад на LTE пасля рэгістрацыі для SIM-карт, у якіх узнікае памылка першапачатковага падключэння да LTE</string>
+    <string name="sim_slot">Слот SIM</string>
+    <string name="sim_slot_summary">Пераважны слот SIM:</string>
+    <string name="sim_slot_invalid">Несапраўдны</string>
+    <string name="logs">Журналы мадэма</string>
+    <string name="logs_summary">Прагляд дыягнастычных журналаў Customization Selector</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">การตั้งค่าประสิทธิภาพ หน้าจอสัมผัส NFC และโมเด็ม</string>
+
+    <string name="perf_category">ประสิทธิภาพ</string>
+    <string name="perf_profile">โปรไฟล์ประสิทธิภาพ</string>
+    <string name="perf_profile_failed">ไม่สามารถเปลี่ยนโปรไฟล์ประสิทธิภาพได้</string>
+    <string name="perf_profile_performance_title">โปรไฟล์ประสิทธิภาพสูง</string>
+    <string name="perf_profile_performance_warning">ตัวเลือกนี้จะให้คอร์ใหญ่ทำงานที่ความเร็ว 2.46 GHz แทน 2.04 GHz โทรศัพท์จะร้อนขึ้นและใช้กระแสไฟมากขึ้นเมื่อทำงานหนัก ซึ่งหากแบตเตอรี่เสื่อมอาจทำให้เครื่องดับกะทันหันเมื่อแบตเตอรี่เหลือน้อย ระบบป้องกันแบตเตอรี่ต่ำและความร้อนยังคงทำงานอยู่ โปรดสลับกลับเป็นสมดุลหรือประหยัดแบตเตอรี่หากพบอาการเครื่องดับ</string>
+    <string name="perf_profile_use_performance">ใช้ประสิทธิภาพสูง</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ประหยัดแบตเตอรี่ \u2014 คอร์ใหญ่ 1.57 GHz, GPU 515 MHz</item>
+        <item>สมดุล \u2014 คอร์ใหญ่ 2.04 GHz, GPU 670 MHz</item>
+        <item>ประสิทธิภาพสูง \u2014 คอร์ใหญ่ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">หน้าจอสัมผัส</string>
+    <string name="glove_mode">โหมดถุงมือ</string>
+    <string name="glove_mode_summary">เพิ่มความไวต่อการสัมผัสเมื่อสวมถุงมือ</string>
+    <string name="touch_power_saving">ประหยัดพลังงานการสัมผัส</string>
+    <string name="touch_power_saving_summary">ลดอัตราการตอบสนองการสัมผัสเพื่อประหยัดแบตเตอรี่</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">ตัวควบคุม NFC</string>
+    <string name="nfc_variant_auto_active">ตรวจจับอัตโนมัติ (กำลังใช้งาน: %1$s)</string>
+    <string name="nfc_reboot_title">รีสตาร์ทเพื่อใช้งาน</string>
+    <string name="nfc_reboot_message">ระบบจะเลือกไดรเวอร์ NFC ขณะเปิดเครื่อง การเปลี่ยนแปลงนี้จึงจะมีผลหลังจากที่คุณรีสตาร์ทโทรศัพท์</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>ตรวจจับอัตโนมัติ</item>
+        <item>NXP PN553 (สากล)</item>
+        <item>Sony CXD224x / FeliCa (ญี่ปุ่น)</item>
+    </string-array>
+
+    <string name="modem_ims_category">โมเด็มและ IMS</string>
+    <string name="modem_status_title">สถานะโมเด็ม</string>
+    <string name="modem_status_summary">ดูการปรับแต่งเครือข่ายและการตั้งค่าโมเด็มที่ใช้งานอยู่</string>
+    <string name="ims_title">ฟีเจอร์ IMS</string>
+    <string name="ims_summary">เปิดใช้งาน VoLTE และการโทรผ่าน Wi-Fi เมื่อผู้ให้บริการเครือข่ายรองรับ</string>
+    <string name="ims_disable_title">ปิดใช้งานฟีเจอร์ IMS หรือไม่</string>
+    <string name="ims_disable_message">คุณจะไม่สามารถใช้งานฟีเจอร์เฉพาะเครือข่าย เช่น VoLTE และการโทรผ่าน Wi-Fi ได้ และอุปกรณ์จะเปลี่ยนกลับไปใช้การตั้งค่าโมเด็มเริ่มต้นที่มีเฉพาะข้อมูลมือถือพื้นฐาน</string>
+    <string name="ims_disable_button">ปิดใช้งาน</string>
+    <string name="ims_enable_title">เปิดใช้งานฟีเจอร์ IMS หรือไม่</string>
+    <string name="ims_enable_message">ตัวเลือกนี้ช่วยให้อุปกรณ์ใช้ฟีเจอร์เฉพาะเครือข่าย เช่น VoLTE และการโทรผ่าน Wi-Fi ได้เมื่อผู้ให้บริการเครือข่ายรองรับ\n\nหากพบการตั้งค่าโมเด็มที่ตรงกับผู้ให้บริการเครือข่าย ระบบจะนำไปใช้งานโดยอัตโนมัติโดยไม่ต้องรีสตาร์ท</string>
+    <string name="ims_enable_button">เปิดใช้งาน</string>
+    <string name="modem_title">ใช้การตั้งค่าโมเด็มซ้ำเมื่อเปิดเครื่อง</string>
+    <string name="modem_summary">วิธีแก้ไขสำหรับผู้ให้บริการเครือข่ายที่ต้องตั้งค่าโมเด็ม IMS ใหม่ทุกครั้งหลังรีสตาร์ท</string>
+    <string name="sony_modem_notification">การแจ้งเตือนโมเด็มเมื่อเปิดเครื่อง</string>
+    <string name="sony_modem_notification_summary">แสดงการแจ้งเตือนสถานะ Customization Selector หลังเปิดเครื่อง</string>
+    <string name="modem_switcher_activity">ตัวสลับโมเด็ม</string>
+    <string name="modem_switcher_activity_summary">เลือกการตั้งค่าโมเด็มของผู้ให้บริการเครือข่ายด้วยตนเอง</string>
+    <string name="network_switcher_service">ตัวสลับเครือข่ายอัตโนมัติ</string>
+    <string name="ns_summary">เปิดเครื่องด้วย 3G ชั่วคราวแล้วสลับกลับเป็น LTE หลังลงทะเบียนเครือข่าย สำหรับ SIM ที่เชื่อมต่อ LTE เริ่มต้นไม่สำเร็จ</string>
+    <string name="sim_slot">ช่องใส่ SIM</string>
+    <string name="sim_slot_summary">ช่องใส่ SIM ที่ต้องการ:</string>
+    <string name="sim_slot_invalid">ไม่ถูกต้อง</string>
+    <string name="logs">บันทึกโมเด็ม</string>
+    <string name="logs_summary">ดูบันทึกการวินิจฉัยของ Customization Selector</string>
+</resources>

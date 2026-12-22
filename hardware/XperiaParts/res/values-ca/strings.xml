@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Configuració de rendiment, pantalla tàctil, NFC i mòdem</string>
+
+    <string name="perf_category">Rendiment</string>
+    <string name="perf_profile">Perfil de rendiment</string>
+    <string name="perf_profile_failed">No s\'ha pogut canviar el perfil de rendiment</string>
+    <string name="perf_profile_performance_title">Perfil de rendiment</string>
+    <string name="perf_profile_performance_warning">Això permet que els nuclis grans es mantinguin a 2,46 GHz en lloc de 2,04 GHz. El telèfon s\'escalfa més i consumeix més corrent sota càrrega, cosa que en una bateria desgastada pot provocar un apagat sobtat amb càrrega baixa. La protecció tèrmica i de bateria baixa romanen actives. Torneu a Equilibrat o Estalvi de bateria si noteu apagats.</string>
+    <string name="perf_profile_use_performance">Usa Rendiment</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Estalvi de bateria \u2014 Nuclis grans 1,57 GHz, GPU 515 MHz</item>
+        <item>Equilibrat \u2014 Nuclis grans 2,04 GHz, GPU 670 MHz</item>
+        <item>Rendiment \u2014 Nuclis grans 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Pantalla tàctil</string>
+    <string name="glove_mode">Mode guants</string>
+    <string name="glove_mode_summary">Augmenta la sensibilitat tàctil quan porteu guants</string>
+    <string name="touch_power_saving">Estalvi d\'energia tàctil</string>
+    <string name="touch_power_saving_summary">Redueix la freqüència de mostreig tàctil per estalviar bateria</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Controlador NFC</string>
+    <string name="nfc_variant_auto_active">Detecta automàticament (actiu: %1$s)</string>
+    <string name="nfc_reboot_title">Reinicieu per aplicar</string>
+    <string name="nfc_reboot_message">El controlador NFC es tria a l\'arrencada, de manera que això tindrà efecte després de reiniciar el telèfon.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Detecta automàticament</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Japó)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Mòdem i IMS</string>
+    <string name="modem_status_title">Estat del mòdem</string>
+    <string name="modem_status_summary">Mostra la personalització de l\'operador activa i la configuració del mòdem</string>
+    <string name="ims_title">Funcions IMS</string>
+    <string name="ims_summary">Activa les trucades VoLTE i per Wi-Fi quan el vostre operador ho admeti</string>
+    <string name="ims_disable_title">Voleu desactivar les funcions IMS?</string>
+    <string name="ims_disable_message">Perdreu les funcions específiques de l\'operador, com ara les trucades VoLTE i per Wi-Fi, i el dispositiu canviarà a la configuració del mòdem predeterminada amb dades mòbils bàsiques.</string>
+    <string name="ims_disable_button">Desactiva</string>
+    <string name="ims_enable_title">Voleu activar les funcions IMS?</string>
+    <string name="ims_enable_message">Això permet que el dispositiu utilitzi funcions específiques de l\'operador, com ara les trucades VoLTE i per Wi-Fi, quan el vostre operador ho admeti.\n\nSi es troba una configuració del mòdem coincident per a l\'operador, s\'aplicarà automàticament sense reiniciar.</string>
+    <string name="ims_enable_button">Activa</string>
+    <string name="modem_title">Torna a aplicar el mòdem a l\'arrencada</string>
+    <string name="modem_summary">Solució alternativa per a operadors la configuració del mòdem IMS dels quals s\'ha de tornar a aplicar després de cada reinici</string>
+    <string name="sony_modem_notification">Notificació d\'arrencada del mòdem</string>
+    <string name="sony_modem_notification_summary">Mostra la notificació d\'estat de Customization Selector després d\'arrencar</string>
+    <string name="modem_switcher_activity">Selector de mòdem</string>
+    <string name="modem_switcher_activity_summary">Trieu manualment una configuració del mòdem d\'operador</string>
+    <string name="network_switcher_service">Canviador automàtic de xarxa</string>
+    <string name="ns_summary">Arrenca temporalment en 3G i torna a LTE després del registre per a targetes SIM que fallen en la connexió inicial a LTE</string>
+    <string name="sim_slot">Ranura SIM</string>
+    <string name="sim_slot_summary">Ranura SIM preferida:</string>
+    <string name="sim_slot_invalid">No vàlid</string>
+    <string name="logs">Registres del mòdem</string>
+    <string name="logs_summary">Mostra els registres de diagnòstic de Customization Selector</string>
+</resources>

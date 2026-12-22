@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">წარმადობის, სენსორული ეკრანის, NFC-ისა და მოდემის პარამეტრები</string>
+
+    <string name="perf_category">წარმადობა</string>
+    <string name="perf_profile">წარმადობის პროფილი</string>
+    <string name="perf_profile_failed">წარმადობის პროფილის შეცვლა ვერ მოხერხდა</string>
+    <string name="perf_profile_performance_title">წარმადობის პროფილი</string>
+    <string name="perf_profile_performance_warning">ეს საშუალებას აძლევს დიდ ბირთვებს, 2.04 GHz-ის ნაცვლად 2.46 GHz სიხშირეზე იმუშაოს. დატვირთვისას ტელეფონი უფრო მეტად თბება და მეტ დენს მოიხმარს, რამაც გაცვეთილ ბატარეაზე დაბალი მუხტის დროს შეიძლება უეცარი გამორთვა გამოიწვიოს. დაბალი მუხტისა და გადახურებისგან დაცვა აქტიური რჩება. გამორთვების შემთხვევაში დაუბრუნდით პროფილს „დაბალანსებული“ ან „ბატარეის დაზოგვა“.</string>
+    <string name="perf_profile_use_performance">„წარმადობის“ გამოყენება</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ბატარეის დაზოგვა \u2014 დიდი ბირთვები 1.57 GHz, GPU 515 MHz</item>
+        <item>დაბალანსებული \u2014 დიდი ბირთვები 2.04 GHz, GPU 670 MHz</item>
+        <item>წარმადობა \u2014 დიდი ბირთვები 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">სენსორული ეკრანი</string>
+    <string name="glove_mode">ხელთათმანის რეჟიმი</string>
+    <string name="glove_mode_summary">შეხების მგრძნობელობის გაზრდა ხელთათმანების ტარებისას</string>
+    <string name="touch_power_saving">სენსორის ენერგიის დაზოგვა</string>
+    <string name="touch_power_saving_summary">ბატარეის დასაზოგად სენსორის გამოკითხვის სიხშირის შემცირება</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC კონტროლერი</string>
+    <string name="nfc_variant_auto_active">ავტომატური ამოცნობა (აქტიური: %1$s)</string>
+    <string name="nfc_reboot_title">გამოსაყენებლად გადატვირთეთ</string>
+    <string name="nfc_reboot_message">NFC დრაივერი ჩატვირთვისას ირჩევა, ამიტომ ეს ცვლილება ტელეფონის გადატვირთვის შემდეგ ამოქმედდება.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>ავტომატური ამოცნობა</item>
+        <item>NXP PN553 (გლობალური)</item>
+        <item>Sony CXD224x / FeliCa (იაპონია)</item>
+    </string-array>
+
+    <string name="modem_ims_category">მოდემი და IMS</string>
+    <string name="modem_status_title">მოდემის სტატუსი</string>
+    <string name="modem_status_summary">აქტიური ოპერატორის მორგებისა და მოდემის კონფიგურაციის ნახვა</string>
+    <string name="ims_title">IMS ფუნქციები</string>
+    <string name="ims_summary">ჩართეთ VoLTE და Wi-Fi ზარები, როცა ოპერატორი მხარს უჭერს</string>
+    <string name="ims_disable_title">გამოირთოს IMS ფუნქციები?</string>
+    <string name="ims_disable_message">დაკარგავთ ოპერატორის სპეციფიკურ ფუნქციებს, როგორიცაა VoLTE და Wi-Fi ზარები, ხოლო თქვენი მოწყობილობა გადავა მოდემის ნაგულისხმევ კონფიგურაციაზე საბაზისო მობილური ინტერნეტით.</string>
+    <string name="ims_disable_button">გამორთვა</string>
+    <string name="ims_enable_title">ჩაირთოს IMS ფუნქციები?</string>
+    <string name="ims_enable_message">ეს საშუალებას აძლევს მოწყობილობას გამოიყენოს ოპერატორის სპეციფიკური ფუნქციები, როგორიცაა VoLTE და Wi-Fi ზარები, როცა ოპერატორი მხარს უჭერს.\n\nთუ მოიძებნება ოპერატორის შესაბამისი მოდემის კონფიგურაცია, ის ავტომატურად გააქტიურდება გადატვირთვის გარეშე.</string>
+    <string name="ims_enable_button">ჩართვა</string>
+    <string name="modem_title">მოდემის ხელახლა გამოყენება ჩატვირთვისას</string>
+    <string name="modem_summary">ალტერნატიული გამოსავალი ოპერატორებისთვის, რომელთა IMS მოდემის კონფიგურაციაც ყოველი გადატვირთვის შემდეგ ხელახლა უნდა გააქტიურდეს</string>
+    <string name="sony_modem_notification">მოდემის ჩატვირთვის შეტყობინება</string>
+    <string name="sony_modem_notification_summary">Customization Selector-ის სტატუსის შეტყობინების ჩვენება ჩატვირთვის შემდეგ</string>
+    <string name="modem_switcher_activity">მოდემის გადამრთველი</string>
+    <string name="modem_switcher_activity_summary">ოპერატორის მოდემის კონფიგურაციის ხელით არჩევა</string>
+    <string name="network_switcher_service">ქსელის ავტომატური გადამრთველი</string>
+    <string name="ns_summary">დროებით 3G-ზე ჩატვირთვა და რეგისტრაციის შემდეგ LTE-ზე დაბრუნება იმ SIM ბარათებისთვის, რომლებსაც LTE-ზე პირველადი მიერთება ვერ უხერხდებათ</string>
+    <string name="sim_slot">SIM სლოტი</string>
+    <string name="sim_slot_summary">სასურველი SIM სლოტი:</string>
+    <string name="sim_slot_invalid">არასწორია</string>
+    <string name="logs">მოდემის ჟურნალები</string>
+    <string name="logs_summary">Customization Selector-ის დიაგნოსტიკური ჟურნალების ნახვა</string>
+</resources>

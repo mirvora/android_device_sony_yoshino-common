@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Настройки производительности, сенсорного экрана, NFC и модема</string>
+
+    <string name="perf_category">Производительность</string>
+    <string name="perf_profile">Профиль производительности</string>
+    <string name="perf_profile_failed">Не удалось изменить профиль производительности</string>
+    <string name="perf_profile_performance_title">Профиль производительности</string>
+    <string name="perf_profile_performance_warning">Позволяет производительным ядрам работать на частоте 2,46 GHz вместо 2,04 GHz. Под нагрузкой телефон сильнее нагревается и потребляет больше тока, что при изношенной батарее может привести к внезапному выключению при низком заряде. Защита от низкого заряда и перегрева остаётся активной. Если наблюдаются выключения, переключитесь обратно на Сбалансированный или Экономия заряда.</string>
+    <string name="perf_profile_use_performance">Выбрать Производительность</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Экономия заряда \u2014 Большие ядра 1,57 GHz, GPU 515 MHz</item>
+        <item>Сбалансированный \u2014 Большие ядра 2,04 GHz, GPU 670 MHz</item>
+        <item>Производительность \u2014 Большие ядра 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Сенсорный экран</string>
+    <string name="glove_mode">Режим в перчатках</string>
+    <string name="glove_mode_summary">Повысить чувствительность сенсора при работе в перчатках</string>
+    <string name="touch_power_saving">Энергосбережение сенсорного экрана</string>
+    <string name="touch_power_saving_summary">Снизить частоту опроса сенсора для экономии заряда батареи</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Контроллер NFC</string>
+    <string name="nfc_variant_auto_active">Определять автоматически (активен: %1$s)</string>
+    <string name="nfc_reboot_title">Перезагрузите для применения</string>
+    <string name="nfc_reboot_message">Драйвер NFC выбирается при загрузке системы, поэтому изменения вступят в силу после перезагрузки телефона.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Определять автоматически</item>
+        <item>NXP PN553 (глобальный)</item>
+        <item>Sony CXD224x / FeliCa (Япония)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Модем и IMS</string>
+    <string name="modem_status_title">Состояние модема</string>
+    <string name="modem_status_summary">Просмотр активной настройки оператора и конфигурации модема</string>
+    <string name="ims_title">Функции IMS</string>
+    <string name="ims_summary">Включить вызовы VoLTE и Wi-Fi, если они поддерживаются вашим оператором</string>
+    <string name="ims_disable_title">Отключить функции IMS?</string>
+    <string name="ims_disable_message">Вы потеряете функции оператора, такие как вызовы VoLTE и Wi-Fi, а устройство переключится на конфигурацию модема по умолчанию с базовой передачей мобильных данных.</string>
+    <string name="ims_disable_button">Отключить</string>
+    <string name="ims_enable_title">Включить функции IMS?</string>
+    <string name="ims_enable_message">Это позволит устройству использовать функции оператора, такие как вызовы VoLTE и Wi-Fi, если они поддерживаются вашим оператором.\n\nЕсли будет найдена подходящая конфигурация модема оператора, она применится автоматически без перезагрузки.</string>
+    <string name="ims_enable_button">Включить</string>
+    <string name="modem_title">Повторно применять модем при загрузке</string>
+    <string name="modem_summary">Обходное решение для операторов, чью конфигурацию модема IMS необходимо повторно применять после каждой перезагрузки</string>
+    <string name="sony_modem_notification">Уведомление модема при загрузке</string>
+    <string name="sony_modem_notification_summary">Показывать уведомление о состоянии Customization Selector после загрузки</string>
+    <string name="modem_switcher_activity">Переключатель модема</string>
+    <string name="modem_switcher_activity_summary">Выбрать конфигурацию модема оператора вручную</string>
+    <string name="network_switcher_service">Автоматический переключатель сети</string>
+    <string name="ns_summary">Временно загружаться в сети 3G и переключаться обратно на LTE после регистрации для SIM-карт, у которых не удаётся первоначальное подключение к LTE</string>
+    <string name="sim_slot">Слот SIM</string>
+    <string name="sim_slot_summary">Предпочитаемый слот SIM:</string>
+    <string name="sim_slot_invalid">Недопустимо</string>
+    <string name="logs">Журналы модема</string>
+    <string name="logs_summary">Просмотр диагностических журналов Customization Selector</string>
+</resources>

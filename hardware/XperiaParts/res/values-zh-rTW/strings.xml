@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">效能、觸控螢幕、NFC 與數據機設定</string>
+
+    <string name="perf_category">效能</string>
+    <string name="perf_profile">效能設定檔</string>
+    <string name="perf_profile_failed">無法變更效能設定檔</string>
+    <string name="perf_profile_performance_title">效能模式</string>
+    <string name="perf_profile_performance_warning">這會讓大核心維持在 2.46 GHz（而非 2.04 GHz）。在高負載下手機溫度會升高且耗電流增加，若電池已老化，低電量時可能會突然關機。低電量與溫控保護仍會保持啟用。如果發生異常關機，請切換回平衡模式或省電模式。</string>
+    <string name="perf_profile_use_performance">使用效能模式</string>
+
+    <string-array name="perf_profile_entries">
+        <item>省電模式 \u2014 大核心 1.57 GHz、GPU 515 MHz</item>
+        <item>平衡模式 \u2014 大核心 2.04 GHz、GPU 670 MHz</item>
+        <item>效能模式 \u2014 大核心 2.46 GHz、GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">觸控螢幕</string>
+    <string name="glove_mode">手套模式</string>
+    <string name="glove_mode_summary">戴著手套時提高觸控靈敏度</string>
+    <string name="touch_power_saving">觸控省電</string>
+    <string name="touch_power_saving_summary">降低觸控採樣率以節省電量</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC 控制器</string>
+    <string name="nfc_variant_auto_active">自動偵測（使用中：%1$s）</string>
+    <string name="nfc_reboot_title">重新啟動以套用</string>
+    <string name="nfc_reboot_message">NFC 驅動程式會在開機時選取，因此變更會在重新啟動手機後生效。</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>自動偵測</item>
+        <item>NXP PN553（國際版）</item>
+        <item>Sony CXD224x / FeliCa（日本版）</item>
+    </string-array>
+
+    <string name="modem_ims_category">數據機與 IMS</string>
+    <string name="modem_status_title">數據機狀態</string>
+    <string name="modem_status_summary">檢視使用中的電信業者客製化與數據機設定</string>
+    <string name="ims_title">IMS 功能</string>
+    <string name="ims_summary">在電信業者支援時啟用 VoLTE 與 Wi-Fi 通話</string>
+    <string name="ims_disable_title">要停用 IMS 功能嗎？</string>
+    <string name="ims_disable_message">您將失去 VoLTE 與 Wi-Fi 通話等電信業者專屬功能，裝置也會切換回僅提供基本行動數據的預設數據機設定。</string>
+    <string name="ims_disable_button">停用</string>
+    <string name="ims_enable_title">要啟用 IMS 功能嗎？</string>
+    <string name="ims_enable_message">這可讓您的裝置在電信業者支援時使用 VoLTE 與 Wi-Fi 通話等電信業者專屬功能。\n\n如果找到相符的電信業者數據機設定，系統將會自動套用，無需重新啟動。</string>
+    <string name="ims_enable_button">啟用</string>
+    <string name="modem_title">開機時重新套用數據機設定</string>
+    <string name="modem_summary">適用於每次重新啟動後都必須重新套用 IMS 數據機設定的電信業者之因應措施</string>
+    <string name="sony_modem_notification">數據機開機通知</string>
+    <string name="sony_modem_notification_summary">開機後顯示 Customization Selector 狀態通知</string>
+    <string name="modem_switcher_activity">數據機切換器</string>
+    <string name="modem_switcher_activity_summary">手動選擇電信業者數據機設定</string>
+    <string name="network_switcher_service">自動網路切換</string>
+    <string name="ns_summary">開機時暫時使用 3G，待註冊後再切回 LTE，適用於初次 LTE 連線失敗的 SIM 卡</string>
+    <string name="sim_slot">SIM 卡插槽</string>
+    <string name="sim_slot_summary">偏好 SIM 卡插槽：</string>
+    <string name="sim_slot_invalid">無效</string>
+    <string name="logs">數據機記錄</string>
+    <string name="logs_summary">檢視 Customization Selector 診斷記錄</string>
+</resources>

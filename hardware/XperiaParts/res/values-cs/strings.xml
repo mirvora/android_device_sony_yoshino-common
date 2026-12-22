@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Nastavení výkonu, dotykové obrazovky, NFC a modemu</string>
+
+    <string name="perf_category">Výkon</string>
+    <string name="perf_profile">Profil výkonu</string>
+    <string name="perf_profile_failed">Profil výkonu se nepodařilo změnit</string>
+    <string name="perf_profile_performance_title">Profil výkonu</string>
+    <string name="perf_profile_performance_warning">Umožňuje velkým jádrům zůstat na frekvenci 2,46 GHz místo 2,04 GHz. Telefon se více zahřívá a při zátěži odebírá více proudu, což u opotřebované baterie může způsobit náhlé vypnutí při nízkém nabití. Ochrana při nízkém nabití baterie a tepelná ochrana zůstávají aktivní. Pokud zaznamenáte vypínání, přepněte zpět na Vyvážený nebo Spořič baterie.</string>
+    <string name="perf_profile_use_performance">Použít Výkon</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Spořič baterie \u2014 Velká jádra 1,57 GHz, GPU 515 MHz</item>
+        <item>Vyvážený \u2014 Velká jádra 2,04 GHz, GPU 670 MHz</item>
+        <item>Výkon \u2014 Velká jádra 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Dotyková obrazovka</string>
+    <string name="glove_mode">Režim rukavic</string>
+    <string name="glove_mode_summary">Zvýšit citlivost dotyku při nošení rukavic</string>
+    <string name="touch_power_saving">Úspora energie dotykové obrazovky</string>
+    <string name="touch_power_saving_summary">Snížit vzorkovací frekvenci dotyku pro úsporu baterie</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Řadič NFC</string>
+    <string name="nfc_variant_auto_active">Zjistit automaticky (aktivní: %1$s)</string>
+    <string name="nfc_reboot_title">Restartovat pro použití</string>
+    <string name="nfc_reboot_message">Ovladač NFC se vybírá při spuštění systému, změna se proto projeví až po restartování telefonu.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Zjistit automaticky</item>
+        <item>NXP PN553 (globální)</item>
+        <item>Sony CXD224x / FeliCa (Japonsko)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem a IMS</string>
+    <string name="modem_status_title">Stav modemu</string>
+    <string name="modem_status_summary">Zobrazit aktivní přizpůsobení operátora a konfiguraci modemu</string>
+    <string name="ims_title">Funkce IMS</string>
+    <string name="ims_summary">Povolit VoLTE a volání přes Wi-Fi, pokud je váš operátor podporuje</string>
+    <string name="ims_disable_title">Zakázat funkce IMS?</string>
+    <string name="ims_disable_message">Přijdete o funkce specifické pro operátora, jako jsou VoLTE a volání přes Wi-Fi, a zařízení se přepne na výchozí konfiguraci modemu se základními mobilními daty.</string>
+    <string name="ims_disable_button">Zakázat</string>
+    <string name="ims_enable_title">Povolit funkce IMS?</string>
+    <string name="ims_enable_message">Umožňuje zařízení používat funkce specifické pro operátora, jako jsou VoLTE a volání přes Wi-Fi, pokud je váš operátor podporuje.\n\nPokud je nalezena odpovídající konfigurace modemu operátora, použije se automaticky bez restartování.</string>
+    <string name="ims_enable_button">Povolit</string>
+    <string name="modem_title">Znovu použít modem při spuštění</string>
+    <string name="modem_summary">Náhradní řešení pro operátory, jejichž konfiguraci modemu IMS je nutné znovu použít po každém restartu</string>
+    <string name="sony_modem_notification">Oznámení při spuštění modemu</string>
+    <string name="sony_modem_notification_summary">Zobrazit stavové oznámení Customization Selector po spuštění</string>
+    <string name="modem_switcher_activity">Přepínač modemu</string>
+    <string name="modem_switcher_activity_summary">Ručně vybrat konfiguraci modemu operátora</string>
+    <string name="network_switcher_service">Automatický přepínač sítě</string>
+    <string name="ns_summary">Dočasně spustit v síti 3G a po registraci přepnout zpět na LTE pro SIM karty, kterým selhává počáteční připojení k LTE</string>
+    <string name="sim_slot">Slot SIM</string>
+    <string name="sim_slot_summary">Preferovaný slot SIM:</string>
+    <string name="sim_slot_invalid">Neplatný</string>
+    <string name="logs">Protokoly modemu</string>
+    <string name="logs_summary">Zobrazit diagnostické protokoly Customization Selector</string>
+</resources>

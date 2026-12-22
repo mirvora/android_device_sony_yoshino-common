@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">කාර්යසාධනය, ස්පර්ශ තිරය, NFC සහ මොඩම සැකසුම්</string>
+
+    <string name="perf_category">කාර්යසාධනය</string>
+    <string name="perf_profile">කාර්යසාධන පැතිකඩ</string>
+    <string name="perf_profile_failed">කාර්යසාධන පැතිකඩ වෙනස් කළ නොහැකි විය</string>
+    <string name="perf_profile_performance_title">කාර්යසාධන පැතිකඩ</string>
+    <string name="perf_profile_performance_warning">මෙය විශාල කෝර් 2.04 GHz වෙනුවට 2.46 GHz හි රැඳී සිටීමට ඉඩ සලසයි. භාරය යටතේ දුරකථනය වැඩිපුර රත් වන අතර වැඩි ධාරාවක් ඇද ගනී, එය පැරණි බැටරියක අඩු ආරෝපණයකදී හදිසි ක්‍රියාවිරහිත වීමකට හේතු විය හැක. අඩු බැටරි සහ තාප ආරක්ෂාව සක්‍රීයව පවතී. හදිසි ක්‍රියාවිරහිත වීම් දුටුවහොත් නැවත සමතුලිත හෝ බැටරි සුරැකුම වෙත මාරු වන්න.</string>
+    <string name="perf_profile_use_performance">කාර්යසාධනය භාවිතා කරන්න</string>
+
+    <string-array name="perf_profile_entries">
+        <item>බැටරි සුරැකුම \u2014 විශාල කෝර් 1.57 GHz, GPU 515 MHz</item>
+        <item>සමතුලිත \u2014 විශාල කෝර් 2.04 GHz, GPU 670 MHz</item>
+        <item>කාර්යසාධනය \u2014 විශාල කෝර් 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ස්පර්ශ තිරය</string>
+    <string name="glove_mode">අත්වැසුම් ප්‍රකාරය</string>
+    <string name="glove_mode_summary">අත්වැසුම් පැළඳ සිටින විට ස්පර්ශ සංවේදීතාව වැඩි කරන්න</string>
+    <string name="touch_power_saving">ස්පර්ශ බල සුරැකුම</string>
+    <string name="touch_power_saving_summary">බැටරිය ඉතිරි කිරීමට ස්පර්ශ පෝලිං අනුපාතය අඩු කරන්න</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC පාලකය</string>
+    <string name="nfc_variant_auto_active">ස්වයංක්‍රීයව හඳුනාගන්න (සක්‍රීය: %1$s)</string>
+    <string name="nfc_reboot_title">යෙදීමට නැවත අරඹන්න</string>
+    <string name="nfc_reboot_message">NFC ධාවකය ආරම්භයේදී තෝරා ගනු ලබන බැවින්, ඔබ දුරකථනය නැවත ආරම්භ කළ පසු මෙය ක්‍රියාත්මක වේ.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>ස්වයංක්‍රීයව හඳුනාගන්න</item>
+        <item>NXP PN553 (ගෝලීය)</item>
+        <item>Sony CXD224x / FeliCa (ජපානය)</item>
+    </string-array>
+
+    <string name="modem_ims_category">මොඩමය සහ IMS</string>
+    <string name="modem_status_title">මොඩම තත්ත්වය</string>
+    <string name="modem_status_summary">සක්‍රීය වාහක අභිරුචිකරණය සහ මොඩම වින්‍යාසය බලන්න</string>
+    <string name="ims_title">IMS විශේෂාංග</string>
+    <string name="ims_summary">ඔබේ වාහකයා සහාය දක්වන විට VoLTE සහ Wi-Fi ඇමතුම් සබල කරන්න</string>
+    <string name="ims_disable_title">IMS විශේෂාංග අබල කරන්නද?</string>
+    <string name="ims_disable_message">VoLTE සහ Wi-Fi ඇමතුම් වැනි වාහක-විශේෂිත විශේෂාංග ඔබට අහිමි වනු ඇති අතර, ඔබේ උපාංගය මූලික ජංගම දත්ත සහිත පෙරනිමි මොඩම වින්‍යාසයට මාරු වනු ඇත.</string>
+    <string name="ims_disable_button">අබල කරන්න</string>
+    <string name="ims_enable_title">IMS විශේෂාංග සබල කරන්නද?</string>
+    <string name="ims_enable_message">ඔබේ වාහකයා සහාය දක්වන විට VoLTE සහ Wi-Fi ඇමතුම් වැනි වාහක-විශේෂිත විශේෂාංග භාවිතා කිරීමට මෙය ඔබේ උපාංගයට ඉඩ සලසයි.\n\nගැළපෙන වාහක මොඩම වින්‍යාසයක් හමු වුවහොත්, නැවත ආරම්භ කිරීමකින් තොරව එය ස්වයංක්‍රීයව යොදනු ලැබේ.</string>
+    <string name="ims_enable_button">සබල කරන්න</string>
+    <string name="modem_title">ආරම්භයේදී මොඩමය නැවත යොදන්න</string>
+    <string name="modem_summary">සෑම නැවත ආරම්භයකින් පසුවම IMS මොඩම වින්‍යාසය නැවත යෙදිය යුතු වාහකයන් සඳහා විසඳුම</string>
+    <string name="sony_modem_notification">මොඩම ආරම්භක දැනුම්දීම</string>
+    <string name="sony_modem_notification_summary">ආරම්භයෙන් පසු Customization Selector තත්ත්ව දැනුම්දීම පෙන්වන්න</string>
+    <string name="modem_switcher_activity">මොඩම මාරුකරනය</string>
+    <string name="modem_switcher_activity_summary">වාහක මොඩම වින්‍යාසයක් අතින් තෝරන්න</string>
+    <string name="network_switcher_service">ස්වයංක්‍රීය ජාල මාරුකරනය</string>
+    <string name="ns_summary">මූලික LTE සම්බන්ධතාව අසාර්ථක වන SIM සඳහා තාවකාලිකව 3G මත ආරම්භ කර ලියාපදිංචියෙන් පසු නැවත LTE වෙත මාරු වන්න</string>
+    <string name="sim_slot">SIM ස්ලොට්</string>
+    <string name="sim_slot_summary">කැමති SIM ස්ලොට්:</string>
+    <string name="sim_slot_invalid">වලංගු නොවේ</string>
+    <string name="logs">මොඩම ලොග්</string>
+    <string name="logs_summary">Customization Selector රෝග විනිශ්චය ලොග් බලන්න</string>
+</resources>

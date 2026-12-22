@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Cài đặt hiệu năng, màn hình cảm ứng, NFC và modem</string>
+
+    <string name="perf_category">Hiệu năng</string>
+    <string name="perf_profile">Hồ sơ hiệu năng</string>
+    <string name="perf_profile_failed">Không thể thay đổi hồ sơ hiệu năng</string>
+    <string name="perf_profile_performance_title">Hồ sơ hiệu năng cao</string>
+    <string name="perf_profile_performance_warning">Tùy chọn này cho phép các nhân lớn duy trì ở mức 2,46 GHz thay vì 2,04 GHz. Điện thoại sẽ nóng hơn và tiêu thụ nhiều dòng điện hơn khi tải nặng; với pin đã chai, máy có thể bị sập nguồn đột ngột khi pin yếu. Tính năng bảo vệ pin yếu và nhiệt độ vẫn được giữ nguyên. Hãy chuyển về Cân bằng hoặc Tiết kiệm pin nếu máy bị tắt nguồn đột ngột.</string>
+    <string name="perf_profile_use_performance">Dùng Hiệu năng cao</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Tiết kiệm pin \u2014 Nhân lớn 1,57 GHz, GPU 515 MHz</item>
+        <item>Cân bằng \u2014 Nhân lớn 2,04 GHz, GPU 670 MHz</item>
+        <item>Hiệu năng cao \u2014 Nhân lớn 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Màn hình cảm ứng</string>
+    <string name="glove_mode">Chế độ găng tay</string>
+    <string name="glove_mode_summary">Tăng độ nhạy cảm ứng khi đeo găng tay</string>
+    <string name="touch_power_saving">Tiết kiệm pin cảm ứng</string>
+    <string name="touch_power_saving_summary">Giảm tần số lấy mẫu cảm ứng để tiết kiệm pin</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Bộ điều khiển NFC</string>
+    <string name="nfc_variant_auto_active">Tự động phát hiện (đang dùng: %1$s)</string>
+    <string name="nfc_reboot_title">Khởi động lại để áp dụng</string>
+    <string name="nfc_reboot_message">Trình điều khiển NFC được chọn khi khởi động, nên thay đổi sẽ có hiệu lực sau khi bạn khởi động lại điện thoại.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Tự động phát hiện</item>
+        <item>NXP PN553 (quốc tế)</item>
+        <item>Sony CXD224x / FeliCa (Nhật Bản)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem &amp; IMS</string>
+    <string name="modem_status_title">Trạng thái modem</string>
+    <string name="modem_status_summary">Xem tùy chỉnh nhà mạng và cấu hình modem đang hoạt động</string>
+    <string name="ims_title">Tính năng IMS</string>
+    <string name="ims_summary">Bật VoLTE và gọi qua Wi-Fi khi nhà mạng hỗ trợ</string>
+    <string name="ims_disable_title">Tắt tính năng IMS?</string>
+    <string name="ims_disable_message">Bạn sẽ mất các tính năng riêng của nhà mạng như VoLTE và gọi qua Wi-Fi, đồng thời thiết bị sẽ chuyển về cấu hình modem mặc định với dữ liệu di động cơ bản.</string>
+    <string name="ims_disable_button">Tắt</string>
+    <string name="ims_enable_title">Bật tính năng IMS?</string>
+    <string name="ims_enable_message">Tính năng này cho phép thiết bị sử dụng các dịch vụ riêng của nhà mạng như VoLTE và gọi qua Wi-Fi khi nhà mạng hỗ trợ.\n\nNếu tìm thấy cấu hình modem phù hợp với nhà mạng, hệ thống sẽ tự động áp dụng mà không cần khởi động lại.</string>
+    <string name="ims_enable_button">Bật</string>
+    <string name="modem_title">Áp dụng lại modem khi khởi động</string>
+    <string name="modem_summary">Giải pháp khắc phục cho các nhà mạng cần áp dụng lại cấu hình modem IMS sau mỗi lần khởi động lại</string>
+    <string name="sony_modem_notification">Thông báo khởi động modem</string>
+    <string name="sony_modem_notification_summary">Hiển thị thông báo trạng thái Customization Selector sau khi khởi động</string>
+    <string name="modem_switcher_activity">Trình chuyển đổi modem</string>
+    <string name="modem_switcher_activity_summary">Chọn thủ công cấu hình modem của nhà mạng</string>
+    <string name="network_switcher_service">Tự động chuyển mạng</string>
+    <string name="ns_summary">Tạm thời khởi động ở chế độ 3G rồi chuyển về LTE sau khi đăng ký mạng đối với các SIM không thể kết nối LTE ban đầu</string>
+    <string name="sim_slot">Khe SIM</string>
+    <string name="sim_slot_summary">Khe SIM ưu tiên:</string>
+    <string name="sim_slot_invalid">Không hợp lệ</string>
+    <string name="logs">Nhật ký modem</string>
+    <string name="logs_summary">Xem nhật ký chẩn đoán của Customization Selector</string>
+</resources>

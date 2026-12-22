@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">ڕێکخستنەکانی کارایی، شاشەی لەمس، NFC و مۆدێم</string>
+
+    <string name="perf_category">کارایی</string>
+    <string name="perf_profile">پڕۆفایلی کارایی</string>
+    <string name="perf_profile_failed">نەتوانرا پڕۆفایلی کارایی بگۆڕدرێت</string>
+    <string name="perf_profile_performance_title">پڕۆفایلی کارایی</string>
+    <string name="perf_profile_performance_warning">ئەمە ڕێگە بە ناوکە گەورەکان دەدات لەجیاتی 2.04 GHz لەسەر 2.46 GHz بمێننەوە. مۆبایلەکە لە ژێر فشاردا زیاتر گەرم دەبێت و تەزووی زیاتر ڕادەکێشێت، کە لەسەر پاترییەکی کۆن دەکرێت لە کاتی کەمیی بارگەدا ببێتە هۆی کوژانەوەی لەناکاو. پاراستنی کەمیی پاتری و گەرمی بە چالاکی دەمێننەوە. ئەگەر تووشی کوژانەوە بوویت، بگەڕێوە سەر هاوسەنگ یان پاشەکەوتکردنی پاتری.</string>
+    <string name="perf_profile_use_performance">بەکارهێنانی کارایی</string>
+
+    <string-array name="perf_profile_entries">
+        <item>پاشەکەوتکردنی پاتری \u2014 ناوکە گەورەکان 1.57 GHz، ‏GPU 515 MHz</item>
+        <item>هاوسەنگ \u2014 ناوکە گەورەکان 2.04 GHz، ‏GPU 670 MHz</item>
+        <item>کارایی \u2014 ناوکە گەورەکان 2.46 GHz، ‏GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">شاشەی لەمس</string>
+    <string name="glove_mode">دۆخی دەستکێش</string>
+    <string name="glove_mode_summary">زیادکردنی هەستیاریی لەمس لە کاتی لەدەستکردنی دەستکێشدا</string>
+    <string name="touch_power_saving">پاشەکەوتکردنی وزەی لەمس</string>
+    <string name="touch_power_saving_summary">کەمکردنەوەی تێکڕای پشکنینی لەمس بۆ پاشەکەوتکردنی پاتری</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">کۆنتڕۆڵکەری NFC</string>
+    <string name="nfc_variant_auto_active">دیاریکردنی خۆکارانە (چالاک: %1$s)</string>
+    <string name="nfc_reboot_title">بۆ جێبەجێکردن دووبارە دابگیرسێنەوە</string>
+    <string name="nfc_reboot_message">درایڤەری NFC لە کاتی هەڵبووندا هەڵدەبژێردرێت، بۆیە ئەم گۆڕانکارییە دوای دووبارە داگیرساندنەوەی مۆبایلەکە کار دەکات.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>دیاریکردنی خۆکارانە</item>
+        <item>NXP PN553 (جیهانی)</item>
+        <item>Sony CXD224x / FeliCa (ژاپۆن)</item>
+    </string-array>
+
+    <string name="modem_ims_category">مۆدێم و IMS</string>
+    <string name="modem_status_title">دۆخی مۆدێم</string>
+    <string name="modem_status_summary">بینینی تایبەتکردنی چالاکی کۆمپانیای پەیوەندی و ڕێکخستنی مۆدێم</string>
+    <string name="ims_title">تایبەتمەندییەکانی IMS</string>
+    <string name="ims_summary">چالاککردنی VoLTE و پەیوەندیکردن لە ڕێگەی Wi-Fi کاتێک لەلایەن کۆمپانیای پەیوەندییەوە پاڵپشتی دەکرێت</string>
+    <string name="ims_disable_title">تایبەتمەندییەکانی IMS ناچالاک بکرێن؟</string>
+    <string name="ims_disable_message">تایبەتمەندییە تایبەتەکانی کۆمپانیای پەیوەندی وەک VoLTE و پەیوەندیکردن لە ڕێگەی Wi-Fi لەدەست دەدەیت و ئامێرەکەت دەگۆڕێت بۆ ڕێکخستنی بنەڕەتیی مۆدێم لەگەڵ داتای مۆبایلی بنەڕەتی.</string>
+    <string name="ims_disable_button">ناچالاککردن</string>
+    <string name="ims_enable_title">تایبەتمەندییەکانی IMS چالاک بکرێن؟</string>
+    <string name="ims_enable_message">ئەمە ڕێگە بە ئامێرەکەت دەدات تایبەتمەندییە تایبەتەکانی کۆمپانیای پەیوەندی وەک VoLTE و پەیوەندیکردن لە ڕێگەی Wi-Fi بەکاربهێنێت کاتێک پاڵپشتی دەکرێن.\n\nئەگەر ڕێکخستنێکی گونجاوی مۆدێمی کۆمپانیای پەیوەندی بدۆزرێتەوە، بە شێوەیەکی خۆکارانە بەبێ دووبارە داگیرساندنەوە جێبەجێ دەکرێت.</string>
+    <string name="ims_enable_button">چالاککردن</string>
+    <string name="modem_title">جێبەجێکردنەوەی مۆدێم لە کاتی هەڵبووندا</string>
+    <string name="modem_summary">چارەسەری کاتی بۆ ئەو کۆمپانیا پەیوەندییانەی کە پێویستە ڕێکخستنی مۆدێمی IMS ـیان دوای هەر دووبارە داگیرساندنەوەیەک جێبەجێ بکرێتەوە</string>
+    <string name="sony_modem_notification">ئاگادارکردنەوەی هەڵبوونی مۆدێم</string>
+    <string name="sony_modem_notification_summary">پیشاندانی ئاگادارکردنەوەی دۆخی Customization Selector دوای هەڵبوون</string>
+    <string name="modem_switcher_activity">گۆڕەری مۆدێم</string>
+    <string name="modem_switcher_activity_summary">هەڵبژاردنی دەستی بۆ ڕێکخستنی مۆدێمی کۆمپانیای پەیوەندی</string>
+    <string name="network_switcher_service">گۆڕەری خۆکارانەی تۆڕ</string>
+    <string name="ns_summary">بۆ ئەو کارتە SIM ـانەی لە بەستنەوەی سەرەتایی LTE شکست دەهێنن، بە شێوەیەکی کاتی لەسەر 3G هەڵدەبێت و دوای تۆماربوون دەگەڕێتەوە سەر LTE</string>
+    <string name="sim_slot">شوێنی SIM</string>
+    <string name="sim_slot_summary">شوێنی SIM ـی دڵخواز:</string>
+    <string name="sim_slot_invalid">نادروست</string>
+    <string name="logs">تۆمارەکانی مۆدێم</string>
+    <string name="logs_summary">بینینی تۆمارەکانی دەستنیشانکردنی Customization Selector</string>
+</resources>

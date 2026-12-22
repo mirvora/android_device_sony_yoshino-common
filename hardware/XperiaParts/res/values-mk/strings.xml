@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Поставки за перформанси, екран на допир, NFC и модем</string>
+
+    <string name="perf_category">Перформанси</string>
+    <string name="perf_profile">Профил на перформанси</string>
+    <string name="perf_profile_failed">Профилот на перформанси не можеше да се промени</string>
+    <string name="perf_profile_performance_title">Профил на перформанси</string>
+    <string name="perf_profile_performance_warning">Овозможува големите јадра да останат на 2,46 GHz наместо на 2,04 GHz. Телефонот се загрева повеќе и троши повеќе струја под оптоварување, што кај истрошена батерија може да предизвика ненадејно исклучување при низок наполн. Заштитата за слаба батерија и топлинската заштита остануваат активни. Вратете се на Урамнотежен или Штедење батерија ако забележите исклучувања.</string>
+    <string name="perf_profile_use_performance">Користи Перформанси</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Штедење батерија \u2014 Големи јадра 1,57 GHz, GPU 515 MHz</item>
+        <item>Урамнотежен \u2014 Големи јадра 2,04 GHz, GPU 670 MHz</item>
+        <item>Перформанси \u2014 Големи јадра 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Екран на допир</string>
+    <string name="glove_mode">Режим за ракавици</string>
+    <string name="glove_mode_summary">Зголемете ја чувствителноста на допир кога носите ракавици</string>
+    <string name="touch_power_saving">Штедење енергија на допир</string>
+    <string name="touch_power_saving_summary">Намалете ја фреквенцијата на отчитување на допир за да заштедите батерија</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC контролер</string>
+    <string name="nfc_variant_auto_active">Автоматско откривање (активен: %1$s)</string>
+    <string name="nfc_reboot_title">Рестартирајте за да се примени</string>
+    <string name="nfc_reboot_message">Управувачкиот програм за NFC се избира при стартување, па ова ќе стапи на сила по рестартирање на телефонот.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Автоматско откривање</item>
+        <item>NXP PN553 (глобален)</item>
+        <item>Sony CXD224x / FeliCa (Јапонија)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Модем и IMS</string>
+    <string name="modem_status_title">Статус на модемот</string>
+    <string name="modem_status_summary">Прикажете го активното приспособување на операторот и конфигурацијата на модемот</string>
+    <string name="ims_title">Функции на IMS</string>
+    <string name="ims_summary">Овозможете VoLTE и Wi-Fi повици кога се поддржани од вашиот оператор</string>
+    <string name="ims_disable_title">Да се оневозможат функциите на IMS?</string>
+    <string name="ims_disable_message">Ќе ги изгубите функциите специфични за операторот, како VoLTE и Wi-Fi повици, а уредот ќе се префрли на стандардната конфигурација на модемот со основни мобилни податоци.</string>
+    <string name="ims_disable_button">Оневозможи</string>
+    <string name="ims_enable_title">Да се овозможат функциите на IMS?</string>
+    <string name="ims_enable_message">Ова му овозможува на вашиот уред да користи функции специфични за операторот, како VoLTE и Wi-Fi повици, кога се поддржани од вашиот оператор.\n\nАко се пронајде соодветна конфигурација на модемот за операторот, таа ќе се примени автоматски без рестартирање.</string>
+    <string name="ims_enable_button">Овозможи</string>
+    <string name="modem_title">Повторно примени модем при стартување</string>
+    <string name="modem_summary">Заобиколно решение за оператори чија IMS конфигурација на модемот мора повторно да се примени по секое рестартирање</string>
+    <string name="sony_modem_notification">Известување за модем при стартување</string>
+    <string name="sony_modem_notification_summary">Прикажувај известување за статусот на Customization Selector по стартување</string>
+    <string name="modem_switcher_activity">Префрлувач на модем</string>
+    <string name="modem_switcher_activity_summary">Рачно изберете конфигурација на модем за оператор</string>
+    <string name="network_switcher_service">Автоматски префрлувач на мрежа</string>
+    <string name="ns_summary">Привремено стартувај на 3G и врати се на LTE по регистрација за SIM-картички кај кои почетното поврзување на LTE не успева</string>
+    <string name="sim_slot">SIM-отвор</string>
+    <string name="sim_slot_summary">Претпочитан SIM-отвор:</string>
+    <string name="sim_slot_invalid">Неважечко</string>
+    <string name="logs">Дневници на модемот</string>
+    <string name="logs_summary">Прикажете ги дијагностичките дневници на Customization Selector</string>
+</resources>

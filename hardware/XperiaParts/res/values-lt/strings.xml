@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Našumo, jutiklinio ekrano, NFC ir modemo nustatymai</string>
+
+    <string name="perf_category">Našumas</string>
+    <string name="perf_profile">Našumo profilis</string>
+    <string name="perf_profile_failed">Nepavyko pakeisti našumo profilio</string>
+    <string name="perf_profile_performance_title">Našumo profilis</string>
+    <string name="perf_profile_performance_warning">Tai leidžia didiesiems branduoliams veikti 2,46 GHz dažniu vietoj 2,04 GHz. Esant apkrovai telefonas labiau šyla ir naudoja daugiau srovės, todėl susidėvėjusiai baterijai esant mažai įkrovai įrenginys gali staiga išsijungti. Išsikrovusios baterijos ir šiluminė apsaugos išlieka aktyvios. Jei pastebite išsijungimus, grįžkite prie Subalansuoto arba Akumuliatoriaus tausojimo profilio.</string>
+    <string name="perf_profile_use_performance">Naudoti Našumą</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Akumuliatoriaus tausojimas \u2014 Didieji branduoliai 1,57 GHz, GPU 515 MHz</item>
+        <item>Subalansuotas \u2014 Didieji branduoliai 2,04 GHz, GPU 670 MHz</item>
+        <item>Našumas \u2014 Didieji branduoliai 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Jutiklinis ekranas</string>
+    <string name="glove_mode">Pirštinių režimas</string>
+    <string name="glove_mode_summary">Padidinti lietimo jautrumą mūvint pirštines</string>
+    <string name="touch_power_saving">Jutiklinio ekrano energijos taupymas</string>
+    <string name="touch_power_saving_summary">Sumažinti lietimo apklausos dažnį siekiant taupyti akumuliatorių</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC valdiklis</string>
+    <string name="nfc_variant_auto_active">Aptikti automatiškai (aktyvus: %1$s)</string>
+    <string name="nfc_reboot_title">Paleiskite iš naujo, kad pritaikytumėte</string>
+    <string name="nfc_reboot_message">NFC tvarkyklė parenkama paleidžiant sistemą, todėl šis pakeitimas įsigalios paleidus telefoną iš naujo.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Aptikti automatiškai</item>
+        <item>NXP PN553 (pasaulinis)</item>
+        <item>Sony CXD224x / FeliCa (Japonija)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modemas ir IMS</string>
+    <string name="modem_status_title">Modemo būsena</string>
+    <string name="modem_status_summary">Peržiūrėti aktyvų operatoriaus pritaikymą ir modemo konfigūraciją</string>
+    <string name="ims_title">IMS funkcijos</string>
+    <string name="ims_summary">Įjungti VoLTE ir Wi-Fi skambučius, kai juos palaiko jūsų operatorius</string>
+    <string name="ims_disable_title">Išjungti IMS funkcijas?</string>
+    <string name="ims_disable_message">Neteksite konkrečiam operatoriui skirtų funkcijų, pvz., VoLTE ir Wi-Fi skambučių, o įrenginys persijungs į numatytąją modemo konfigūraciją su pagrindiniais mobiliaisiais duomenimis.</string>
+    <string name="ims_disable_button">Išjungti</string>
+    <string name="ims_enable_title">Įjungti IMS funkcijas?</string>
+    <string name="ims_enable_message">Tai leidžia įrenginiui naudoti konkrečiam operatoriui skirtas funkcijas, pvz., VoLTE ir Wi-Fi skambučius, kai juos palaiko jūsų operatorius.\n\nJei bus rasta atitinkama operatoriaus modemo konfigūracija, ji bus pritaikyta automatiškai nepaleidžiant iš naujo.</string>
+    <string name="ims_enable_button">Įjungti</string>
+    <string name="modem_title">Iš naujo pritaikyti modemą paleidžiant</string>
+    <string name="modem_summary">Sprendimas operatoriams, kurių IMS modemo konfigūraciją reikia pritaikyti iš naujo po kiekvieno paleidimo iš naujo</string>
+    <string name="sony_modem_notification">Modemo paleidimo pranešimas</string>
+    <string name="sony_modem_notification_summary">Rodyti Customization Selector būsenos pranešimą po paleidimo</string>
+    <string name="modem_switcher_activity">Modemo perjungiklis</string>
+    <string name="modem_switcher_activity_summary">Rankiniu būdu pasirinkti operatoriaus modemo konfigūraciją</string>
+    <string name="network_switcher_service">Automatinis tinklo perjungiklis</string>
+    <string name="ns_summary">Laikinai paleisti 3G tinkle ir po registracijos grįžti į LTE, skirta SIM kortelėms, kurioms nepavyksta pradinis prisijungimas prie LTE</string>
+    <string name="sim_slot">SIM lizdas</string>
+    <string name="sim_slot_summary">Pageidaujamas SIM lizdas:</string>
+    <string name="sim_slot_invalid">Netinkamas</string>
+    <string name="logs">Modemo žurnalai</string>
+    <string name="logs_summary">Peržiūrėti Customization Selector diagnostikos žurnalus</string>
+</resources>

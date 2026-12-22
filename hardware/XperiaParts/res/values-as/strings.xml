@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">কাৰ্যক্ষমতা, টাচস্ক্ৰীণ, NFC আৰু মডেম ছেটিংছ</string>
+
+    <string name="perf_category">কাৰ্যক্ষমতা</string>
+    <string name="perf_profile">কাৰ্যক্ষমতা প্ৰফাইল</string>
+    <string name="perf_profile_failed">কাৰ্যক্ষমতা প্ৰফাইল সলনি কৰিব পৰা নগ\'ল</string>
+    <string name="perf_profile_performance_title">কাৰ্যক্ষমতা প্ৰফাইল</string>
+    <string name="perf_profile_performance_warning">ই ডাঙৰ কোৰসমূহক 2.04 GHz ৰ পৰিৱৰ্তে 2.46 GHz ত থাকিবলৈ দিয়ে। লোডৰ সময়ত ফোনটো অধিক গৰম হয় আৰু অধিক বিদ্যুৎ টানে, যাৰ ফলত পুৰণি বেটাৰীত কম চাৰ্জ থকা অৱস্থাত হঠাতে বন্ধ হৈ যাব পাৰে। কম বেটাৰী আৰু তাপীয় সুৰক্ষা সক্ৰিয় হৈ থাকে। হঠাতে বন্ধ হোৱা দেখিলে পুনৰ ভাৰসাম্যপূৰ্ণ বা বেটাৰী চেভাৰলৈ সলনি কৰক।</string>
+    <string name="perf_profile_use_performance">কাৰ্যক্ষমতা ব্যৱহাৰ কৰক</string>
+
+    <string-array name="perf_profile_entries">
+        <item>বেটাৰী চেভাৰ \u2014 ডাঙৰ কোৰ 1.57 GHz, GPU 515 MHz</item>
+        <item>ভাৰসাম্যপূৰ্ণ \u2014 ডাঙৰ কোৰ 2.04 GHz, GPU 670 MHz</item>
+        <item>কাৰ্যক্ষমতা \u2014 ডাঙৰ কোৰ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">টাচস্ক্ৰীণ</string>
+    <string name="glove_mode">গ্লাভছ মোড</string>
+    <string name="glove_mode_summary">গ্লাভছ পিন্ধি থকা অৱস্থাত টাচ সংবেদনশীলতা বৃদ্ধি কৰক</string>
+    <string name="touch_power_saving">টাচ পাৱাৰ চেভিং</string>
+    <string name="touch_power_saving_summary">বেটাৰী ৰাহি কৰিবলৈ টাচ প\'লিং হাৰ হ্ৰাস কৰক</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC নিয়ন্ত্ৰক</string>
+    <string name="nfc_variant_auto_active">স্বয়ংক্ৰিয়ভাৱে চিনাক্ত কৰক (সক্ৰিয়: %1$s)</string>
+    <string name="nfc_reboot_title">প্ৰয়োগ কৰিবলৈ ৰিবুট কৰক</string>
+    <string name="nfc_reboot_message">বুট হোৱাৰ সময়ত NFC ড্ৰাইভাৰ বাছনি কৰা হয়, গতিকে ফোনটো ৰিষ্টাৰ্ট কৰাৰ পিছত এইটো কাৰ্যকৰী হ\'ব।</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>স্বয়ংক্ৰিয়ভাৱে চিনাক্ত কৰক</item>
+        <item>NXP PN553 (গোলকীয়)</item>
+        <item>Sony CXD224x / FeliCa (জাপান)</item>
+    </string-array>
+
+    <string name="modem_ims_category">মডেম আৰু IMS</string>
+    <string name="modem_status_title">মডেমৰ স্থিতি</string>
+    <string name="modem_status_summary">সক্ৰিয় কেৰিয়াৰ কাষ্টমাইজেচন আৰু মডেম কনফিগাৰেচন চাওক</string>
+    <string name="ims_title">IMS সুবিধাসমূহ</string>
+    <string name="ims_summary">আপোনাৰ কেৰিয়াৰে সমৰ্থন কৰিলে VoLTE আৰু Wi-Fi কলিং সক্ষম কৰক</string>
+    <string name="ims_disable_title">IMS সুবিধাসমূহ অক্ষম কৰিবনে?</string>
+    <string name="ims_disable_message">আপুনি VoLTE আৰু Wi-Fi কলিঙৰ দৰে কেৰিয়াৰ-নিৰ্দিষ্ট সুবিধাসমূহ হেৰুৱাব, আৰু আপোনাৰ ডিভাইচটো মৌলিক ম\'বাইল ডাটাৰ সৈতে ডিফল্ট মডেম কনফিগাৰেচনলৈ সলনি হ\'ব।</string>
+    <string name="ims_disable_button">অক্ষম কৰক</string>
+    <string name="ims_enable_title">IMS সুবিধাসমূহ সক্ষম কৰিবনে?</string>
+    <string name="ims_enable_message">আপোনাৰ কেৰিয়াৰে সমৰ্থন কৰিলে ই আপোনাৰ ডিভাইচক VoLTE আৰু Wi-Fi কলিঙৰ দৰে কেৰিয়াৰ-নিৰ্দিষ্ট সুবিধাসমূহ ব্যৱহাৰ কৰিবলৈ অনুমতি দিয়ে।\n\nযদি এটা মিল থকা কেৰিয়াৰ মডেম কনফিগাৰেচন পোৱা যায়, তেন্তে ৰিষ্টাৰ্ট নকৰাকৈয়ে ই স্বয়ংক্ৰিয়ভাৱে প্ৰয়োগ হ\'ব।</string>
+    <string name="ims_enable_button">সক্ষম কৰক</string>
+    <string name="modem_title">বুটত মডেম পুনৰ প্ৰয়োগ কৰক</string>
+    <string name="modem_summary">যিবোৰ কেৰিয়াৰৰ IMS মডেম কনফিগাৰেচন প্ৰতিটো ৰিবুটৰ পিছত পুনৰ প্ৰয়োগ কৰিবলগীয়া হয়, সেইবোৰৰ বাবে সমাধান</string>
+    <string name="sony_modem_notification">মডেম বুট জাননী</string>
+    <string name="sony_modem_notification_summary">বুটৰ পিছত Customization Selector স্থিতি জাননী দেখুৱাওক</string>
+    <string name="modem_switcher_activity">মডেম ছুইচাৰ</string>
+    <string name="modem_switcher_activity_summary">মেনুৱেলী এটা কেৰিয়াৰ মডেম কনফিগাৰেচন বাছনি কৰক</string>
+    <string name="network_switcher_service">স্বয়ংক্ৰিয় নেটৱৰ্ক ছুইচাৰ</string>
+    <string name="ns_summary">প্ৰাৰম্ভিক LTE সংযোগত বিফল হোৱা SIM সমূহৰ বাবে অস্থায়ীভাৱে 3G ত বুট কৰক আৰু পঞ্জীয়নৰ পিছত পুনৰ LTE লৈ সলনি কৰক</string>
+    <string name="sim_slot">SIM শ্লট</string>
+    <string name="sim_slot_summary">পছন্দৰ SIM শ্লট:</string>
+    <string name="sim_slot_invalid">অবৈধ</string>
+    <string name="logs">মডেম লগসমূহ</string>
+    <string name="logs_summary">Customization Selector ডায়েগ\'নষ্টিক লগসমূহ চাওক</string>
+</resources>

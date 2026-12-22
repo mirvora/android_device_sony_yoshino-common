@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Mipangilio ya utendaji, skrini ya mguso, NFC na modemu</string>
+
+    <string name="perf_category">Utendaji</string>
+    <string name="perf_profile">Wasifu wa utendaji</string>
+    <string name="perf_profile_failed">Imeshindwa kubadilisha wasifu wa utendaji</string>
+    <string name="perf_profile_performance_title">Wasifu wa utendaji</string>
+    <string name="perf_profile_performance_warning">Hii inaruhusu viini vikubwa kubaki kwenye 2.46 GHz badala ya 2.04 GHz. Simu hupata joto zaidi na hutumia umeme mwingi inapofanya kazi nzito, jambo ambalo kwenye betri iliyochakaa linaweza kusababisha kuzima ghafla chaji ikiwa chini. Ulinzi wa chaji ndogo na joto jingi hubaki umewashwa. Rudi kwenye Uwiano au Kiokoa betri ukiona simu ikizima.</string>
+    <string name="perf_profile_use_performance">Tumia Utendaji</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Kiokoa betri \u2014 Viini vikubwa 1.57 GHz, GPU 515 MHz</item>
+        <item>Uwiano \u2014 Viini vikubwa 2.04 GHz, GPU 670 MHz</item>
+        <item>Utendaji \u2014 Viini vikubwa 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Skrini ya mguso</string>
+    <string name="glove_mode">Hali ya glavu</string>
+    <string name="glove_mode_summary">Ongeza hisia za mguso unapovaa glavu</string>
+    <string name="touch_power_saving">Kuokoa nishati ya mguso</string>
+    <string name="touch_power_saving_summary">Punguza kasi ya utambuzi wa mguso ili kuokoa betri</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Kidhibiti cha NFC</string>
+    <string name="nfc_variant_auto_active">Tambua kiotomatiki (inayotumika: %1$s)</string>
+    <string name="nfc_reboot_title">Washa upya ili kutekeleza</string>
+    <string name="nfc_reboot_message">Kiendeshi cha NFC huchaguliwa simu inapowaka, kwa hivyo mabadiliko haya yataanza kufanya kazi baada ya kuwasha upya simu.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Tambua kiotomatiki</item>
+        <item>NXP PN553 (kimataifa)</item>
+        <item>Sony CXD224x / FeliCa (Japani)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modemu na IMS</string>
+    <string name="modem_status_title">Hali ya modemu</string>
+    <string name="modem_status_summary">Tazama ubinafsishaji wa mtoa huduma unaotumika na usanidi wa modemu</string>
+    <string name="ims_title">Vipengele vya IMS</string>
+    <string name="ims_summary">Washa VoLTE na kupiga simu kupitia Wi-Fi inapoungwa mkono na mtoa huduma wako</string>
+    <string name="ims_disable_title">Uzime vipengele vya IMS?</string>
+    <string name="ims_disable_message">Utapoteza vipengele mahususi vya mtoa huduma kama vile VoLTE na kupiga simu kupitia Wi-Fi, na kifaa chako kitarejea kwenye usanidi chaguo-msingi wa modemu wenye data ya msingi ya simu.</string>
+    <string name="ims_disable_button">Zima</string>
+    <string name="ims_enable_title">Uwashe vipengele vya IMS?</string>
+    <string name="ims_enable_message">Hii inaruhusu kifaa chako kutumia vipengele mahususi vya mtoa huduma kama vile VoLTE na kupiga simu kupitia Wi-Fi inapoungwa mkono na mtoa huduma wako.\n\nIwapo usanidi wa modemu unaolingana na mtoa huduma utapatikana, utatekelezwa kiotomatiki bila kuwasha upya.</string>
+    <string name="ims_enable_button">Washa</string>
+    <string name="modem_title">Tekeleza upya modemu simu inapowaka</string>
+    <string name="modem_summary">Suluhisho mbadala kwa watoa huduma ambao usanidi wao wa modemu ya IMS lazima utekelezwe upya baada ya kila kuwasha upya</string>
+    <string name="sony_modem_notification">Arifa ya kuwaka kwa modemu</string>
+    <string name="sony_modem_notification_summary">Onyesha arifa ya hali ya Customization Selector baada ya simu kuwaka</string>
+    <string name="modem_switcher_activity">Kibadilisha modemu</string>
+    <string name="modem_switcher_activity_summary">Chagua usanidi wa modemu ya mtoa huduma wewe mwenyewe</string>
+    <string name="network_switcher_service">Kibadilisha mtandao kiotomatiki</string>
+    <string name="ns_summary">Washa kwa muda kwenye 3G kisha urudi kwenye LTE baada ya usajili kwa kadi za SIM zinazoshindwa kuunganishwa awali kwenye LTE</string>
+    <string name="sim_slot">Nafasi ya SIM</string>
+    <string name="sim_slot_summary">Nafasi ya SIM inayopendekezwa:</string>
+    <string name="sim_slot_invalid">Batili</string>
+    <string name="logs">Kumbukumbu za modemu</string>
+    <string name="logs_summary">Tazama kumbukumbu za uchunguzi za Customization Selector</string>
+</resources>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Gosodiadau perfformiad, sgrin gyffwrdd, NFC a modem</string>
+
+    <string name="perf_category">Perfformiad</string>
+    <string name="perf_profile">Proffil perfformiad</string>
+    <string name="perf_profile_failed">Methu newid y proffil perfformiad</string>
+    <string name="perf_profile_performance_title">Proffil perfformiad</string>
+    <string name="perf_profile_performance_warning">Mae hyn yn gadael i\'r creiddiau mawr aros ar 2.46 GHz yn lle 2.04 GHz. Mae\'r ffôn yn rhedeg yn gynhesach ac yn tynnu mwy o gerrynt o dan lwyth, a all achosi diffodd sydyn pan fo\'r batri\'n isel os yw\'r batri wedi treulio. Mae amddiffyniad batri isel a gwres yn parhau\'n weithredol. Newidiwch yn ôl i Cydbwysedd neu Arbed batri os gwelwch y ffôn yn diffodd.</string>
+    <string name="perf_profile_use_performance">Defnyddio Perfformiad</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Arbed batri \u2014 Creiddiau mawr 1.57 GHz, GPU 515 MHz</item>
+        <item>Cydbwysedd \u2014 Creiddiau mawr 2.04 GHz, GPU 670 MHz</item>
+        <item>Perfformiad \u2014 Creiddiau mawr 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Sgrin gyffwrdd</string>
+    <string name="glove_mode">Modd menig</string>
+    <string name="glove_mode_summary">Cynyddu sensitifrwydd cyffwrdd wrth wisgo menig</string>
+    <string name="touch_power_saving">Arbed pŵer cyffwrdd</string>
+    <string name="touch_power_saving_summary">Lleihau cyfradd samplu cyffwrdd i arbed batri</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Rheolydd NFC</string>
+    <string name="nfc_variant_auto_active">Canfod yn awtomatig (gweithredol: %1$s)</string>
+    <string name="nfc_reboot_title">Ailgychwyn i gymhwyso</string>
+    <string name="nfc_reboot_message">Dewisir y gyrrwr NFC wrth gychwyn, felly bydd hyn yn dod i rym ar ôl i chi ailgychwyn y ffôn.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Canfod yn awtomatig</item>
+        <item>NXP PN553 (byd-eang)</item>
+        <item>Sony CXD224x / FeliCa (Japan)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modem ac IMS</string>
+    <string name="modem_status_title">Statws y modem</string>
+    <string name="modem_status_summary">Gweld addasiad rhwydwaith gweithredol a ffurfweddiad y modem</string>
+    <string name="ims_title">Nodweddion IMS</string>
+    <string name="ims_summary">Galluogi galwadau VoLTE a Wi-Fi pan gefnogir gan eich rhwydwaith</string>
+    <string name="ims_disable_title">Analluogi nodweddion IMS?</string>
+    <string name="ims_disable_message">Byddwch yn colli nodweddion penodol i\'r rhwydwaith megis galwadau VoLTE a Wi-Fi, a bydd eich dyfais yn newid i ffurfweddiad diofyn y modem gyda data symudol sylfaenol.</string>
+    <string name="ims_disable_button">Analluogi</string>
+    <string name="ims_enable_title">Galluogi nodweddion IMS?</string>
+    <string name="ims_enable_message">Mae hyn yn caniatáu i\'ch dyfais ddefnyddio nodweddion penodol i\'r rhwydwaith megis galwadau VoLTE a Wi-Fi pan gefnogir gan eich rhwydwaith.\n\nOs canfyddir ffurfweddiad modem rhwydwaith cyfatebol, fe\'i cymhwysir yn awtomatig heb ailgychwyn.</string>
+    <string name="ims_enable_button">Galluogi</string>
+    <string name="modem_title">Ail-gymhwyso\'r modem wrth gychwyn</string>
+    <string name="modem_summary">Datrysiad ar gyfer rhwydweithiau lle mae angen ail-gymhwyso ffurfweddiad modem IMS ar ôl pob ailgychwyn</string>
+    <string name="sony_modem_notification">Hysbysiad cychwyn y modem</string>
+    <string name="sony_modem_notification_summary">Dangos hysbysiad statws Customization Selector ar ôl cychwyn</string>
+    <string name="modem_switcher_activity">Newidydd modem</string>
+    <string name="modem_switcher_activity_summary">Dewis ffurfweddiad modem rhwydwaith â llaw</string>
+    <string name="network_switcher_service">Newidydd rhwydwaith awtomatig</string>
+    <string name="ns_summary">Cychwyn dros dro ar 3G a newid yn ôl i LTE ar ôl cofrestru ar gyfer cardiau SIM sy\'n methu cysylltiad LTE cychwynnol</string>
+    <string name="sim_slot">Slot SIM</string>
+    <string name="sim_slot_summary">Slot SIM a ffefrir:</string>
+    <string name="sim_slot_invalid">Annilys</string>
+    <string name="logs">Logiau\'r modem</string>
+    <string name="logs_summary">Gweld logiau diagnostig Customization Selector</string>
+</resources>

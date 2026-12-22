@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Өнімділік, сенсорлық экран, NFC және модем параметрлері</string>
+
+    <string name="perf_category">Өнімділік</string>
+    <string name="perf_profile">Өнімділік профилі</string>
+    <string name="perf_profile_failed">Өнімділік профилін өзгерту мүмкін болмады</string>
+    <string name="perf_profile_performance_title">Өнімділік профилі</string>
+    <string name="perf_profile_performance_warning">Бұл үлкен ядролардың 2.04 GHz орнына 2.46 GHz жиілігінде жұмыс істеуіне мүмкіндік береді. Телефон жүктеме кезінде көбірек қызып, көбірек ток тұтынады, бұл тозған батареяда заряд төмен болғанда кенеттен өшіп қалуға әкелуі мүмкін. Төмен зарядтан және қызып кетуден қорғау белсенді күйде қалады. Өшіп қалу байқалса, «Теңгерімді» немесе «Қуат үнемдеу» профиліне қайтыңыз.</string>
+    <string name="perf_profile_use_performance">«Өнімділік» профилін пайдалану</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Қуат үнемдеу \u2014 Үлкен ядролар 1.57 GHz, GPU 515 MHz</item>
+        <item>Теңгерімді \u2014 Үлкен ядролар 2.04 GHz, GPU 670 MHz</item>
+        <item>Өнімділік \u2014 Үлкен ядролар 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Сенсорлық экран</string>
+    <string name="glove_mode">Қолғап режимі</string>
+    <string name="glove_mode_summary">Қолғап киген кезде сенсордың сезімталдығын арттыру</string>
+    <string name="touch_power_saving">Сенсор қуатын үнемдеу</string>
+    <string name="touch_power_saving_summary">Батареяны үнемдеу үшін сенсорды сұрау жиілігін төмендету</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">NFC контроллері</string>
+    <string name="nfc_variant_auto_active">Автоматты түрде анықтау (белсенді: %1$s)</string>
+    <string name="nfc_reboot_title">Қолдану үшін қайта іске қосыңыз</string>
+    <string name="nfc_reboot_message">NFC драйвері жүктелу кезінде таңдалады, сондықтан бұл өзгеріс телефонды қайта іске қосқаннан кейін күшіне енеді.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Автоматты түрде анықтау</item>
+        <item>NXP PN553 (жаһандық)</item>
+        <item>Sony CXD224x / FeliCa (Жапония)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Модем және IMS</string>
+    <string name="modem_status_title">Модем күйі</string>
+    <string name="modem_status_summary">Белсенді оператор бейімделуін және модем конфигурациясын көру</string>
+    <string name="ims_title">IMS мүмкіндіктері</string>
+    <string name="ims_summary">Операторыңыз қолдаса, VoLTE және Wi-Fi арқылы қоңырау шалуды қосу</string>
+    <string name="ims_disable_title">IMS мүмкіндіктерін өшіру керек пе?</string>
+    <string name="ims_disable_message">VoLTE және Wi-Fi арқылы қоңырау шалу сияқты операторға тән мүмкіндіктерді жоғалтасыз, ал құрылғы негізгі мобильді деректері бар әдепкі модем конфигурациясына ауысады.</string>
+    <string name="ims_disable_button">Өшіру</string>
+    <string name="ims_enable_title">IMS мүмкіндіктерін қосу керек пе?</string>
+    <string name="ims_enable_message">Бұл операторыңыз қолдаған жағдайда құрылғыға VoLTE және Wi-Fi арқылы қоңырау шалу сияқты операторға тән мүмкіндіктерді пайдалануға мүмкіндік береді.\n\nСәйкес оператор модемінің конфигурациясы табылса, ол қайта іске қосусыз автоматты түрде қолданылады.</string>
+    <string name="ims_enable_button">Қосу</string>
+    <string name="modem_title">Жүктелгенде модемді қайта қолдану</string>
+    <string name="modem_summary">Әр қайта іске қосқан сайын IMS модем конфигурациясын қайта қолдануды талап ететін операторларға арналған шешім</string>
+    <string name="sony_modem_notification">Модемнің жүктелу хабарландыруы</string>
+    <string name="sony_modem_notification_summary">Жүктелгеннен кейін Customization Selector күйінің хабарландыруын көрсету</string>
+    <string name="modem_switcher_activity">Модем ауыстырғышы</string>
+    <string name="modem_switcher_activity_summary">Оператор модемінің конфигурациясын қолмен таңдау</string>
+    <string name="network_switcher_service">Автоматты желі ауыстырғышы</string>
+    <string name="ns_summary">Бастапқы LTE қосылымы сәтсіз болатын SIM карталары үшін уақытша 3G желісінде жүктеліп, тіркелгеннен кейін LTE желісіне қайта ауысу</string>
+    <string name="sim_slot">SIM ұясы</string>
+    <string name="sim_slot_summary">Қалаулы SIM ұясы:</string>
+    <string name="sim_slot_invalid">Жарамсыз</string>
+    <string name="logs">Модем журналдары</string>
+    <string name="logs_summary">Customization Selector диагностикалық журналдарын көру</string>
+</resources>

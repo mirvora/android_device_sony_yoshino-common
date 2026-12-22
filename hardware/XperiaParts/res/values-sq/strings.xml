@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">Cilësimet e performancës, ekranit me prekje, NFC dhe modemit</string>
+
+    <string name="perf_category">Performanca</string>
+    <string name="perf_profile">Profili i performancës</string>
+    <string name="perf_profile_failed">Profili i performancës nuk mund të ndryshohej</string>
+    <string name="perf_profile_performance_title">Profili i performancës</string>
+    <string name="perf_profile_performance_warning">Kjo i lejon bërthamat e mëdha të qëndrojnë në 2,46 GHz në vend të 2,04 GHz. Telefoni nxehet më shumë dhe tërheq më shumë rrymë nën ngarkesë, gjë që në një bateri të konsumuar mund të shkaktojë fikje të papritur në karikim të ulët. Mbrojtja për baterinë e ulët dhe mbrojtja termike mbeten aktive. Kthehuni te I balancuar ose Kursimi i baterisë nëse vëreni fikje të papritura.</string>
+    <string name="perf_profile_use_performance">Përdor Performancë</string>
+
+    <string-array name="perf_profile_entries">
+        <item>Kursimi i baterisë \u2014 Bërthamat e mëdha 1,57 GHz, GPU 515 MHz</item>
+        <item>I balancuar \u2014 Bërthamat e mëdha 2,04 GHz, GPU 670 MHz</item>
+        <item>Performancë \u2014 Bërthamat e mëdha 2,46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">Ekrani me prekje</string>
+    <string name="glove_mode">Modaliteti i dorezave</string>
+    <string name="glove_mode_summary">Rrit ndjeshmërinë e prekjes kur mbani doreza</string>
+    <string name="touch_power_saving">Kursimi i energjisë për prekjen</string>
+    <string name="touch_power_saving_summary">Ul shpeshtësinë e leximit të prekjes për të kursyer baterinë</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">Kontrolluesi NFC</string>
+    <string name="nfc_variant_auto_active">Zbulo automatikisht (aktiv: %1$s)</string>
+    <string name="nfc_reboot_title">Rinisni për ta zbatuar</string>
+    <string name="nfc_reboot_message">Drejtuesi NFC zgjidhet gjatë ndezjes, ndaj ky ndryshim hyn në fuqi pasi të rinisni telefonin.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>Zbulo automatikisht</item>
+        <item>NXP PN553 (global)</item>
+        <item>Sony CXD224x / FeliCa (Japoni)</item>
+    </string-array>
+
+    <string name="modem_ims_category">Modemi &amp; IMS</string>
+    <string name="modem_status_title">Gjendja e modemit</string>
+    <string name="modem_status_summary">Shiko përshtatjen aktive të operatorit dhe konfigurimin e modemit</string>
+    <string name="ims_title">Veçoritë IMS</string>
+    <string name="ims_summary">Aktivizo thirrjet VoLTE dhe Wi-Fi kur mbështeten nga operatori juaj</string>
+    <string name="ims_disable_title">Të çaktivizohen veçoritë IMS?</string>
+    <string name="ims_disable_message">Do të humbisni veçori specifike të operatorit si thirrjet VoLTE dhe Wi-Fi, dhe pajisja juaj do të kalojë në konfigurimin e parazgjedhur të modemit me të dhëna bazë celulare.</string>
+    <string name="ims_disable_button">Çaktivizo</string>
+    <string name="ims_enable_title">Të aktivizohen veçoritë IMS?</string>
+    <string name="ims_enable_message">Kjo i lejon pajisjes suaj të përdorë veçori specifike të operatorit si thirrjet VoLTE dhe Wi-Fi kur mbështeten nga operatori juaj.\n\nNëse gjendet një konfigurim modemi që përputhet me operatorin, ai do të zbatohet automatikisht pa rinisje.</string>
+    <string name="ims_enable_button">Aktivizo</string>
+    <string name="modem_title">Rizbato modemin në ndezje</string>
+    <string name="modem_summary">Zgjidhje alternative për operatorët konfigurimi i modemit IMS i të cilëve duhet të rizbatohet pas çdo rinisjeje</string>
+    <string name="sony_modem_notification">Njoftimi i ndezjes së modemit</string>
+    <string name="sony_modem_notification_summary">Shfaq njoftimin e gjendjes së Customization Selector pas ndezjes</string>
+    <string name="modem_switcher_activity">Ndërruesi i modemit</string>
+    <string name="modem_switcher_activity_summary">Zgjidhni manualisht një konfigurim modemi të operatorit</string>
+    <string name="network_switcher_service">Ndërruesi automatik i rrjetit</string>
+    <string name="ns_summary">Ndizet përkohësisht në 3G dhe kalon përsëri në LTE pas regjistrimit për kartat SIM ku lidhja fillestare LTE dështon</string>
+    <string name="sim_slot">Foleja SIM</string>
+    <string name="sim_slot_summary">Foleja SIM e preferuar:</string>
+    <string name="sim_slot_invalid">E pavlefshme</string>
+    <string name="logs">Regjistrat e modemit</string>
+    <string name="logs_summary">Shiko regjistrat diagnostikues të Customization Selector</string>
+</resources>

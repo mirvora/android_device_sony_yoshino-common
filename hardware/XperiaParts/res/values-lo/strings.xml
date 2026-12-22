@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="device_settings_summary">ການຕັ້ງຄ່າປະສິດທິພາບ, ໜ້າຈໍສຳຜັດ, NFC ແລະ ໂມເດັມ</string>
+
+    <string name="perf_category">ປະສິດທິພາບ</string>
+    <string name="perf_profile">ໂປຣໄຟລ໌ປະສິດທິພາບ</string>
+    <string name="perf_profile_failed">ບໍ່ສາມາດປ່ຽນໂປຣໄຟລ໌ປະສິດທິພາບໄດ້</string>
+    <string name="perf_profile_performance_title">ໂປຣໄຟລ໌ປະສິດທິພາບສູງ</string>
+    <string name="perf_profile_performance_warning">ນີ້ຊ່ວຍໃຫ້ແກນໃຫຍ່ເຮັດວຽກຢູ່ທີ່ 2.46 GHz ແທນ 2.04 GHz. ໂທລະສັບຈະຮ້ອນຂຶ້ນ ແລະ ໃຊ້ກະແສໄຟຫຼາຍຂຶ້ນເມື່ອເຮັດວຽກໜັກ, ເຊິ່ງຫາກແບັດເຕີຣີເສື່ອມແລ້ວອາດເຮັດໃຫ້ເຄື່ອງດັບກະທັນຫັນເມື່ອແບັດເຫຼືອໜ້ອຍ. ລະບົບປ້ອງກັນແບັດເຕີຣີຕ່ຳ ແລະ ຄວາມຮ້ອນຍັງຄົງເປີດໃຊ້ງານຢູ່. ກະລຸນາສະຫຼັບກັບໄປເປັນສົມດຸນ ຫຼື ປະຢັດແບັດເຕີຣີ ຫາກພົບອາການເຄື່ອງດັບ.</string>
+    <string name="perf_profile_use_performance">ໃຊ້ປະສິດທິພາບສູງ</string>
+
+    <string-array name="perf_profile_entries">
+        <item>ປະຢັດແບັດເຕີຣີ \u2014 ແກນໃຫຍ່ 1.57 GHz, GPU 515 MHz</item>
+        <item>ສົມດຸນ \u2014 ແກນໃຫຍ່ 2.04 GHz, GPU 670 MHz</item>
+        <item>ປະສິດທິພາບສູງ \u2014 ແກນໃຫຍ່ 2.46 GHz, GPU 670 MHz</item>
+    </string-array>
+
+    <string name="touchscreen_category">ໜ້າຈໍສຳຜັດ</string>
+    <string name="glove_mode">ໂໝດຖົງມື</string>
+    <string name="glove_mode_summary">ເພີ່ມຄວາມໄວຕໍ່ການສຳຜັດເມື່ອໃສ່ຖົງມື</string>
+    <string name="touch_power_saving">ປະຢັດພະລັງງານການສຳຜັດ</string>
+    <string name="touch_power_saving_summary">ຫຼຸດອັດຕາການຕອບສະໜອງການສຳຜັດເພື່ອປະຢັດແບັດເຕີຣີ</string>
+
+    <string name="nfc_category">NFC</string>
+    <string name="nfc_variant">ຕົວຄວບຄຸມ NFC</string>
+    <string name="nfc_variant_auto_active">ກວດຈັບອັດຕະໂນມັດ (ກຳລັງໃຊ້: %1$s)</string>
+    <string name="nfc_reboot_title">ຣີສະຕາດເພື່ອນຳໃຊ້</string>
+    <string name="nfc_reboot_message">ໄດຣເວີ NFC ຈະຖືກເລືອກຕອນເປີດເຄື່ອງ, ດັ່ງນັ້ນການປ່ຽນແປງນີ້ຈະມີຜົນຫຼັງຈາກທ່ານຣີສະຕາດໂທລະສັບ.</string>
+
+    <string-array name="nfc_variant_entries">
+        <item>ກວດຈັບອັດຕະໂນມັດ</item>
+        <item>NXP PN553 (ສາກົນ)</item>
+        <item>Sony CXD224x / FeliCa (ຍີ່ປຸ່ນ)</item>
+    </string-array>
+
+    <string name="modem_ims_category">ໂມເດັມ ແລະ IMS</string>
+    <string name="modem_status_title">ສະຖານະໂມເດັມ</string>
+    <string name="modem_status_summary">ເບິ່ງການປັບແຕ່ງຜູ້ໃຫ້ບໍລິການ ແລະ ການຕັ້ງຄ່າໂມເດັມທີ່ກຳລັງໃຊ້ງານ</string>
+    <string name="ims_title">ຄຸນສົມບັດ IMS</string>
+    <string name="ims_summary">ເປີດໃຊ້ VoLTE ແລະ ການໂທຜ່ານ Wi-Fi ເມື່ອຜູ້ໃຫ້ບໍລິການເຄືອຂ່າຍຮອງຮັບ</string>
+    <string name="ims_disable_title">ປິດໃຊ້ງານຄຸນສົມບັດ IMS ບໍ?</string>
+    <string name="ims_disable_message">ທ່ານຈະສູນເສຍຄຸນສົມບັດສະເພາະຂອງຜູ້ໃຫ້ບໍລິການ ເຊັ່ນ VoLTE ແລະ ການໂທຜ່ານ Wi-Fi, ແລະ ອຸປະກອນຂອງທ່ານຈະປ່ຽນໄປໃຊ້ການຕັ້ງຄ່າໂມເດັມເລີ່ມຕົ້ນທີ່ມີພຽງຂໍ້ມູນມືຖືພື້ນຖານ.</string>
+    <string name="ims_disable_button">ປິດໃຊ້ງານ</string>
+    <string name="ims_enable_title">ເປີດໃຊ້ງານຄຸນສົມບັດ IMS ບໍ?</string>
+    <string name="ims_enable_message">ນີ້ຊ່ວຍໃຫ້ອຸປະກອນຂອງທ່ານໃຊ້ຄຸນສົມບັດສະເພາະຂອງຜູ້ໃຫ້ບໍລິການ ເຊັ່ນ VoLTE ແລະ ການໂທຜ່ານ Wi-Fi ເມື່ອຜູ້ໃຫ້ບໍລິການຮອງຮັບ.\n\nຫາກພົບການຕັ້ງຄ່າໂມເດັມທີ່ກົງກັບຜູ້ໃຫ້ບໍລິການ, ລະບົບຈະນຳໃຊ້ໂດຍອັດຕະໂນມັດໂດຍບໍ່ຕ້ອງຣີສະຕາດ.</string>
+    <string name="ims_enable_button">ເປີດໃຊ້ງານ</string>
+    <string name="modem_title">ນຳໃຊ້ໂມເດັມຄືນໃໝ່ຕອນເປີດເຄື່ອງ</string>
+    <string name="modem_summary">ວິທີແກ້ໄຂສຳລັບຜູ້ໃຫ້ບໍລິການທີ່ຕ້ອງນຳໃຊ້ການຕັ້ງຄ່າໂມເດັມ IMS ຄືນໃໝ່ຫຼັງຈາກຣີສະຕາດທຸກຄັ້ງ</string>
+    <string name="sony_modem_notification">ການແຈ້ງເຕືອນເປີດເຄື່ອງໂມເດັມ</string>
+    <string name="sony_modem_notification_summary">ສະແດງການແຈ້ງເຕືອນສະຖານະ Customization Selector ຫຼັງຈາກເປີດເຄື່ອງ</string>
+    <string name="modem_switcher_activity">ຕົວສະຫຼັບໂມເດັມ</string>
+    <string name="modem_switcher_activity_summary">ເລືອກການຕັ້ງຄ່າໂມເດັມຂອງຜູ້ໃຫ້ບໍລິການດ້ວຍຕົນເອງ</string>
+    <string name="network_switcher_service">ຕົວສະຫຼັບເຄືອຂ່າຍອັດຕະໂນມັດ</string>
+    <string name="ns_summary">ເປີດເຄື່ອງໃນ 3G ຊົ່ວຄາວແລ້ວສະຫຼັບກັບໄປເປັນ LTE ຫຼັງຈາກລົງທະບຽນເຄືອຂ່າຍ ສຳລັບ SIM ທີ່ເຊື່ອມຕໍ່ LTE ເບື້ອງຕົ້ນບໍ່ສຳເລັດ</string>
+    <string name="sim_slot">ຊ່ອງໃສ່ SIM</string>
+    <string name="sim_slot_summary">ຊ່ອງໃສ່ SIM ທີ່ຕ້ອງການ:</string>
+    <string name="sim_slot_invalid">ບໍ່ຖືກຕ້ອງ</string>
+    <string name="logs">ບັນທຶກໂມເດັມ</string>
+    <string name="logs_summary">ເບິ່ງບັນທຶກການວິນິດໄສຂອງ Customization Selector</string>
+</resources>
