@@ -53,7 +53,12 @@ public class EventReceiver extends BroadcastReceiver {
         if ("android.telephony.action.CARRIER_CONFIG_CHANGED".equals(action)) {
             SimTrayObserver.ensureStarted(context);
             if (ModemHotApplier.isApplying()) {
-                CSLog.d(TAG, "Carrier config changed ignored while modem hot-apply is in progress");
+                if (subID != SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+                    CSLog.d(TAG, "Carrier config changed deferred until modem operation completes");
+                    ModemHotApplier.markPendingEvaluation();
+                } else {
+                    CSLog.d(TAG, "Carrier config changed ignored while modem hot-apply is in progress");
+                }
                 return;
             }
             if (subID == SubscriptionManager.INVALID_SUBSCRIPTION_ID) {

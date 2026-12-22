@@ -20,6 +20,7 @@ import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
+import java.util.concurrent.atomic.AtomicInteger;
 
 /**
  * Applies a queued Sony modem configuration live without rebooting Android.
@@ -48,6 +49,7 @@ public final class ModemHotApplier {
     private static final long INIT_HOT_APPLY_TIMEOUT_MS = 15000;
     private static final long INIT_POLL_INTERVAL_MS = 100;
     private static final long MODEM_BOOT_SETTLE_MS = 1800;
+    private static final long REPROBE_SETTLE_MS = 800;
     private static final long WLAN_FW_MIN_SETTLE_MS = 8500;
     private static final long WLAN_RESTART_CALLBACK_TIMEOUT_MS = 9000;
     private static final long AIRPLANE_RESTORE_TIMEOUT_MS = 3000;
@@ -56,6 +58,8 @@ public final class ModemHotApplier {
 
     private static final AtomicBoolean sApplying = new AtomicBoolean(false);
     private static final AtomicBoolean sPendingWifiRestore = new AtomicBoolean(false);
+    private static final AtomicBoolean sPendingEvaluation = new AtomicBoolean(false);
+    private static final AtomicInteger sOperationGeneration = new AtomicInteger(0);
 
     public interface Callback {
         void onComplete(boolean success);
@@ -66,6 +70,23 @@ public final class ModemHotApplier {
 
     public static boolean isApplying() {
         return sApplying.get();
+    }
+
+    public static void markPendingEvaluation() {
+        sPendingEvaluation.set(true);
+    }
+
+    private static void triggerPendingEvaluationIfNeeded(Context appContext) {
+        if (sPendingEvaluation.getAndSet(false)) {
+            CSLog.i(TAG, "Re-triggering deferred carrier bundle evaluation after modem operation");
+            try {
+                Intent service = new Intent(appContext, CustomizationSelectorService.class);
+                service.setAction("evaluate_action");
+                appContext.startService(service);
+            } catch (Exception e) {
+                CSLog.w(TAG, "Failed to start deferred carrier bundle evaluation: " + e);
+            }
+        }
     }
 
     public static boolean isCallActive(Context context) {
@@ -108,6 +129,8 @@ public final class ModemHotApplier {
             return;
         }
 
+        final int opGen = sOperationGeneration.incrementAndGet();
+        sPendingEvaluation.set(false);
         final WifiManager wifiManager = appContext.getSystemService(WifiManager.class);
         final boolean wifiWasEnabled = (wifiManager != null && wifiManager.isWifiEnabled())
                 || sPendingWifiRestore.getAndSet(false);
@@ -135,7 +158,7 @@ public final class ModemHotApplier {
                 CSLog.i(TAG, "Init SIM reprobe completed");
             }
             SystemProperties.set(PROP_HOT_APPLY_REQ, STATE_IDLE);
-            sleepUninterruptibly(MODEM_BOOT_SETTLE_MS);
+            sleepUninterruptibly(REPROBE_SETTLE_MS);
         } catch (Exception e) {
             CSLog.e(TAG, "Exception during SIM reprobe", e);
         } finally {
@@ -148,6 +171,7 @@ public final class ModemHotApplier {
             // Release sApplying BEFORE waiting for WLAN settle so CARRIER_CONFIG_CHANGED
             // from the newly detected SIM can immediately hot-swap the carrier modem.
             sApplying.set(false);
+            triggerPendingEvaluationIfNeeded(appContext);
         }
 
         if (wifiWasEnabled && wifiManager != null) {
@@ -160,9 +184,11 @@ public final class ModemHotApplier {
                         sleepUninterruptibly(remaining);
                     }
                 }
-                // Only restore Wi-Fi here if a carrier modem hot-apply did not take over.
-                if (!sApplying.get() && sPendingWifiRestore.compareAndSet(true, false)) {
-                    enableWifiWithRetry(appContext, wifiManager);
+                // Only restore Wi-Fi here if no newer modem operation took over.
+                if (sOperationGeneration.get() == opGen
+                        && !sApplying.get()
+                        && sPendingWifiRestore.compareAndSet(true, false)) {
+                    enableWifiWithRetry(appContext, wifiManager, opGen);
                 }
             }, "ModemSimReprobeWifiRestore").start();
         }
@@ -190,6 +216,8 @@ public final class ModemHotApplier {
             return false;
         }
 
+        final int opGen = sOperationGeneration.incrementAndGet();
+        sPendingEvaluation.set(false);
         final Context appContext = context.getApplicationContext();
         final WifiManager wifiManager = appContext.getSystemService(WifiManager.class);
         final ConnectivityManager connectivityManager =
@@ -298,7 +326,7 @@ public final class ModemHotApplier {
                             sleepUninterruptibly(remaining);
                         }
                     }
-                    enableWifiWithRetry(appContext, wifiManager);
+                    enableWifiWithRetry(appContext, wifiManager, opGen);
                 } catch (Exception e) {
                     CSLog.e(TAG, "Failed to restore Wi-Fi state", e);
                 } finally {
@@ -322,11 +350,16 @@ public final class ModemHotApplier {
                     CSLog.w(TAG, "Failed to update status notification: " + e);
                 }
             }
+            triggerPendingEvaluationIfNeeded(appContext);
         }
     }
 
-    private static void enableWifiWithRetry(Context context, WifiManager wifiManager) {
+    private static void enableWifiWithRetry(Context context, WifiManager wifiManager, int opGen) {
         for (int attempt = 1; attempt <= WIFI_ENABLE_MAX_ATTEMPTS; attempt++) {
+            if (sOperationGeneration.get() != opGen) {
+                CSLog.d(TAG, "Aborting Wi-Fi restore; newer modem operation started");
+                return;
+            }
             if (wifiManager.getWifiState() == WifiManager.WIFI_STATE_ENABLED) {
                 return;
             }

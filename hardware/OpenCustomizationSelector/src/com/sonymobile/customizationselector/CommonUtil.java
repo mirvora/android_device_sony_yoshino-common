@@ -42,25 +42,30 @@ public class CommonUtil {
     }
 
     public static int getDefaultSubId(Context context) {
-        int subscriptionId;
         int defaultDataSubscriptionId = SubscriptionManager.getDefaultDataSubscriptionId();
+        SubscriptionManager sm = context.getSystemService(SubscriptionManager.class);
+        List<SubscriptionInfo> activeSubscriptionInfoList =
+                (sm != null) ? sm.getActiveSubscriptionInfoList() : null;
 
-        if (!SubscriptionManager.isUsableSubIdValue(defaultDataSubscriptionId)) {
-            List<SubscriptionInfo> activeSubscriptionInfoList = context.getSystemService(SubscriptionManager.class)
-                    .getActiveSubscriptionInfoList();
-            if (activeSubscriptionInfoList != null) {
+        if (activeSubscriptionInfoList != null && !activeSubscriptionInfoList.isEmpty()) {
+            if (SubscriptionManager.isUsableSubIdValue(defaultDataSubscriptionId)) {
                 for (SubscriptionInfo subscriptionInfo : activeSubscriptionInfoList) {
-                    if (SubscriptionManager.isUsableSubIdValue(subscriptionInfo.getSubscriptionId())) {
-                        subscriptionId = subscriptionInfo.getSubscriptionId();
-                        CSLog.d(TAG, "getDefaultSubId: " + subscriptionId);
-                        return subscriptionId;
+                    if (subscriptionInfo.getSubscriptionId() == defaultDataSubscriptionId) {
+                        CSLog.d(TAG, "getDefaultSubId: " + defaultDataSubscriptionId);
+                        return defaultDataSubscriptionId;
                     }
                 }
             }
+            for (SubscriptionInfo subscriptionInfo : activeSubscriptionInfoList) {
+                if (SubscriptionManager.isUsableSubIdValue(subscriptionInfo.getSubscriptionId())) {
+                    int subscriptionId = subscriptionInfo.getSubscriptionId();
+                    CSLog.d(TAG, "getDefaultSubId (active fallback): " + subscriptionId);
+                    return subscriptionId;
+                }
+            }
         }
-        subscriptionId = defaultDataSubscriptionId;
-        CSLog.d(TAG, "getDefaultSubId: " + subscriptionId);
-        return subscriptionId;
+        CSLog.d(TAG, "getDefaultSubId: " + defaultDataSubscriptionId);
+        return defaultDataSubscriptionId;
     }
 
     public static boolean isDefaultDataSlot(Context context, int subID) {
