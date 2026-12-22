@@ -53,6 +53,7 @@ public class EventReceiver extends BroadcastReceiver {
         if ("android.telephony.action.CARRIER_CONFIG_CHANGED".equals(action)) {
             SimTrayObserver.ensureStarted(context);
             if (subID != SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+                ModemHotApplier.syncActiveDataSubId(context, subID);
                 ModemHotApplier.refreshCarrierNetworkChange(context, subID);
             }
             if (ModemHotApplier.isApplying()) {

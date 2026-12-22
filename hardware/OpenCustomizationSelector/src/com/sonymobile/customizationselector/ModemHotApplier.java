@@ -28,10 +28,10 @@ import java.util.concurrent.atomic.AtomicInteger;
  * without toggling Aeroplane Mode, and without disabling Wi-Fi or Bluetooth.
  *
  * Uses TelephonyManager.setSimPowerStateForSlot for UICC-only SIM tray
- * reprobing, RADIO_POWER_REASON_CARRIER for fast cellular-only pre-detach
- * before modem reloads, and TelephonyRegistryManager.notifyCarrierNetworkChange
- * so SystemUI displays the smooth carrier-switching indicator instead of the
- * '!' no-service cutout during hot swaps.
+ * reprobing, TelephonyRegistryManager.notifyCarrierNetworkChange so SystemUI
+ * displays the smooth carrier-switching indicator instead of the '!' cutout
+ * during hot swaps, and TelephonyRegistryManager.notifyActiveDataSubIdChanged
+ * so SystemUI never gets stuck on a stale activeDataSubId (-1) after a swap.
  */
 public final class ModemHotApplier {
 
@@ -50,11 +50,11 @@ public final class ModemHotApplier {
     private static final long UICC_POWER_UP_INITIAL_DELAY_MS = 250;
     private static final long UICC_SETTLE_TIMEOUT_MS = 3000;
     private static final long UICC_SETTLE_POLL_MS = 150;
-    private static final long RADIO_PRE_DETACH_DELAY_MS = 500;
     private static final long INIT_HOT_APPLY_TIMEOUT_MS = 15000;
     private static final long INIT_POLL_INTERVAL_MS = 100;
     private static final long MODEM_BOOT_SETTLE_MS = 1200;
     private static final long REPROBE_SETTLE_MS = 400;
+    private static final long CARRIER_CHANGE_MIN_HOLD_MS = 3000;
     private static final long CARRIER_CHANGE_UI_TIMEOUT_MS = 35000;
 
     private static final AtomicBoolean sApplying = new AtomicBoolean(false);
@@ -66,6 +66,7 @@ public final class ModemHotApplier {
     private static TelephonyManager sRegisteredTm;
     private static ServiceStateMonitor sServiceStateMonitor;
     private static int sCarrierChangeSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+    private static long sCarrierChangeStartedAtMs;
     private static Runnable sCarrierChangeTimeoutRunnable;
 
     private static final class ServiceStateMonitor extends TelephonyCallback
@@ -81,8 +82,13 @@ public final class ModemHotApplier {
             if (!sCarrierChangeActive.get() || sApplying.get()) {
                 return;
             }
+            if ((SystemClock.elapsedRealtime() - sCarrierChangeStartedAtMs)
+                    < CARRIER_CHANGE_MIN_HOLD_MS) {
+                return;
+            }
             if (isWwanRegistered(serviceState)) {
                 CSLog.i(TAG, "WWAN registered after hot swap; clearing carrier-change indicator");
+                syncActiveDataSubId(mAppContext, CommonUtil.getDefaultSubId(mAppContext));
                 endCarrierNetworkChange(mAppContext);
             }
         }
@@ -108,6 +114,32 @@ public final class ModemHotApplier {
     }
 
     /**
+     * Synchronises TelephonyRegistry's active data subscription ID after a SIM
+     * hot swap. On legacy RadioConfig HAL 1.x devices, PhoneSwitcher's
+     * SET_PREFERRED_DATA_MODEM fails and leaves TelephonyRegistry.mActiveDataSubId
+     * at -1, causing SystemUI to display a permanent '!' on the signal icon even
+     * when cellular data is connected and validated.
+     */
+    public static void syncActiveDataSubId(Context context, int subId) {
+        if (context == null || !SubscriptionManager.isUsableSubIdValue(subId)) {
+            return;
+        }
+        try {
+            if (!CommonUtil.isDefaultDataSlot(context, subId)) {
+                return;
+            }
+            TelephonyRegistryManager trm =
+                    context.getSystemService(TelephonyRegistryManager.class);
+            if (trm != null) {
+                trm.notifyActiveDataSubIdChanged(subId);
+                CSLog.d(TAG, "Synced TelephonyRegistry activeDataSubId=" + subId);
+            }
+        } catch (Exception e) {
+            CSLog.w(TAG, "Failed to sync activeDataSubId: " + e);
+        }
+    }
+
+    /**
      * Activates AOSP's carrier-network-change status-bar indicator so SystemUI
      * shows the smooth carrier-switching animation instead of '!' during a SIM
      * swap or modem reload. Automatically clears once WWAN registers or after
@@ -118,6 +150,7 @@ public final class ModemHotApplier {
             return;
         }
         final Context appContext = context.getApplicationContext();
+        sCarrierChangeStartedAtMs = SystemClock.elapsedRealtime();
         sCarrierChangeActive.set(true);
         int subId = CommonUtil.getDefaultSubId(appContext);
         updateCarrierNetworkChangeUi(appContext, subId, true);
@@ -143,6 +176,7 @@ public final class ModemHotApplier {
         if (!sCarrierChangeActive.getAndSet(false)) {
             return;
         }
+        syncActiveDataSubId(appContext, CommonUtil.getDefaultSubId(appContext));
         synchronized (sUiLock) {
             unregisterServiceStateMonitorLocked();
             if (sCarrierChangeTimeoutRunnable != null) {
@@ -476,26 +510,12 @@ public final class ModemHotApplier {
 
         sPendingEvaluation.set(false);
         final Context appContext = context.getApplicationContext();
-        final TelephonyManager tm = appContext.getSystemService(TelephonyManager.class);
-        boolean radioPoweredDown = false;
         boolean success = false;
 
         beginCarrierNetworkChange(appContext);
 
         try {
             CSLog.i(TAG, "Starting zero-reboot hot modem apply (no Aeroplane Mode / Wi-Fi / BT toggle)");
-
-            // Gracefully detach cellular RF only (no Aeroplane Mode, Wi-Fi, or BT)
-            // so MPSS shuts down cleanly without hitting a 5 s LTE detach timeout.
-            if (tm != null) {
-                try {
-                    tm.requestRadioPowerOffForReason(TelephonyManager.RADIO_POWER_REASON_CARRIER);
-                    radioPoweredDown = true;
-                    sleepUninterruptibly(RADIO_PRE_DETACH_DELAY_MS);
-                } catch (Exception e) {
-                    CSLog.w(TAG, "Cellular-only radio pre-detach skipped: " + e);
-                }
-            }
 
             // Reset request/state cleanly before issuing a new apply trigger so
             // init always observes a fresh transition to "apply".
@@ -527,14 +547,6 @@ public final class ModemHotApplier {
                 }
             } catch (Exception e) {
                 CSLog.w(TAG, "Failed to reset hot-apply request property to idle: " + e);
-            }
-
-            if (radioPoweredDown && tm != null) {
-                try {
-                    tm.clearRadioPowerOffForReason(TelephonyManager.RADIO_POWER_REASON_CARRIER);
-                } catch (Exception e) {
-                    CSLog.e(TAG, "Failed to restore cellular radio power", e);
-                }
             }
 
             sApplying.set(false);
