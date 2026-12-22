@@ -52,6 +52,9 @@ public class EventReceiver extends BroadcastReceiver {
         String action = intent.getAction();
         if ("android.telephony.action.CARRIER_CONFIG_CHANGED".equals(action)) {
             SimTrayObserver.ensureStarted(context);
+            if (subID != SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
+                ModemHotApplier.refreshCarrierNetworkChange(context, subID);
+            }
             if (ModemHotApplier.isApplying()) {
                 if (subID != SubscriptionManager.INVALID_SUBSCRIPTION_ID) {
                     CSLog.d(TAG, "Carrier config changed deferred until modem operation completes");

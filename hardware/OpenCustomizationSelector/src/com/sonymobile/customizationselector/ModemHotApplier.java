@@ -6,10 +6,18 @@ import android.os.Handler;
 import android.os.Looper;
 import android.os.SystemClock;
 import android.os.SystemProperties;
+import android.telephony.AccessNetworkConstants;
+import android.telephony.NetworkRegistrationInfo;
+import android.telephony.ServiceState;
+import android.telephony.SubscriptionInfo;
+import android.telephony.SubscriptionManager;
+import android.telephony.TelephonyCallback;
 import android.telephony.TelephonyManager;
+import android.telephony.TelephonyRegistryManager;
 import android.text.TextUtils;
 
 import java.io.IOException;
+import java.util.List;
 import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -19,10 +27,11 @@ import java.util.concurrent.atomic.AtomicInteger;
  * Applies a queued Sony modem configuration live without rebooting Android,
  * without toggling Aeroplane Mode, and without disabling Wi-Fi or Bluetooth.
  *
- * For physical SIM tray insertions, attempts a UICC-only power cycle via
- * {@link TelephonyManager#setSimPowerStateForSlot} first (zero MPSS reset and
- * zero Wi-Fi interruption), falling back to a modem-subsystem reprobe only if
- * the UICC remains unreadable.
+ * Uses TelephonyManager.setSimPowerStateForSlot for UICC-only SIM tray
+ * reprobing, RADIO_POWER_REASON_CARRIER for fast cellular-only pre-detach
+ * before modem reloads, and TelephonyRegistryManager.notifyCarrierNetworkChange
+ * so SystemUI displays the smooth carrier-switching indicator instead of the
+ * '!' no-service cutout during hot swaps.
  */
 public final class ModemHotApplier {
 
@@ -36,18 +45,48 @@ public final class ModemHotApplier {
     private static final String STATE_REPROBE = "reprobe";
     private static final String STATE_DONE = "done";
 
-    private static final long UICC_POWER_TIMEOUT_MS = 4000;
-    private static final long UICC_POWER_OFF_HOLD_MS = 500;
-    private static final long UICC_POWER_UP_INITIAL_DELAY_MS = 1000;
-    private static final long UICC_SETTLE_TIMEOUT_MS = 3500;
-    private static final long UICC_SETTLE_POLL_MS = 250;
+    private static final long UICC_POWER_TIMEOUT_MS = 3500;
+    private static final long UICC_POWER_OFF_HOLD_MS = 150;
+    private static final long UICC_POWER_UP_INITIAL_DELAY_MS = 250;
+    private static final long UICC_SETTLE_TIMEOUT_MS = 3000;
+    private static final long UICC_SETTLE_POLL_MS = 150;
+    private static final long RADIO_PRE_DETACH_DELAY_MS = 500;
     private static final long INIT_HOT_APPLY_TIMEOUT_MS = 15000;
     private static final long INIT_POLL_INTERVAL_MS = 100;
-    private static final long MODEM_BOOT_SETTLE_MS = 1800;
-    private static final long REPROBE_SETTLE_MS = 800;
+    private static final long MODEM_BOOT_SETTLE_MS = 1200;
+    private static final long REPROBE_SETTLE_MS = 400;
+    private static final long CARRIER_CHANGE_UI_TIMEOUT_MS = 35000;
 
     private static final AtomicBoolean sApplying = new AtomicBoolean(false);
     private static final AtomicBoolean sPendingEvaluation = new AtomicBoolean(false);
+    private static final AtomicBoolean sCarrierChangeActive = new AtomicBoolean(false);
+
+    private static final Object sUiLock = new Object();
+    private static final Handler sMainHandler = new Handler(Looper.getMainLooper());
+    private static TelephonyManager sRegisteredTm;
+    private static ServiceStateMonitor sServiceStateMonitor;
+    private static int sCarrierChangeSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+    private static Runnable sCarrierChangeTimeoutRunnable;
+
+    private static final class ServiceStateMonitor extends TelephonyCallback
+            implements TelephonyCallback.ServiceStateListener {
+        private final Context mAppContext;
+
+        ServiceStateMonitor(Context appContext) {
+            mAppContext = appContext;
+        }
+
+        @Override
+        public void onServiceStateChanged(ServiceState serviceState) {
+            if (!sCarrierChangeActive.get() || sApplying.get()) {
+                return;
+            }
+            if (isWwanRegistered(serviceState)) {
+                CSLog.i(TAG, "WWAN registered after hot swap; clearing carrier-change indicator");
+                endCarrierNetworkChange(mAppContext);
+            }
+        }
+    }
 
     public interface Callback {
         void onComplete(boolean success);
@@ -62,6 +101,170 @@ public final class ModemHotApplier {
 
     public static void markPendingEvaluation() {
         sPendingEvaluation.set(true);
+    }
+
+    public static boolean isCarrierChangeActive() {
+        return sCarrierChangeActive.get();
+    }
+
+    /**
+     * Activates AOSP's carrier-network-change status-bar indicator so SystemUI
+     * shows the smooth carrier-switching animation instead of '!' during a SIM
+     * swap or modem reload. Automatically clears once WWAN registers or after
+     * CARRIER_CHANGE_UI_TIMEOUT_MS.
+     */
+    public static void beginCarrierNetworkChange(Context context) {
+        if (context == null) {
+            return;
+        }
+        final Context appContext = context.getApplicationContext();
+        sCarrierChangeActive.set(true);
+        int subId = CommonUtil.getDefaultSubId(appContext);
+        updateCarrierNetworkChangeUi(appContext, subId, true);
+    }
+
+    /**
+     * Re-asserts the carrier-network-change indicator for a newly loaded
+     * subscription ID (e.g. after swapping SIMs changes subId 2 -> 3) and
+     * binds the WWAN ServiceState listener to that subscription.
+     */
+    public static void refreshCarrierNetworkChange(Context context, int subId) {
+        if (context == null || !sCarrierChangeActive.get()) {
+            return;
+        }
+        updateCarrierNetworkChangeUi(context.getApplicationContext(), subId, true);
+    }
+
+    public static void endCarrierNetworkChange(Context context) {
+        if (context == null) {
+            return;
+        }
+        final Context appContext = context.getApplicationContext();
+        if (!sCarrierChangeActive.getAndSet(false)) {
+            return;
+        }
+        synchronized (sUiLock) {
+            unregisterServiceStateMonitorLocked();
+            if (sCarrierChangeTimeoutRunnable != null) {
+                sMainHandler.removeCallbacks(sCarrierChangeTimeoutRunnable);
+                sCarrierChangeTimeoutRunnable = null;
+            }
+            int subId = sCarrierChangeSubId;
+            sCarrierChangeSubId = SubscriptionManager.INVALID_SUBSCRIPTION_ID;
+            notifyRegistryCarrierChange(appContext, subId, false);
+        }
+    }
+
+    private static void updateCarrierNetworkChangeUi(Context appContext, int subId, boolean active) {
+        synchronized (sUiLock) {
+            if (!active) {
+                endCarrierNetworkChange(appContext);
+                return;
+            }
+            sCarrierChangeSubId = subId;
+            notifyRegistryCarrierChange(appContext, subId, true);
+
+            if (sCarrierChangeTimeoutRunnable != null) {
+                sMainHandler.removeCallbacks(sCarrierChangeTimeoutRunnable);
+            }
+            sCarrierChangeTimeoutRunnable = () -> {
+                CSLog.d(TAG, "Carrier-change UI timeout elapsed; clearing indicator");
+                endCarrierNetworkChange(appContext);
+            };
+            sMainHandler.postDelayed(sCarrierChangeTimeoutRunnable, CARRIER_CHANGE_UI_TIMEOUT_MS);
+
+            registerServiceStateMonitorLocked(appContext, subId);
+        }
+    }
+
+    private static void notifyRegistryCarrierChange(Context appContext, int subId, boolean active) {
+        try {
+            TelephonyRegistryManager trm =
+                    appContext.getSystemService(TelephonyRegistryManager.class);
+            if (trm == null) {
+                return;
+            }
+            TelephonyManager tm = appContext.getSystemService(TelephonyManager.class);
+            int slotCount = (tm != null) ? Math.max(1, tm.getActiveModemCount()) : 1;
+            SubscriptionManager sm = appContext.getSystemService(SubscriptionManager.class);
+            List<SubscriptionInfo> activeSubs =
+                    (sm != null) ? sm.getActiveSubscriptionInfoList() : null;
+
+            boolean notifiedSpecific = false;
+            if (activeSubs != null) {
+                for (SubscriptionInfo info : activeSubs) {
+                    int sId = info.getSubscriptionId();
+                    int slot = info.getSimSlotIndex();
+                    if (SubscriptionManager.isUsableSubIdValue(sId) && slot >= 0) {
+                        trm.notifyCarrierNetworkChange(slot, sId, active);
+                        notifiedSpecific = true;
+                    }
+                }
+            }
+            if (SubscriptionManager.isUsableSubIdValue(subId)) {
+                int slot = SubscriptionManager.getSlotIndex(subId);
+                if (slot < 0) {
+                    slot = 0;
+                }
+                trm.notifyCarrierNetworkChange(slot, subId, active);
+                notifiedSpecific = true;
+            }
+            if (!notifiedSpecific) {
+                for (int slot = 0; slot < slotCount; slot++) {
+                    trm.notifyCarrierNetworkChange(
+                            slot, SubscriptionManager.INVALID_SUBSCRIPTION_ID, active);
+                }
+            }
+            CSLog.d(TAG, "notifyCarrierNetworkChange(subId=" + subId + ", active=" + active + ")");
+        } catch (Exception e) {
+            CSLog.w(TAG, "notifyCarrierNetworkChange failed: " + e);
+        }
+    }
+
+    private static void registerServiceStateMonitorLocked(Context appContext, int subId) {
+        unregisterServiceStateMonitorLocked();
+        TelephonyManager baseTm = appContext.getSystemService(TelephonyManager.class);
+        if (baseTm == null) {
+            return;
+        }
+        TelephonyManager targetTm = SubscriptionManager.isUsableSubIdValue(subId)
+                ? baseTm.createForSubscriptionId(subId) : baseTm;
+        ServiceStateMonitor monitor = new ServiceStateMonitor(appContext);
+        try {
+            targetTm.registerTelephonyCallback(sMainHandler::post, monitor);
+            sRegisteredTm = targetTm;
+            sServiceStateMonitor = monitor;
+        } catch (Exception e) {
+            CSLog.w(TAG, "Failed to register ServiceStateMonitor: " + e);
+        }
+    }
+
+    private static void unregisterServiceStateMonitorLocked() {
+        if (sRegisteredTm != null && sServiceStateMonitor != null) {
+            try {
+                sRegisteredTm.unregisterTelephonyCallback(sServiceStateMonitor);
+            } catch (Exception ignored) {
+            }
+        }
+        sRegisteredTm = null;
+        sServiceStateMonitor = null;
+    }
+
+    private static boolean isWwanRegistered(ServiceState ss) {
+        if (ss == null) {
+            return false;
+        }
+        if (ss.getState() == ServiceState.STATE_IN_SERVICE) {
+            return true;
+        }
+        NetworkRegistrationInfo psWwan = ss.getNetworkRegistrationInfo(
+                NetworkRegistrationInfo.DOMAIN_PS, AccessNetworkConstants.TRANSPORT_TYPE_WWAN);
+        if (psWwan != null && psWwan.isRegistered()) {
+            return true;
+        }
+        NetworkRegistrationInfo csWwan = ss.getNetworkRegistrationInfo(
+                NetworkRegistrationInfo.DOMAIN_CS, AccessNetworkConstants.TRANSPORT_TYPE_WWAN);
+        return csWwan != null && csWwan.isRegistered();
     }
 
     private static void triggerPendingEvaluationIfNeeded(Context appContext) {
@@ -89,11 +292,10 @@ public final class ModemHotApplier {
 
     public static void applyAsync(Context context, String expectedModemPath, Callback callback) {
         final Context appContext = context.getApplicationContext();
-        final Handler mainHandler = new Handler(Looper.getMainLooper());
         new Thread(() -> {
             boolean result = applySync(appContext, expectedModemPath);
             if (callback != null) {
-                mainHandler.post(() -> callback.onComplete(result));
+                sMainHandler.post(() -> callback.onComplete(result));
             }
         }, "ModemHotApplier").start();
     }
@@ -117,10 +319,15 @@ public final class ModemHotApplier {
         }
 
         sPendingEvaluation.set(false);
+        beginCarrierNetworkChange(appContext);
 
         try {
             if (tryUiccPowerCycle(appContext)) {
                 CSLog.i(TAG, "Zero-disruption UICC power cycle succeeded");
+                TelephonyManager tm = appContext.getSystemService(TelephonyManager.class);
+                if (tm != null && tm.getSimState() == TelephonyManager.SIM_STATE_ABSENT) {
+                    endCarrierNetworkChange(appContext);
+                }
                 return;
             }
 
@@ -244,9 +451,10 @@ public final class ModemHotApplier {
      * Synchronously hot-applies the modem configuration queued in MiscTA.
      * Must not be called on the main thread.
      *
-     * Does not toggle Aeroplane Mode, Wi-Fi, or Bluetooth; kernel icnss/qcacld
-     * SSR transparently recovers the MPSS WLAN PD whilst Android keeps Wi-Fi
-     * enabled and Bluetooth stays completely uninterrupted.
+     * Does not toggle Aeroplane Mode, Wi-Fi, or Bluetooth. Uses cellular-only
+     * RADIO_POWER_REASON_CARRIER pre-detach so MPSS shuts down rapidly without
+     * waiting for an active LTE detach timeout, and keeps SystemUI's carrier
+     * network change indicator active until WWAN re-registers.
      *
      * @param context           application or service context
      * @param expectedModemPath optional full path expected in modem_switcher_status
@@ -268,10 +476,26 @@ public final class ModemHotApplier {
 
         sPendingEvaluation.set(false);
         final Context appContext = context.getApplicationContext();
+        final TelephonyManager tm = appContext.getSystemService(TelephonyManager.class);
+        boolean radioPoweredDown = false;
         boolean success = false;
+
+        beginCarrierNetworkChange(appContext);
 
         try {
             CSLog.i(TAG, "Starting zero-reboot hot modem apply (no Aeroplane Mode / Wi-Fi / BT toggle)");
+
+            // Gracefully detach cellular RF only (no Aeroplane Mode, Wi-Fi, or BT)
+            // so MPSS shuts down cleanly without hitting a 5 s LTE detach timeout.
+            if (tm != null) {
+                try {
+                    tm.requestRadioPowerOffForReason(TelephonyManager.RADIO_POWER_REASON_CARRIER);
+                    radioPoweredDown = true;
+                    sleepUninterruptibly(RADIO_PRE_DETACH_DELAY_MS);
+                } catch (Exception e) {
+                    CSLog.w(TAG, "Cellular-only radio pre-detach skipped: " + e);
+                }
+            }
 
             // Reset request/state cleanly before issuing a new apply trigger so
             // init always observes a fresh transition to "apply".
@@ -305,6 +529,14 @@ public final class ModemHotApplier {
                 CSLog.w(TAG, "Failed to reset hot-apply request property to idle: " + e);
             }
 
+            if (radioPoweredDown && tm != null) {
+                try {
+                    tm.clearRadioPowerOffForReason(TelephonyManager.RADIO_POWER_REASON_CARRIER);
+                } catch (Exception e) {
+                    CSLog.e(TAG, "Failed to restore cellular radio power", e);
+                }
+            }
+
             sApplying.set(false);
             if (success) {
                 try {
@@ -312,6 +544,8 @@ public final class ModemHotApplier {
                 } catch (Exception e) {
                     CSLog.w(TAG, "Failed to update status notification: " + e);
                 }
+            } else {
+                endCarrierNetworkChange(appContext);
             }
             triggerPendingEvaluationIfNeeded(appContext);
         }

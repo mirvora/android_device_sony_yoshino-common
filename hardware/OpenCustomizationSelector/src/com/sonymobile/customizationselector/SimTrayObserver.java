@@ -24,7 +24,7 @@ public final class SimTrayObserver extends UEventObserver {
     private static final String UEVENT_MATCH = "DEVPATH=/devices/virtual/switch/sim_detect";
     private static final String STATE_SIM_REMOVED = "1";
     private static final String STATE_SIM_INSERTED = "2";
-    private static final long REPROBE_DEBOUNCE_MS = 1000L;
+    private static final long REPROBE_DEBOUNCE_MS = 250L;
     private static final long REPROBE_RETRY_DELAY_MS = 2000L;
     private static final int MAX_REPROBE_RETRIES = 30;
 
@@ -70,6 +70,7 @@ public final class SimTrayObserver extends UEventObserver {
         } else if (STATE_SIM_INSERTED.equals(state)) {
             mHandler.removeCallbacks(mReprobeRunnable);
             mRetryCount = 0;
+            ModemHotApplier.beginCarrierNetworkChange(mAppContext);
             mHandler.postDelayed(mReprobeRunnable, REPROBE_DEBOUNCE_MS);
         }
     }
