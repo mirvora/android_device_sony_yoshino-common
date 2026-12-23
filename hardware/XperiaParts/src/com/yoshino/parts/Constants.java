@@ -43,4 +43,6 @@ public class Constants {
     public static final String PERF_PROFILE_PROP = "persist.sys.perf_profile";
     public static final String PERF_PROFILE_DEFAULT = "balanced";
     public static final String PERF_PROFILE_PERFORMANCE = "performance";
+
+    public static final String CAPTIVE_PORTAL_SERVER = "captive_portal_server";
 }

@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (e-Japan)</item>
     </string-array>
 
+    <string name="connectivity_category">Ukuxhumeka</string>
+    <string name="captive_portal_server">Iseva yokuhlola ukuxhumeka</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Okuzenzakalelayo (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>E-China \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>E-China \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Kukhutshaziwe</item>
+    </string-array>
+
     <string name="modem_ims_category">Imodem ne-IMS</string>
     <string name="modem_status_title">Isimo semodem</string>
     <string name="modem_status_summary">Buka ukwenza ngokwezifiso komnikezeli wenethiwekhi osebenzayo nokumiswa kwemodem</string>

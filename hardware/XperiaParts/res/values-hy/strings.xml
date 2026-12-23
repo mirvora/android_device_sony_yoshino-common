@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Ճապոնիա)</item>
     </string-array>
 
+    <string name="connectivity_category">Կապ</string>
+    <string name="captive_portal_server">Կապի ստուգման սերվեր</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Կանխադրված (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Չինաստան \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Չինաստան \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Անջատված</item>
+    </string-array>
+
     <string name="modem_ims_category">Մոդեմ և IMS</string>
     <string name="modem_status_title">Մոդեմի կարգավիճակ</string>
     <string name="modem_status_summary">Դիտել ակտիվ օպերատորի հարմարեցումը և մոդեմի կազմաձևումը</string>

@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Япон)</item>
     </string-array>
 
+    <string name="connectivity_category">Холболт</string>
+    <string name="captive_portal_server">Холболт шалгах сервер</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Өгөгдмөл (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Хятад \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Хятад \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Идэвхгүй</item>
+    </string-array>
+
     <string name="modem_ims_category">Модем ба IMS</string>
     <string name="modem_status_title">Модемын төлөв</string>
     <string name="modem_status_summary">Идэвхтэй операторын тохируулга болон модемын тохиргоог харах</string>

@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (ژاپن)</item>
     </string-array>
 
+    <string name="connectivity_category">اتصال</string>
+    <string name="captive_portal_server">سرور بررسی اتصال</string>
+    <string-array name="captive_portal_server_entries">
+        <item>پیش‌فرض (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>چین \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>چین \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>غیرفعال</item>
+    </string-array>
+
     <string name="modem_ims_category">مودم و IMS</string>
     <string name="modem_status_title">وضعیت مودم</string>
     <string name="modem_status_summary">مشاهده سفارشی‌سازی فعال اپراتور و پیکربندی مودم</string>

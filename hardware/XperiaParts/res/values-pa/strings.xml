@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (ਜਾਪਾਨ)</item>
     </string-array>
 
+    <string name="connectivity_category">ਕਨੈਕਟੀਵਿਟੀ</string>
+    <string name="captive_portal_server">ਕਨੈਕਟੀਵਿਟੀ ਜਾਂਚ ਸਰਵਰ</string>
+    <string-array name="captive_portal_server_entries">
+        <item>ਡਿਫੌਲਟ (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>ਚੀਨ \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>ਚੀਨ \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>ਅਸਮਰੱਥ</item>
+    </string-array>
+
     <string name="modem_ims_category">ਮਾਡਮ ਅਤੇ IMS</string>
     <string name="modem_status_title">ਮਾਡਮ ਸਥਿਤੀ</string>
     <string name="modem_status_summary">ਸਰਗਰਮ ਕੈਰੀਅਰ ਕਸਟਮਾਈਜ਼ੇਸ਼ਨ ਅਤੇ ਮਾਡਮ ਕੌਂਫਿਗਰੇਸ਼ਨ ਵੇਖੋ</string>

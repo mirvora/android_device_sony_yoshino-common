@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Јапонија)</item>
     </string-array>
 
+    <string name="connectivity_category">Поврзување</string>
+    <string name="captive_portal_server">Сервер за проверка на поврзаноста</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Стандардно (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Кина \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Кина \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Оневозможено</item>
+    </string-array>
+
     <string name="modem_ims_category">Модем и IMS</string>
     <string name="modem_status_title">Статус на модемот</string>
     <string name="modem_status_summary">Прикажете го активното приспособување на операторот и конфигурацијата на модемот</string>

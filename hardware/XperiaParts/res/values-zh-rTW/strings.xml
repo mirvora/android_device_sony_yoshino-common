@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa（日本版）</item>
     </string-array>
 
+    <string name="connectivity_category">連線能力</string>
+    <string name="captive_portal_server">網路連線偵測伺服器</string>
+    <string-array name="captive_portal_server_entries">
+        <item>預設（Google）</item>
+        <item>Cloudflare（cp.cloudflare.com）</item>
+        <item>中國大陸 \u2014 小米（connect.rom.miui.com）</item>
+        <item>中國大陸 \u2014 華為（connectivitycheck.platform.hicloud.com）</item>
+        <item>停用</item>
+    </string-array>
+
     <string name="modem_ims_category">數據機與 IMS</string>
     <string name="modem_status_title">數據機狀態</string>
     <string name="modem_status_summary">檢視使用中的電信業者客製化與數據機設定</string>

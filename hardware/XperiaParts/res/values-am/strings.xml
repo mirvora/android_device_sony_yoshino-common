@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (ጃፓን)</item>
     </string-array>
 
+    <string name="connectivity_category">ግንኙነት</string>
+    <string name="captive_portal_server">የግንኙነት ማረጋገጫ አገልጋይ</string>
+    <string-array name="captive_portal_server_entries">
+        <item>ነባሪ (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>ቻይና \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>ቻይና \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>ተሰናክሏል</item>
+    </string-array>
+
     <string name="modem_ims_category">ሞደም እና IMS</string>
     <string name="modem_status_title">የሞደም ሁኔታ</string>
     <string name="modem_status_summary">ንቁ የአገልግሎት አቅራቢ ማበጀት እና የሞደም ውቅርን ይመልከቱ</string>

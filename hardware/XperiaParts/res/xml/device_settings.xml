@@ -50,6 +50,20 @@
     </PreferenceCategory>
 
     <PreferenceCategory
+        android:key="connectivity"
+        android:title="@string/connectivity_category">
+
+        <ListPreference
+            android:defaultValue="default"
+            android:entries="@array/captive_portal_server_entries"
+            android:entryValues="@array/captive_portal_server_values"
+            android:icon="@drawable/ic_outline_public_24"
+            android:key="captive_portal_server"
+            android:title="@string/captive_portal_server" />
+
+    </PreferenceCategory>
+
+    <PreferenceCategory
         android:key="modem_ims"
         android:title="@string/modem_ims_category">
 

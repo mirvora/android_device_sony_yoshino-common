@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japonsko)</item>
     </string-array>
 
+    <string name="connectivity_category">Pripojenie</string>
+    <string name="captive_portal_server">Server kontroly pripojenia</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Predvolený (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Čína \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Čína \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Zakázané</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem a IMS</string>
     <string name="modem_status_title">Stav modemu</string>
     <string name="modem_status_summary">Zobraziť aktívne prispôsobenie operátora a konfiguráciu modemu</string>

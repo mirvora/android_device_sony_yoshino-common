@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japan)</item>
     </string-array>
 
+    <string name="connectivity_category">Konnektiwiteit</string>
+    <string name="captive_portal_server">Verbindingstoetsbediener</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Verstek (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>China \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>China \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Gedeaktiveer</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem &amp; IMS</string>
     <string name="modem_status_title">Modemstatus</string>
     <string name="modem_status_summary">Bekyk aktiewe diensverskafferaanpassing en modemopstelling</string>

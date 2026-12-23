@@ -2064,6 +2064,10 @@
         <mcc>460</mcc>
         <mnc>11</mnc>
     </service_provider_sim_config>
+    <service_provider_sim_config sim_config_id="S8760.3">
+        <mcc>460</mcc>
+        <mnc>12</mnc>
+    </service_provider_sim_config>
     <service_provider_sim_config sim_config_id="S8765.1">
         <mcc>450</mcc>
         <mnc>08</mnc>
@@ -2653,5 +2657,9 @@
     <service_provider_sim_config sim_config_id="S9902.1">
         <mcc>219</mcc>
         <mnc>10</mnc>
+    </service_provider_sim_config>
+    <service_provider_sim_config sim_config_id="S9903.1">
+        <mcc>262</mcc>
+        <mnc>23</mnc>
     </service_provider_sim_config>
 </service_provider_sim_configs>

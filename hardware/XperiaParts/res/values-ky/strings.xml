@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Япония)</item>
     </string-array>
 
+    <string name="connectivity_category">Байланыш</string>
+    <string name="captive_portal_server">Байланышты текшерүү сервери</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Демейки (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Кытай \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Кытай \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Өчүрүлгөн</item>
+    </string-array>
+
     <string name="modem_ims_category">Модем жана IMS</string>
     <string name="modem_status_title">Модем абалы</string>
     <string name="modem_status_summary">Жигердүү оператор ыңгайлаштыруусун жана модем конфигурациясын көрүү</string>

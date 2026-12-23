@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (יפן)</item>
     </string-array>
 
+    <string name="connectivity_category">קישוריות</string>
+    <string name="captive_portal_server">שרת לבדיקת קישוריות</string>
+    <string-array name="captive_portal_server_entries">
+        <item>ברירת מחדל (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>סין \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>סין \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>מושבת</item>
+    </string-array>
+
     <string name="modem_ims_category">מודם ו-IMS</string>
     <string name="modem_status_title">מצב המודם</string>
     <string name="modem_status_summary">הצגת התאמת המפעיל הפעילה ותצורת המודם</string>

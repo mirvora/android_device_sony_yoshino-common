@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japāna)</item>
     </string-array>
 
+    <string name="connectivity_category">Savienojamība</string>
+    <string name="captive_portal_server">Savienojuma pārbaudes serveris</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Noklusējums (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Ķīna \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Ķīna \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Atspējots</item>
+    </string-array>
+
     <string name="modem_ims_category">Modems un IMS</string>
     <string name="modem_status_title">Modema statuss</string>
     <string name="modem_status_summary">Skatīt aktīvo operatora pielāgojumu un modema konfigurāciju</string>

@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japonia)</item>
     </string-array>
 
+    <string name="connectivity_category">Konektibitatea</string>
+    <string name="captive_portal_server">Konektibitatea egiaztatzeko zerbitzaria</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Lehenetsia (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Txina \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Txina \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Desgaituta</item>
+    </string-array>
+
     <string name="modem_ims_category">Modema eta IMS</string>
     <string name="modem_status_title">Modemaren egoera</string>
     <string name="modem_status_summary">Ikusi operadorearen pertsonalizazio aktiboa eta modemaren konfigurazioa</string>

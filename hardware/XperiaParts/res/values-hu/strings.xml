@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japán)</item>
     </string-array>
 
+    <string name="connectivity_category">Kapcsolat</string>
+    <string name="captive_portal_server">Kapcsolatellenőrző szerver</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Alapértelmezett (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Kína \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Kína \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Letiltva</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem és IMS</string>
     <string name="modem_status_title">Modem állapota</string>
     <string name="modem_status_summary">Aktív szolgáltatói testreszabás és modemkonfiguráció megtekintése</string>

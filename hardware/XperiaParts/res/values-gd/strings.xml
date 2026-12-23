@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (An t-Seapan)</item>
     </string-array>
 
+    <string name="connectivity_category">Ceangal</string>
+    <string name="captive_portal_server">Frithealaiche sgrùdaidh ceangail</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Bun-roghainn (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>An t-Sìn \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>An t-Sìn \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>À comas</item>
+    </string-array>
+
     <string name="modem_ims_category">Mòideam is IMS</string>
     <string name="modem_status_title">Staid a\' mhòideim</string>
     <string name="modem_status_summary">Seall gnàthachadh gnìomhach an t-solaraiche is rèiteachadh a\' mhòideim</string>

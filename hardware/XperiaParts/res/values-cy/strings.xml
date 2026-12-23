@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japan)</item>
     </string-array>
 
+    <string name="connectivity_category">Cysylltedd</string>
+    <string name="captive_portal_server">Gweinydd gwirio cysylltedd</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Rhagosodedig (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Tsieina \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Tsieina \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Wedi\'i analluogi</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem ac IMS</string>
     <string name="modem_status_title">Statws y modem</string>
     <string name="modem_status_summary">Gweld addasiad rhwydwaith gweithredol a ffurfweddiad y modem</string>

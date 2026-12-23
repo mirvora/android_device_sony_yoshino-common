@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japan)</item>
     </string-array>
 
+    <string name="connectivity_category">Pagkakakonekta</string>
+    <string name="captive_portal_server">Server ng pagsuri ng pagkakakonekta</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Default (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>China \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>China \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Naka-disable</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem at IMS</string>
     <string name="modem_status_title">Status ng modem</string>
     <string name="modem_status_summary">Tingnan ang aktibong pagpapasadya ng carrier at configuration ng modem</string>

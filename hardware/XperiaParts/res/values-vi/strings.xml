@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Nhật Bản)</item>
     </string-array>
 
+    <string name="connectivity_category">Kết nối</string>
+    <string name="captive_portal_server">Máy chủ kiểm tra kết nối</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Mặc định (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Trung Quốc \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Trung Quốc \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Đã tắt</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem &amp; IMS</string>
     <string name="modem_status_title">Trạng thái modem</string>
     <string name="modem_status_summary">Xem tùy chỉnh nhà mạng và cấu hình modem đang hoạt động</string>

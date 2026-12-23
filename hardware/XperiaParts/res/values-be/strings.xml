@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Японія)</item>
     </string-array>
 
+    <string name="connectivity_category">Падключэнне</string>
+    <string name="captive_portal_server">Сервер праверкі падключэння</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Па змаўчанні (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Кітай \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Кітай \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Адключана</item>
+    </string-array>
+
     <string name="modem_ims_category">Мадэм і IMS</string>
     <string name="modem_status_title">Стан мадэма</string>
     <string name="modem_status_summary">Прагляд актыўнай кастамізацыі аператара і канфігурацыі мадэма</string>

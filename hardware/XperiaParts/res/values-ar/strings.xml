@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (اليابان)</item>
     </string-array>
 
+    <string name="connectivity_category">الاتصال</string>
+    <string name="captive_portal_server">خادم التحقق من الاتصال</string>
+    <string-array name="captive_portal_server_entries">
+        <item>افتراضي (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>الصين \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>الصين \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>معطّل</item>
+    </string-array>
+
     <string name="modem_ims_category">المودم وIMS</string>
     <string name="modem_status_title">حالة المودم</string>
     <string name="modem_status_summary">عرض تخصيص شركة الاتصالات النشط وتكوين المودم</string>

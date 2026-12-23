@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (ဂျပန်)</item>
     </string-array>
 
+    <string name="connectivity_category">ချိတ်ဆက်မှု</string>
+    <string name="captive_portal_server">ချိတ်ဆက်မှု စစ်ဆေးသည့် ဆာဗာ</string>
+    <string-array name="captive_portal_server_entries">
+        <item>မူလ (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>တရုတ် \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>တရုတ် \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>ပိတ်ထားသည်</item>
+    </string-array>
+
     <string name="modem_ims_category">မိုဒမ် နှင့် IMS</string>
     <string name="modem_status_title">မိုဒမ် အခြေအနေ</string>
     <string name="modem_status_summary">အသက်ဝင်နေသော ဝန်ဆောင်မှုပေးသူ စိတ်ကြိုက်ပြင်ဆင်မှုနှင့် မိုဒမ် ဖွဲ့စည်းပုံကို ကြည့်ရန်</string>

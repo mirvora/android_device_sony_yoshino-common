@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa（日版）</item>
     </string-array>
 
+    <string name="connectivity_category">网络连接</string>
+    <string name="captive_portal_server">网络连接检测服务器</string>
+    <string-array name="captive_portal_server_entries">
+        <item>默认（Google）</item>
+        <item>Cloudflare（cp.cloudflare.com）</item>
+        <item>中国大陆 \u2014 小米（connect.rom.miui.com）</item>
+        <item>中国大陆 \u2014 华为（connectivitycheck.platform.hicloud.com）</item>
+        <item>停用</item>
+    </string-array>
+
     <string name="modem_ims_category">基带与 IMS</string>
     <string name="modem_status_title">基带状态</string>
     <string name="modem_status_summary">查看当前生效的运营商定制与基带配置</string>

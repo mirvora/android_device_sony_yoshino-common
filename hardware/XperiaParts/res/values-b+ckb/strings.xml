@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (ژاپۆن)</item>
     </string-array>
 
+    <string name="connectivity_category">پەیوەندی</string>
+    <string name="captive_portal_server">سێرڤەری پشکنینی پەیوەندی</string>
+    <string-array name="captive_portal_server_entries">
+        <item>بنەڕەتی (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>چین \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>چین \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>ناچالاککراو</item>
+    </string-array>
+
     <string name="modem_ims_category">مۆدێم و IMS</string>
     <string name="modem_status_title">دۆخی مۆدێم</string>
     <string name="modem_status_summary">بینینی تایبەتکردنی چالاکی کۆمپانیای پەیوەندی و ڕێکخستنی مۆدێم</string>

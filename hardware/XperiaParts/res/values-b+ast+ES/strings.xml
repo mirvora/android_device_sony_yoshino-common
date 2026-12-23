@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Xapón)</item>
     </string-array>
 
+    <string name="connectivity_category">Conectividá</string>
+    <string name="captive_portal_server">Sirvidor de comprobación de conectividá</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Predetermináu (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>China \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>China \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Desactiváu</item>
+    </string-array>
+
     <string name="modem_ims_category">Módem y IMS</string>
     <string name="modem_status_title">Estáu del módem</string>
     <string name="modem_status_summary">Ver la personalización activa de la operadora y la configuración del módem</string>

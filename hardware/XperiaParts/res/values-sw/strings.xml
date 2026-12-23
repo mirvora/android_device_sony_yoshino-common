@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japani)</item>
     </string-array>
 
+    <string name="connectivity_category">Muunganisho</string>
+    <string name="captive_portal_server">Seva ya ukaguzi wa muunganisho</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Chaguomsingi (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>China \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>China \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Imezimwa</item>
+    </string-array>
+
     <string name="modem_ims_category">Modemu na IMS</string>
     <string name="modem_status_title">Hali ya modemu</string>
     <string name="modem_status_summary">Tazama ubinafsishaji wa mtoa huduma unaotumika na usanidi wa modemu</string>

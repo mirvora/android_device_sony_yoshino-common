@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japó)</item>
     </string-array>
 
+    <string name="connectivity_category">Connectivitat</string>
+    <string name="captive_portal_server">Servidor de comprovació de connectivitat</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Predeterminat (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Xina \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Xina \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Desactivat</item>
+    </string-array>
+
     <string name="modem_ims_category">Mòdem i IMS</string>
     <string name="modem_status_title">Estat del mòdem</string>
     <string name="modem_status_summary">Mostra la personalització de l\'operador activa i la configuració del mòdem</string>

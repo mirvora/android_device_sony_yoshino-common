@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Jaapan)</item>
     </string-array>
 
+    <string name="connectivity_category">Ühenduvus</string>
+    <string name="captive_portal_server">Ühenduvuse kontrolli server</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Vaikimisi (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Hiina \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Hiina \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Keelatud</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem ja IMS</string>
     <string name="modem_status_title">Modemi olek</string>
     <string name="modem_status_summary">Kuva aktiivne operaatori kohandus ja modemi konfiguratsioon</string>

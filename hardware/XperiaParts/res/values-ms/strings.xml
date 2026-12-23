@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Jepun)</item>
     </string-array>
 
+    <string name="connectivity_category">Kesambungan</string>
+    <string name="captive_portal_server">Pelayan semakan kesambungan</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Lalai (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>China \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>China \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Dilumpuhkan</item>
+    </string-array>
+
     <string name="modem_ims_category">Modem &amp; IMS</string>
     <string name="modem_status_title">Status modem</string>
     <string name="modem_status_summary">Lihat penyesuaian pembawa dan konfigurasi modem yang aktif</string>

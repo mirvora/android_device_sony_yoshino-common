@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (ជប៉ុន)</item>
     </string-array>
 
+    <string name="connectivity_category">ការតភ្ជាប់</string>
+    <string name="captive_portal_server">ម៉ាស៊ីនមេពិនិត្យការតភ្ជាប់</string>
+    <string-array name="captive_portal_server_entries">
+        <item>លំនាំដើម (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>ចិន \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>ចិន \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>បានបិទ</item>
+    </string-array>
+
     <string name="modem_ims_category">ម៉ូដឹម និង IMS</string>
     <string name="modem_status_title">ស្ថានភាពម៉ូដឹម</string>
     <string name="modem_status_summary">មើលការកំណត់ផ្ទាល់ខ្លួនរបស់ក្រុមហ៊ុនទូរស័ព្ទ និងការកំណត់រចនាសម្ព័ន្ធម៉ូដឹមដែលសកម្ម</string>

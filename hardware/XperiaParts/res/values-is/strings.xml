@@ -33,6 +33,16 @@
         <item>Sony CXD224x / FeliCa (Japan)</item>
     </string-array>
 
+    <string name="connectivity_category">Tengingar</string>
+    <string name="captive_portal_server">Þjónn fyrir tengingarathugun</string>
+    <string-array name="captive_portal_server_entries">
+        <item>Sjálfgefið (Google)</item>
+        <item>Cloudflare (cp.cloudflare.com)</item>
+        <item>Kína \u2014 Xiaomi (connect.rom.miui.com)</item>
+        <item>Kína \u2014 Huawei (connectivitycheck.platform.hicloud.com)</item>
+        <item>Óvirkt</item>
+    </string-array>
+
     <string name="modem_ims_category">Mótald og IMS</string>
     <string name="modem_status_title">Staða mótalds</string>
     <string name="modem_status_summary">Skoða virka sérsniðningu símafyrirtækis og mótaldsskipan</string>

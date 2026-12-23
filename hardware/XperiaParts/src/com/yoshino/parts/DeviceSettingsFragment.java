@@ -82,6 +82,14 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
             }
         }
 
+        ListPreference captivePortalPref = findPreference(CAPTIVE_PORTAL_SERVER);
+        if (captivePortalPref != null) {
+            String activeServer = currentCaptivePortalServer(context);
+            captivePortalPref.setValue(activeServer);
+            updateListSummary(captivePortalPref, activeServer);
+            captivePortalPref.setOnPreferenceChangeListener(this);
+        }
+
         SwitchPreferenceCompat notificationPref = findPreference(CS_NOTIFICATION);
         if (notificationPref != null) {
             notificationPref.setChecked(
@@ -227,10 +235,89 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
     }
 
     private static void updatePerfSummary(ListPreference pref, String value) {
+        updateListSummary(pref, value);
+    }
+
+    private static void updateListSummary(ListPreference pref, String value) {
         int idx = pref.findIndexOfValue(value);
         CharSequence[] entries = pref.getEntries();
         if (idx >= 0 && entries != null && idx < entries.length) {
             pref.setSummary(entries[idx]);
+        }
+    }
+
+    private static String currentCaptivePortalServer(Context context) {
+        int mode = Settings.Global.getInt(context.getContentResolver(),
+                Settings.Global.CAPTIVE_PORTAL_MODE,
+                Settings.Global.CAPTIVE_PORTAL_MODE_PROMPT);
+        if (mode == Settings.Global.CAPTIVE_PORTAL_MODE_IGNORE) {
+            return "disabled";
+        }
+        String httpsUrl = Settings.Global.getString(context.getContentResolver(),
+                Settings.Global.CAPTIVE_PORTAL_HTTPS_URL);
+        if (httpsUrl == null || httpsUrl.isEmpty()) {
+            return "default";
+        }
+        if (httpsUrl.contains("cp.cloudflare.com")) {
+            return "cloudflare";
+        }
+        if (httpsUrl.contains("connect.rom.miui.com")) {
+            return "xiaomi";
+        }
+        if (httpsUrl.contains("connectivitycheck.platform.hicloud.com")) {
+            return "huawei";
+        }
+        return "default";
+    }
+
+    private static void applyCaptivePortalServer(Context context, String server) {
+        android.content.ContentResolver resolver = context.getContentResolver();
+        switch (server) {
+            case "disabled":
+                Settings.Global.putInt(resolver, Settings.Global.CAPTIVE_PORTAL_MODE,
+                        Settings.Global.CAPTIVE_PORTAL_MODE_IGNORE);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTPS_URL, null);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTP_URL, null);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_FALLBACK_URL, null);
+                break;
+            case "cloudflare":
+                Settings.Global.putInt(resolver, Settings.Global.CAPTIVE_PORTAL_MODE,
+                        Settings.Global.CAPTIVE_PORTAL_MODE_PROMPT);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTPS_URL,
+                        "https://cp.cloudflare.com/generate_204");
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTP_URL,
+                        "http://cp.cloudflare.com/generate_204");
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_FALLBACK_URL,
+                        "http://cp.cloudflare.com/generate_204");
+                break;
+            case "xiaomi":
+                Settings.Global.putInt(resolver, Settings.Global.CAPTIVE_PORTAL_MODE,
+                        Settings.Global.CAPTIVE_PORTAL_MODE_PROMPT);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTPS_URL,
+                        "https://connect.rom.miui.com/generate_204");
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTP_URL,
+                        "http://connect.rom.miui.com/generate_204");
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_FALLBACK_URL,
+                        "http://connect.rom.miui.com/generate_204");
+                break;
+            case "huawei":
+                Settings.Global.putInt(resolver, Settings.Global.CAPTIVE_PORTAL_MODE,
+                        Settings.Global.CAPTIVE_PORTAL_MODE_PROMPT);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTPS_URL,
+                        "https://connectivitycheck.platform.hicloud.com/generate_204");
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTP_URL,
+                        "http://connectivitycheck.platform.hicloud.com/generate_204");
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_FALLBACK_URL,
+                        "http://connectivitycheck.platform.hicloud.com/generate_204");
+                break;
+            case "default":
+            default:
+                Settings.Global.putInt(resolver, Settings.Global.CAPTIVE_PORTAL_MODE,
+                        Settings.Global.CAPTIVE_PORTAL_MODE_PROMPT);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTPS_URL, null);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_HTTP_URL, null);
+                Settings.Global.putString(resolver, Settings.Global.CAPTIVE_PORTAL_FALLBACK_URL, null);
+                break;
         }
     }
 
@@ -282,6 +369,16 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
             case NS_SERVICE:
                 Settings.System.putInt(context.getContentResolver(), NS_SERVICE, (boolean) o ? 1 : 0);
                 return true;
+            case CAPTIVE_PORTAL_SERVER: {
+                String server = (String) o;
+                ListPreference captivePref = (ListPreference) preference;
+                if (captivePref.findIndexOfValue(server) < 0) {
+                    return false;
+                }
+                applyCaptivePortalServer(context, server);
+                updateListSummary(captivePref, server);
+                return true;
+            }
             case NFC_VARIANT: {
                 String variant = (String) o;
                 ListPreference nfcPref = (ListPreference) preference;
