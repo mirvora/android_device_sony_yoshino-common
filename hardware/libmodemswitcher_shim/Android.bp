@@ -1,0 +1,17 @@
+cc_library_shared {
+    name: "libmodemswitcher_shim",
+    compile_multilib: "64",
+    srcs: ["modem_switcher_shim.cpp"],
+    shared_libs: [
+        "libdl",
+        "liblog",
+    ],
+    version_script: "libmodemswitcher_shim.map.txt",
+    // Keep stat/stat64 interposition ahead of libc.so when loaded via DT_NEEDED.
+    ldflags: ["-Wl,-z,global"],
+    cflags: [
+        "-Wall",
+        "-Wextra",
+        "-Werror",
+    ],
+}

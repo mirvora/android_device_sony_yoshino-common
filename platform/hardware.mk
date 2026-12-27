@@ -40,7 +40,8 @@ PRODUCT_PACKAGES += \
     Tag
 
 PRODUCT_PACKAGES += \
-    CustomizationSelector
+    CustomizationSelector \
+    libmodemswitcher_shim
 
 PRODUCT_PACKAGES += \
     libqti-perfd-client
