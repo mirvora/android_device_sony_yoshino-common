@@ -61,8 +61,6 @@ on fs
 
     swapon_all /vendor/etc/fstab.${ro.hardware}
 
-    write /sys/devices/soc/c0a4900.sdhci/mmc_host/mmc0/clkgate_delay 1
-
     # SONY: setup qns partition
     chown oem_2985 oem_2985 /mnt/qns
     chmod 0750 /mnt/qns
