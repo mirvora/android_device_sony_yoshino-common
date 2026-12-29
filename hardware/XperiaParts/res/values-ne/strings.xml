@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">कनेक्टिभिटी</string>
+    <string name="wifi_band">Wi-Fi फ्रिक्वेन्सी ब्यान्ड</string>
+    <string name="wifi_band_failed">Wi-Fi फ्रिक्वेन्सी ब्यान्ड परिवर्तन गर्न सकिएन</string>
+    <string-array name="wifi_band_entries">
+        <item>स्वचालित</item>
+        <item>5 GHz मात्र</item>
+        <item>2.4 GHz मात्र</item>
+    </string-array>
     <string name="captive_portal_server">कनेक्टिभिटी जाँच सर्भर</string>
     <string-array name="captive_portal_server_entries">
         <item>पूर्वनिर्धारित (Google)</item>

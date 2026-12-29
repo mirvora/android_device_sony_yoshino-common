@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">कनेक्टिव्हिटी</string>
+    <string name="wifi_band">Wi-Fi वारंवारता बँड</string>
+    <string name="wifi_band_failed">Wi-Fi वारंवारता बँड बदलता आला नाही</string>
+    <string-array name="wifi_band_entries">
+        <item>स्वयंचलित</item>
+        <item>फक्त 5 GHz</item>
+        <item>फक्त 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">कनेक्टिव्हिटी तपासणी सर्व्हर</string>
     <string-array name="captive_portal_server_entries">
         <item>डिफॉल्ट (Google)</item>

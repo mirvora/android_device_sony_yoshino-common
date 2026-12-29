@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Povezljivost</string>
+    <string name="wifi_band">Frekvenčni pas Wi-Fi</string>
+    <string name="wifi_band_failed">Frekvenčnega pasu Wi-Fi ni bilo mogoče spremeniti</string>
+    <string-array name="wifi_band_entries">
+        <item>Samodejno</item>
+        <item>Samo 5 GHz</item>
+        <item>Samo 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Strežnik za preverjanje povezljivosti</string>
     <string-array name="captive_portal_server_entries">
         <item>Privzeto (Google)</item>

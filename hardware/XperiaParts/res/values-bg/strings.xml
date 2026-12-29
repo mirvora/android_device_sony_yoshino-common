@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Свързаност</string>
+    <string name="wifi_band">Честотна лента на Wi-Fi</string>
+    <string name="wifi_band_failed">Честотната лента на Wi-Fi не можа да бъде променена</string>
+    <string-array name="wifi_band_entries">
+        <item>Автоматично</item>
+        <item>Само 5 GHz</item>
+        <item>Само 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Сървър за проверка на свързаността</string>
     <string-array name="captive_portal_server_entries">
         <item>По подразбиране (Google)</item>

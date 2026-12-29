@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Kapcsolat</string>
+    <string name="wifi_band">Wi-Fi frekvenciasáv</string>
+    <string name="wifi_band_failed">Nem sikerült módosítani a Wi-Fi frekvenciasávot</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatikus</item>
+        <item>Csak 5 GHz</item>
+        <item>Csak 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Kapcsolatellenőrző szerver</string>
     <string-array name="captive_portal_server_entries">
         <item>Alapértelmezett (Google)</item>

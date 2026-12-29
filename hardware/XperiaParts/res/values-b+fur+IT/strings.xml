@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Conetivitât</string>
+    <string name="wifi_band">Bande di frecuence Wi-Fi</string>
+    <string name="wifi_band_failed">Impussibil cambiâ la bande di frecuence Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatic</item>
+        <item>Dome 5 GHz</item>
+        <item>Dome 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Servidôr di verifiche de conetivitât</string>
     <string-array name="captive_portal_server_entries">
         <item>Predefinît (Google)</item>

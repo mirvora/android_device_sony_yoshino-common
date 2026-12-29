@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Холболт</string>
+    <string name="wifi_band">Wi-Fi давтамжийн зурвас</string>
+    <string name="wifi_band_failed">Wi-Fi давтамжийн зурвасыг өөрчилж чадсангүй</string>
+    <string-array name="wifi_band_entries">
+        <item>Автомат</item>
+        <item>Зөвхөн 5 ГГц</item>
+        <item>Зөвхөн 2.4 ГГц</item>
+    </string-array>
     <string name="captive_portal_server">Холболт шалгах сервер</string>
     <string-array name="captive_portal_server_entries">
         <item>Өгөгдмөл (Google)</item>

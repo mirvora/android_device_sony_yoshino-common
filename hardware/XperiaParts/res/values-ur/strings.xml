@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">کنیکٹیویٹی</string>
+    <string name="wifi_band">Wi-Fi فریکوئنسی بینڈ</string>
+    <string name="wifi_band_failed">Wi-Fi فریکوئنسی بینڈ تبدیل نہیں کیا جا سکا</string>
+    <string-array name="wifi_band_entries">
+        <item>خودکار</item>
+        <item>صرف 5 GHz</item>
+        <item>صرف 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">کنیکٹیویٹی چیک سرور</string>
     <string-array name="captive_portal_server_entries">
         <item>ڈیفالٹ (Google)</item>

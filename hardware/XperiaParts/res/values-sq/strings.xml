@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Lidhshmëria</string>
+    <string name="wifi_band">Brezi i frekuencës Wi-Fi</string>
+    <string name="wifi_band_failed">Brezi i frekuencës Wi-Fi nuk mund të ndryshohej</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatik</item>
+        <item>Vetëm 5 GHz</item>
+        <item>Vetëm 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Serveri i kontrollit të lidhjes</string>
     <string-array name="captive_portal_server_entries">
         <item>Parazgjedhur (Google)</item>

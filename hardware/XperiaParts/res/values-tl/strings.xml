@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Pagkakakonekta</string>
+    <string name="wifi_band">Frequency band ng Wi-Fi</string>
+    <string name="wifi_band_failed">Hindi mabago ang frequency band ng Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Awtomatiko</item>
+        <item>5 GHz lang</item>
+        <item>2.4 GHz lang</item>
+    </string-array>
     <string name="captive_portal_server">Server ng pagsuri ng pagkakakonekta</string>
     <string-array name="captive_portal_server_entries">
         <item>Default (Google)</item>

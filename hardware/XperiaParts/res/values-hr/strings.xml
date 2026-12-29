@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Povezivost</string>
+    <string name="wifi_band">Frekvencijski pojas Wi-Fi mreže</string>
+    <string name="wifi_band_failed">Nije moguće promijeniti frekvencijski pojas Wi-Fi mreže</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatski</item>
+        <item>Samo 5 GHz</item>
+        <item>Samo 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Poslužitelj za provjeru povezivosti</string>
     <string-array name="captive_portal_server_entries">
         <item>Zadano (Google)</item>

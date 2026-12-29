@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">ချိတ်ဆက်မှု</string>
+    <string name="wifi_band">Wi-Fi ကြိမ်နှုန်းလှိုင်း</string>
+    <string name="wifi_band_failed">Wi-Fi ကြိမ်နှုန်းလှိုင်းကို ပြောင်းလဲ၍ မရပါ</string>
+    <string-array name="wifi_band_entries">
+        <item>အလိုအလျောက်</item>
+        <item>5 GHz သာ</item>
+        <item>2.4 GHz သာ</item>
+    </string-array>
     <string name="captive_portal_server">ချိတ်ဆက်မှု စစ်ဆေးသည့် ဆာဗာ</string>
     <string-array name="captive_portal_server_entries">
         <item>မူလ (Google)</item>

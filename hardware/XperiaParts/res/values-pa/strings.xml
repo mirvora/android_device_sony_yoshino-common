@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">ਕਨੈਕਟੀਵਿਟੀ</string>
+    <string name="wifi_band">Wi-Fi ਫ੍ਰੀਕੁਐਂਸੀ ਬੈਂਡ</string>
+    <string name="wifi_band_failed">Wi-Fi ਫ੍ਰੀਕੁਐਂਸੀ ਬੈਂਡ ਬਦਲਿਆ ਨਹੀਂ ਜਾ ਸਕਿਆ</string>
+    <string-array name="wifi_band_entries">
+        <item>ਆਟੋ</item>
+        <item>ਸਿਰਫ਼ 5 GHz</item>
+        <item>ਸਿਰਫ਼ 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">ਕਨੈਕਟੀਵਿਟੀ ਜਾਂਚ ਸਰਵਰ</string>
     <string-array name="captive_portal_server_entries">
         <item>ਡਿਫੌਲਟ (Google)</item>

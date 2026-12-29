@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Ühenduvus</string>
+    <string name="wifi_band">Wi-Fi sagedusala</string>
+    <string name="wifi_band_failed">Wi-Fi sagedusala ei õnnestunud muuta</string>
+    <string-array name="wifi_band_entries">
+        <item>Automaatne</item>
+        <item>Ainult 5 GHz</item>
+        <item>Ainult 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Ühenduvuse kontrolli server</string>
     <string-array name="captive_portal_server_entries">
         <item>Vaikimisi (Google)</item>

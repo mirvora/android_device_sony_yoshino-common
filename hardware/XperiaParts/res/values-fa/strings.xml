@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">اتصال</string>
+    <string name="wifi_band">باند فرکانس Wi-Fi</string>
+    <string name="wifi_band_failed">تغییر باند فرکانس Wi-Fi امکان‌پذیر نبود</string>
+    <string-array name="wifi_band_entries">
+        <item>خودکار</item>
+        <item>فقط 5 گیگاهرتز</item>
+        <item>فقط 2.4 گیگاهرتز</item>
+    </string-array>
     <string name="captive_portal_server">سرور بررسی اتصال</string>
     <string-array name="captive_portal_server_entries">
         <item>پیش‌فرض (Google)</item>

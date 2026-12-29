@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">ಸಂಪರ್ಕ</string>
+    <string name="wifi_band">Wi-Fi ಆವರ್ತನ ಬ್ಯಾಂಡ್</string>
+    <string name="wifi_band_failed">Wi-Fi ಆವರ್ತನ ಬ್ಯಾಂಡ್ ಬದಲಾಯಿಸಲು ಸಾಧ್ಯವಾಗಲಿಲ್ಲ</string>
+    <string-array name="wifi_band_entries">
+        <item>ಸ್ವಯಂಚಾಲಿತ</item>
+        <item>5 GHz ಮಾತ್ರ</item>
+        <item>2.4 GHz ಮಾತ್ರ</item>
+    </string-array>
     <string name="captive_portal_server">ಸಂಪರ್ಕ ಪರಿಶೀಲನೆ ಸರ್ವರ್</string>
     <string-array name="captive_portal_server_entries">
         <item>ಡೀಫಾಲ್ಟ್ (Google)</item>

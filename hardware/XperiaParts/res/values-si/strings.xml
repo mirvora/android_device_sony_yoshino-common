@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">සම්බන්ධතාව</string>
+    <string name="wifi_band">Wi-Fi සංඛ්‍යාත කලාපය</string>
+    <string name="wifi_band_failed">Wi-Fi සංඛ්‍යාත කලාපය වෙනස් කළ නොහැකි විය</string>
+    <string-array name="wifi_band_entries">
+        <item>ස්වයංක්‍රීය</item>
+        <item>5 GHz පමණි</item>
+        <item>2.4 GHz පමණි</item>
+    </string-array>
     <string name="captive_portal_server">සම්බන්ධතා පරීක්ෂා සේවාදායකය</string>
     <string-array name="captive_portal_server_entries">
         <item>පෙරනිමි (Google)</item>

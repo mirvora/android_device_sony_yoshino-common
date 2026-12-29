@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Pripojenie</string>
+    <string name="wifi_band">Frekvenčné pásmo Wi-Fi</string>
+    <string name="wifi_band_failed">Nepodarilo sa zmeniť frekvenčné pásmo Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Automaticky</item>
+        <item>Iba 5 GHz</item>
+        <item>Iba 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Server kontroly pripojenia</string>
     <string-array name="captive_portal_server_entries">
         <item>Predvolený (Google)</item>

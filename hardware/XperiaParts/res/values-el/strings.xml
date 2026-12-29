@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Συνδεσιμότητα</string>
+    <string name="wifi_band">Ζώνη συχνότητας Wi-Fi</string>
+    <string name="wifi_band_failed">Δεν ήταν δυνατή η αλλαγή της ζώνης συχνότητας Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Αυτόματο</item>
+        <item>Μόνο 5 GHz</item>
+        <item>Μόνο 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Διακομιστής ελέγχου συνδεσιμότητας</string>
     <string-array name="captive_portal_server_entries">
         <item>Προεπιλογή (Google)</item>

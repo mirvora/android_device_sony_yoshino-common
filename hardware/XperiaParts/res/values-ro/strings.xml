@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Conectivitate</string>
+    <string name="wifi_band">Bandă de frecvență Wi-Fi</string>
+    <string name="wifi_band_failed">Nu s-a putut schimba banda de frecvență Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Automat</item>
+        <item>Numai 5 GHz</item>
+        <item>Numai 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Server de verificare a conectivității</string>
     <string-array name="captive_portal_server_entries">
         <item>Implicit (Google)</item>

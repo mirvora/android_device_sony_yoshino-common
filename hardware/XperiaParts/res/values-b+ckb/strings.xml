@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">پەیوەندی</string>
+    <string name="wifi_band">باندی فرێکوێنسی Wi-Fi</string>
+    <string name="wifi_band_failed">نەتوانرا باندی فرێکوێنسی Wi-Fi بگۆڕدرێت</string>
+    <string-array name="wifi_band_entries">
+        <item>خۆکار</item>
+        <item>تەنها 5 GHz</item>
+        <item>تەنها 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">سێرڤەری پشکنینی پەیوەندی</string>
     <string-array name="captive_portal_server_entries">
         <item>بنەڕەتی (Google)</item>

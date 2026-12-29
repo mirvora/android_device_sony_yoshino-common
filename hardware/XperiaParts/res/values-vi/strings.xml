@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Kết nối</string>
+    <string name="wifi_band">Băng tần Wi-Fi</string>
+    <string name="wifi_band_failed">Không thể thay đổi băng tần Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Tự động</item>
+        <item>Chỉ 5 GHz</item>
+        <item>Chỉ 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Máy chủ kiểm tra kết nối</string>
     <string-array name="captive_portal_server_entries">
         <item>Mặc định (Google)</item>

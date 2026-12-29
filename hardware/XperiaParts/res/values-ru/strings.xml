@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Подключение</string>
+    <string name="wifi_band">Частотный диапазон Wi-Fi</string>
+    <string name="wifi_band_failed">Не удалось изменить частотный диапазон Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Автоматически</item>
+        <item>Только 5 ГГц</item>
+        <item>Только 2,4 ГГц</item>
+    </string-array>
     <string name="captive_portal_server">Сервер проверки подключения</string>
     <string-array name="captive_portal_server_entries">
         <item>По умолчанию (Google)</item>

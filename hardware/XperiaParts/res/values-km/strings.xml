@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">ការតភ្ជាប់</string>
+    <string name="wifi_band">រលកប្រេកង់ Wi-Fi</string>
+    <string name="wifi_band_failed">មិនអាចផ្លាស់ប្តូររលកប្រេកង់ Wi-Fi បានទេ</string>
+    <string-array name="wifi_band_entries">
+        <item>ស្វ័យប្រវត្តិ</item>
+        <item>តែ 5 GHz</item>
+        <item>តែ 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">ម៉ាស៊ីនមេពិនិត្យការតភ្ជាប់</string>
     <string-array name="captive_portal_server_entries">
         <item>លំនាំដើម (Google)</item>

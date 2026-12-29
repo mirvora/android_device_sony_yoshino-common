@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Konektivitas</string>
+    <string name="wifi_band">Pita frekuensi Wi-Fi</string>
+    <string name="wifi_band_failed">Tidak dapat mengubah pita frekuensi Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Otomatis</item>
+        <item>Hanya 5 GHz</item>
+        <item>Hanya 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Server pemeriksaan konektivitas</string>
     <string-array name="captive_portal_server_entries">
         <item>Bawaan (Google)</item>

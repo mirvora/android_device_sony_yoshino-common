@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Байланыс</string>
+    <string name="wifi_band">Wi-Fi жиілік диапазоны</string>
+    <string name="wifi_band_failed">Wi-Fi жиілік диапазонын өзгерту мүмкін болмады</string>
+    <string-array name="wifi_band_entries">
+        <item>Автоматты</item>
+        <item>Тек 5 ГГц</item>
+        <item>Тек 2,4 ГГц</item>
+    </string-array>
     <string name="captive_portal_server">Байланысты тексеру сервері</string>
     <string-array name="captive_portal_server_entries">
         <item>Әдепкі (Google)</item>

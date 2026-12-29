@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Connettività</string>
+    <string name="wifi_band">Banda di frequenza Wi-Fi</string>
+    <string name="wifi_band_failed">Impossibile cambiare la banda di frequenza Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatica</item>
+        <item>Solo 5 GHz</item>
+        <item>Solo 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Server di verifica della connettività</string>
     <string-array name="captive_portal_server_entries">
         <item>Predefinito (Google)</item>

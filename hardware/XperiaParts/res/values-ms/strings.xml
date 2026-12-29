@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Kesambungan</string>
+    <string name="wifi_band">Jalur frekuensi Wi-Fi</string>
+    <string name="wifi_band_failed">Tidak dapat menukar jalur frekuensi Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatik</item>
+        <item>5 GHz sahaja</item>
+        <item>2.4 GHz sahaja</item>
+    </string-array>
     <string name="captive_portal_server">Pelayan semakan kesambungan</string>
     <string-array name="captive_portal_server_entries">
         <item>Lalai (Google)</item>

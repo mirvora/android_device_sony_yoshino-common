@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Bağlantı</string>
+    <string name="wifi_band">Wi-Fi tezlik zolağı</string>
+    <string name="wifi_band_failed">Wi-Fi tezlik zolağını dəyişdirmək mümkün olmadı</string>
+    <string-array name="wifi_band_entries">
+        <item>Avtomatik</item>
+        <item>Yalnız 5 GHz</item>
+        <item>Yalnız 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Bağlantı yoxlama serveri</string>
     <string-array name="captive_portal_server_entries">
         <item>Standart (Google)</item>

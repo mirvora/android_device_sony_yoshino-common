@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Tengingar</string>
+    <string name="wifi_band">Tíðnisvið Wi-Fi</string>
+    <string name="wifi_band_failed">Ekki tókst að breyta tíðnisviði Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Sjálfvirkt</item>
+        <item>Aðeins 5 GHz</item>
+        <item>Aðeins 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Þjónn fyrir tengingarathugun</string>
     <string-array name="captive_portal_server_entries">
         <item>Sjálfgefið (Google)</item>

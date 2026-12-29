@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">সংযোগ</string>
+    <string name="wifi_band">Wi-Fi ফ্ৰিকুৱেন্সি বেণ্ড</string>
+    <string name="wifi_band_failed">Wi-Fi ফ্ৰিকুৱেন্সি বেণ্ড সলনি কৰিব পৰা নগ\'ল</string>
+    <string-array name="wifi_band_entries">
+        <item>স্বয়ংক্ৰিয়</item>
+        <item>কেৱল 5 GHz</item>
+        <item>কেৱল 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">সংযোগ পৰীক্ষা চাৰ্ভাৰ</string>
     <string-array name="captive_portal_server_entries">
         <item>ডিফল্ট (Google)</item>

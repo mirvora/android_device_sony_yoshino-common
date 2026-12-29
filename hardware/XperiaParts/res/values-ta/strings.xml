@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">இணைப்பு</string>
+    <string name="wifi_band">Wi-Fi அதிர்வெண் அலைவரிசை</string>
+    <string name="wifi_band_failed">Wi-Fi அதிர்வெண் அலைவரிசையை மாற்ற முடியவில்லை</string>
+    <string-array name="wifi_band_entries">
+        <item>தானியங்கி</item>
+        <item>5 GHz மட்டும்</item>
+        <item>2.4 GHz மட்டும்</item>
+    </string-array>
     <string name="captive_portal_server">இணைப்புச் சரிபார்ப்பு சேவையகம்</string>
     <string-array name="captive_portal_server_entries">
         <item>இயல்புநிலை (Google)</item>

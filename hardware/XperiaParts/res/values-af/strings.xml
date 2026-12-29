@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Konnektiwiteit</string>
+    <string name="wifi_band">Wi-Fi-frekwensieband</string>
+    <string name="wifi_band_failed">Kon nie die Wi-Fi-frekwensieband verander nie</string>
+    <string-array name="wifi_band_entries">
+        <item>Outomaties</item>
+        <item>Slegs 5 GHz</item>
+        <item>Slegs 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Verbindingstoetsbediener</string>
     <string-array name="captive_portal_server_entries">
         <item>Verstek (Google)</item>

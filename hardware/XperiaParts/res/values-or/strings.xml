@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">ସଂଯୋଗ</string>
+    <string name="wifi_band">Wi-Fi ଫ୍ରିକ୍ୱେନ୍ସି ବ୍ୟାଣ୍ଡ</string>
+    <string name="wifi_band_failed">Wi-Fi ଫ୍ରିକ୍ୱେନ୍ସି ବ୍ୟାଣ୍ଡ ପରିବର୍ତ୍ତନ କରାଯାଇପାରିଲା ନାହିଁ</string>
+    <string-array name="wifi_band_entries">
+        <item>ସ୍ୱୟଂଚାଳିତ</item>
+        <item>କେବଳ 5 GHz</item>
+        <item>କେବଳ 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">ସଂଯୋଗ ଯାଞ୍ଚ ସର୍ଭର୍</string>
     <string-array name="captive_portal_server_entries">
         <item>ଡିଫଲ୍ଟ (Google)</item>

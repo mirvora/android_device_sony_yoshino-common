@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Cysylltedd</string>
+    <string name="wifi_band">Band amledd Wi-Fi</string>
+    <string name="wifi_band_failed">Methwyd newid y band amledd Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Awtomatig</item>
+        <item>5 GHz yn unig</item>
+        <item>2.4 GHz yn unig</item>
+    </string-array>
     <string name="captive_portal_server">Gweinydd gwirio cysylltedd</string>
     <string-array name="captive_portal_server_entries">
         <item>Rhagosodedig (Google)</item>

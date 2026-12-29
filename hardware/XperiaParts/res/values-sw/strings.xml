@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Muunganisho</string>
+    <string name="wifi_band">Bendi ya masafa ya Wi-Fi</string>
+    <string name="wifi_band_failed">Haikuweza kubadilisha bendi ya masafa ya Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Otomatiki</item>
+        <item>5 GHz pekee</item>
+        <item>2.4 GHz pekee</item>
+    </string-array>
     <string name="captive_portal_server">Seva ya ukaguzi wa muunganisho</string>
     <string-array name="captive_portal_server_entries">
         <item>Chaguomsingi (Google)</item>

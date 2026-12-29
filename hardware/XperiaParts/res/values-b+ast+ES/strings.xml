@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Conectividá</string>
+    <string name="wifi_band">Banda de frecuencia Wi-Fi</string>
+    <string name="wifi_band_failed">Nun se pudo camudar la banda de frecuencia Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Automática</item>
+        <item>Namás 5 GHz</item>
+        <item>Namás 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Sirvidor de comprobación de conectividá</string>
     <string-array name="captive_portal_server_entries">
         <item>Predetermináu (Google)</item>

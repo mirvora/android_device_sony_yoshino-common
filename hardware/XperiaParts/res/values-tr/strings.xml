@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Bağlantı</string>
+    <string name="wifi_band">Wi-Fi frekans bandı</string>
+    <string name="wifi_band_failed">Wi-Fi frekans bandı değiştirilemedi</string>
+    <string-array name="wifi_band_entries">
+        <item>Otomatik</item>
+        <item>Yalnızca 5 GHz</item>
+        <item>Yalnızca 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Bağlantı denetimi sunucusu</string>
     <string-array name="captive_portal_server_entries">
         <item>Varsayılan (Google)</item>

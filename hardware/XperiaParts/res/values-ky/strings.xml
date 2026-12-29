@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Байланыш</string>
+    <string name="wifi_band">Wi-Fi жыштык диапазону</string>
+    <string name="wifi_band_failed">Wi-Fi жыштык диапазонун өзгөртүү мүмкүн болгон жок</string>
+    <string-array name="wifi_band_entries">
+        <item>Автоматтык</item>
+        <item>5 ГГц гана</item>
+        <item>2,4 ГГц гана</item>
+    </string-array>
     <string name="captive_portal_server">Байланышты текшерүү сервери</string>
     <string-array name="captive_portal_server_entries">
         <item>Демейки (Google)</item>

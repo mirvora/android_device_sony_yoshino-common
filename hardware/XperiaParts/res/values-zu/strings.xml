@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Ukuxhumeka</string>
+    <string name="wifi_band">Ibhendi yefrikhwensi ye-Wi-Fi</string>
+    <string name="wifi_band_failed">Ayikwazanga ukushintsha ibhendi yefrikhwensi ye-Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Okuzenzakalelayo</item>
+        <item>I-5 GHz kuphela</item>
+        <item>I-2.4 GHz kuphela</item>
+    </string-array>
     <string name="captive_portal_server">Iseva yokuhlola ukuxhumeka</string>
     <string-array name="captive_portal_server_entries">
         <item>Okuzenzakalelayo (Google)</item>

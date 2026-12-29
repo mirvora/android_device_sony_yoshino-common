@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">કનેક્ટિવિટી</string>
+    <string name="wifi_band">Wi-Fi ફ્રીક્વન્સી બેન્ડ</string>
+    <string name="wifi_band_failed">Wi-Fi ફ્રીક્વન્સી બેન્ડ બદલી શકાયો નથી</string>
+    <string-array name="wifi_band_entries">
+        <item>ઓટો</item>
+        <item>ફક્ત 5 GHz</item>
+        <item>ફક્ત 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">કનેક્ટિવિટી તપાસ સર્વર</string>
     <string-array name="captive_portal_server_entries">
         <item>ડિફૉલ્ટ (Google)</item>

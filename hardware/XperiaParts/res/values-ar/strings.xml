@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">الاتصال</string>
+    <string name="wifi_band">نطاق تردد Wi-Fi</string>
+    <string name="wifi_band_failed">تعذر تغيير نطاق تردد Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>تلقائي</item>
+        <item>5 غيغاهرتز فقط</item>
+        <item>2.4 غيغاهرتز فقط</item>
+    </string-array>
     <string name="captive_portal_server">خادم التحقق من الاتصال</string>
     <string-array name="captive_portal_server_entries">
         <item>افتراضي (Google)</item>

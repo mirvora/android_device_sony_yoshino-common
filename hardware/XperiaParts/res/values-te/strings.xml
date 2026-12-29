@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">కనెక్టివిటీ</string>
+    <string name="wifi_band">Wi-Fi ఫ్రీక్వెన్సీ బ్యాండ్</string>
+    <string name="wifi_band_failed">Wi-Fi ఫ్రీక్వెన్సీ బ్యాండ్ మార్చడం సాధ్యం కాలేదు</string>
+    <string-array name="wifi_band_entries">
+        <item>ఆటో</item>
+        <item>5 GHz మాత్రమే</item>
+        <item>2.4 GHz మాత్రమే</item>
+    </string-array>
     <string name="captive_portal_server">కనెక్టివిటీ తనిఖీ సర్వర్</string>
     <string-array name="captive_portal_server_entries">
         <item>డిఫాల్ట్ (Google)</item>

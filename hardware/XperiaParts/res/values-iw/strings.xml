@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">קישוריות</string>
+    <string name="wifi_band">פס תדרי Wi-Fi</string>
+    <string name="wifi_band_failed">לא ניתן לשנות את פס תדרי ה-Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>אוטומטי</item>
+        <item>5 GHz בלבד</item>
+        <item>2.4 GHz בלבד</item>
+    </string-array>
     <string name="captive_portal_server">שרת לבדיקת קישוריות</string>
     <string-array name="captive_portal_server_entries">
         <item>ברירת מחדל (Google)</item>

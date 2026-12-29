@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">网络连接</string>
+    <string name="wifi_band">Wi-Fi 频段</string>
+    <string name="wifi_band_failed">无法更改 Wi-Fi 频段</string>
+    <string-array name="wifi_band_entries">
+        <item>自动</item>
+        <item>仅 5 GHz</item>
+        <item>仅 2.4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">网络连接检测服务器</string>
     <string-array name="captive_portal_server_entries">
         <item>默认（Google）</item>

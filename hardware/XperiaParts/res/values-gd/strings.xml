@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Ceangal</string>
+    <string name="wifi_band">Bann-triceid Wi-Fi</string>
+    <string name="wifi_band_failed">Cha b\' urrainn dhuinn am bann-triceid Wi-Fi atharrachadh</string>
+    <string-array name="wifi_band_entries">
+        <item>Fèin-obrachail</item>
+        <item>5 GHz a-mhàin</item>
+        <item>2.4 GHz a-mhàin</item>
+    </string-array>
     <string name="captive_portal_server">Frithealaiche sgrùdaidh ceangail</string>
     <string-array name="captive_portal_server_entries">
         <item>Bun-roghainn (Google)</item>

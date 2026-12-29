@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">接続</string>
+    <string name="wifi_band">Wi-Fi 周波数帯</string>
+    <string name="wifi_band_failed">Wi-Fi 周波数帯を変更できませんでした</string>
+    <string-array name="wifi_band_entries">
+        <item>自動</item>
+        <item>5 GHz のみ</item>
+        <item>2.4 GHz のみ</item>
+    </string-array>
     <string name="captive_portal_server">接続確認サーバー</string>
     <string-array name="captive_portal_server_entries">
         <item>デフォルト (Google)</item>

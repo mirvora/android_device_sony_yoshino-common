@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">ግንኙነት</string>
+    <string name="wifi_band">የWi-Fi ድግግሞሽ ባንድ</string>
+    <string name="wifi_band_failed">የWi-Fi ድግግሞሽ ባንድን መቀየር አልተቻለም</string>
+    <string-array name="wifi_band_entries">
+        <item>ራስ-ሰር</item>
+        <item>5 GHz ብቻ</item>
+        <item>2.4 GHz ብቻ</item>
+    </string-array>
     <string name="captive_portal_server">የግንኙነት ማረጋገጫ አገልጋይ</string>
     <string-array name="captive_portal_server_entries">
         <item>ነባሪ (Google)</item>

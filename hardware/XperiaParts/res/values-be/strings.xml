@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Падключэнне</string>
+    <string name="wifi_band">Частотны дыяпазон Wi-Fi</string>
+    <string name="wifi_band_failed">Не ўдалося змяніць частотны дыяпазон Wi-Fi</string>
+    <string-array name="wifi_band_entries">
+        <item>Аўтаматычна</item>
+        <item>Толькі 5 ГГц</item>
+        <item>Толькі 2,4 ГГц</item>
+    </string-array>
     <string name="captive_portal_server">Сервер праверкі падключэння</string>
     <string-array name="captive_portal_server_entries">
         <item>Па змаўчанні (Google)</item>

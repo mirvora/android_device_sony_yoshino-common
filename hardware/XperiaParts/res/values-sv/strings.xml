@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Anslutning</string>
+    <string name="wifi_band">Wi-Fi-frekvensband</string>
+    <string name="wifi_band_failed">Det gick inte att ändra Wi-Fi-frekvensbandet</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatiskt</item>
+        <item>Endast 5 GHz</item>
+        <item>Endast 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Server för anslutningskontroll</string>
     <string-array name="captive_portal_server_entries">
         <item>Standard (Google)</item>

@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Tilkobling</string>
+    <string name="wifi_band">Wi-Fi-frekvensbånd</string>
+    <string name="wifi_band_failed">Kunne ikke endre Wi-Fi-frekvensbåndet</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatisk</item>
+        <item>Bare 5 GHz</item>
+        <item>Bare 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Server for tilkoblingssjekk</string>
     <string-array name="captive_portal_server_entries">
         <item>Standard (Google)</item>

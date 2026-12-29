@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Connectiviteit</string>
+    <string name="wifi_band">Wi-Fi-frequentieband</string>
+    <string name="wifi_band_failed">Kan de Wi-Fi-frequentieband niet wijzigen</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatisch</item>
+        <item>Alleen 5 GHz</item>
+        <item>Alleen 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Server voor verbindingscontrole</string>
     <string-array name="captive_portal_server_entries">
         <item>Standaard (Google)</item>

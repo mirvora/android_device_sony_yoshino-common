@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">การเชื่อมต่อ</string>
+    <string name="wifi_band">ย่านความถี่ Wi-Fi</string>
+    <string name="wifi_band_failed">ไม่สามารถเปลี่ยนย่านความถี่ Wi-Fi ได้</string>
+    <string-array name="wifi_band_entries">
+        <item>อัตโนมัติ</item>
+        <item>5 GHz เท่านั้น</item>
+        <item>2.4 GHz เท่านั้น</item>
+    </string-array>
     <string name="captive_portal_server">เซิร์ฟเวอร์ตรวจสอบการเชื่อมต่อ</string>
     <string-array name="captive_portal_server_entries">
         <item>ค่าเริ่มต้น (Google)</item>

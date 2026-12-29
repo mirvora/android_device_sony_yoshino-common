@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Konektibitatea</string>
+    <string name="wifi_band">Wi-Fi maiztasun-banda</string>
+    <string name="wifi_band_failed">Ezin izan da Wi-Fi maiztasun-banda aldatu</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatikoa</item>
+        <item>5 GHz soilik</item>
+        <item>2,4 GHz soilik</item>
+    </string-array>
     <string name="captive_portal_server">Konektibitatea egiaztatzeko zerbitzaria</string>
     <string-array name="captive_portal_server_entries">
         <item>Lehenetsia (Google)</item>

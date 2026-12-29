@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Yhteydet</string>
+    <string name="wifi_band">Wi-Fi-taajuuskaista</string>
+    <string name="wifi_band_failed">Wi-Fi-taajuuskaistaa ei voitu muuttaa</string>
+    <string-array name="wifi_band_entries">
+        <item>Automaattinen</item>
+        <item>Vain 5 GHz</item>
+        <item>Vain 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Yhteydentarkistuspalvelin</string>
     <string-array name="captive_portal_server_entries">
         <item>Oletus (Google)</item>

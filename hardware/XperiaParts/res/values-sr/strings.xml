@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Повезивање</string>
+    <string name="wifi_band">Фреквентни опсег Wi-Fi мреже</string>
+    <string name="wifi_band_failed">Није могуће променити фреквентни опсег Wi-Fi мреже</string>
+    <string-array name="wifi_band_entries">
+        <item>Аутоматски</item>
+        <item>Само 5 GHz</item>
+        <item>Само 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Сервер за проверу повезаности</string>
     <string-array name="captive_portal_server_entries">
         <item>Подразумевано (Google)</item>

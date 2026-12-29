@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Կապ</string>
+    <string name="wifi_band">Wi-Fi հաճախականության տիրույթ</string>
+    <string name="wifi_band_failed">Չհաջողվեց փոխել Wi-Fi հաճախականության տիրույթը</string>
+    <string-array name="wifi_band_entries">
+        <item>Ավտոմատ</item>
+        <item>Միայն 5 ԳՀց</item>
+        <item>Միայն 2,4 ԳՀց</item>
+    </string-array>
     <string name="captive_portal_server">Կապի ստուգման սերվեր</string>
     <string-array name="captive_portal_server_entries">
         <item>Կանխադրված (Google)</item>

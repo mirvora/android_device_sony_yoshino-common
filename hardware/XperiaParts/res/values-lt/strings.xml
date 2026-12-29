@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">Ryšys</string>
+    <string name="wifi_band">Wi-Fi dažnių juosta</string>
+    <string name="wifi_band_failed">Nepavyko pakeisti Wi-Fi dažnių juostos</string>
+    <string-array name="wifi_band_entries">
+        <item>Automatinis</item>
+        <item>Tik 5 GHz</item>
+        <item>Tik 2,4 GHz</item>
+    </string-array>
     <string name="captive_portal_server">Ryšio tikrinimo serveris</string>
     <string-array name="captive_portal_server_entries">
         <item>Numatytasis (Google)</item>

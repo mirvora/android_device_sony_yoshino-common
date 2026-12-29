@@ -34,6 +34,13 @@
     </string-array>
 
     <string name="connectivity_category">കണക്റ്റിവിറ്റി</string>
+    <string name="wifi_band">Wi-Fi ഫ്രീക്വൻസി ബാൻഡ്</string>
+    <string name="wifi_band_failed">Wi-Fi ഫ്രീക്വൻസി ബാൻഡ് മാറ്റാനായില്ല</string>
+    <string-array name="wifi_band_entries">
+        <item>ഓട്ടോ</item>
+        <item>5 GHz മാത്രം</item>
+        <item>2.4 GHz മാത്രം</item>
+    </string-array>
     <string name="captive_portal_server">കണക്റ്റിവിറ്റി പരിശോധനാ സെർവർ</string>
     <string-array name="captive_portal_server_entries">
         <item>ഡിഫോൾട്ട് (Google)</item>
