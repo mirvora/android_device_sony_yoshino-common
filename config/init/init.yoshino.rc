@@ -572,3 +572,9 @@ on property:persist.sys.wifi_band=5g
 
 on property:persist.sys.wifi_band=2g
     write /sys/module/wlan/parameters/wifi_band 2
+
+on property:sys.boot_completed=1 && property:persist.sys.wifi_band=5g
+    write /sys/module/wlan/parameters/wifi_band 1
+
+on property:sys.boot_completed=1 && property:persist.sys.wifi_band=2g
+    write /sys/module/wlan/parameters/wifi_band 2
