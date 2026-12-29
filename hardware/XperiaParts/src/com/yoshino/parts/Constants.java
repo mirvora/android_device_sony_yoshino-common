@@ -45,4 +45,8 @@ public class Constants {
     public static final String PERF_PROFILE_PERFORMANCE = "performance";
 
     public static final String CAPTIVE_PORTAL_SERVER = "captive_portal_server";
+
+    public static final String WIFI_BAND = "wifi_band";
+    public static final String WIFI_BAND_PROP = "persist.sys.wifi_band";
+    public static final String WIFI_BAND_DEFAULT = "auto";
 }

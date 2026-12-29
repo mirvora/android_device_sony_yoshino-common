@@ -48,6 +48,18 @@
     </string-array>
 
     <string name="connectivity_category">Connectivity</string>
+    <string name="wifi_band">Wi-Fi frequency band</string>
+    <string name="wifi_band_failed">Could not change the Wi-Fi frequency band</string>
+    <string-array name="wifi_band_entries">
+        <item>Auto</item>
+        <item>5 GHz only</item>
+        <item>2.4 GHz only</item>
+    </string-array>
+    <string-array name="wifi_band_values" translatable="false">
+        <item>auto</item>
+        <item>5g</item>
+        <item>2g</item>
+    </string-array>
     <string name="captive_portal_server">Connectivity check server</string>
     <string-array name="captive_portal_server_entries">
         <item>Default (Google)</item>

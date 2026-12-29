@@ -82,6 +82,14 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
             }
         }
 
+        ListPreference wifiBandPref = findPreference(WIFI_BAND);
+        if (wifiBandPref != null) {
+            String activeBand = currentWifiBand(wifiBandPref);
+            wifiBandPref.setValue(activeBand);
+            updateListSummary(wifiBandPref, activeBand);
+            wifiBandPref.setOnPreferenceChangeListener(this);
+        }
+
         ListPreference captivePortalPref = findPreference(CAPTIVE_PORTAL_SERVER);
         if (captivePortalPref != null) {
             String activeServer = currentCaptivePortalServer(context);
@@ -347,6 +355,21 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
         }
     }
 
+    private static String currentWifiBand(ListPreference pref) {
+        String value = SystemProperties.get(WIFI_BAND_PROP, WIFI_BAND_DEFAULT);
+        return pref.findIndexOfValue(value) >= 0 ? value : WIFI_BAND_DEFAULT;
+    }
+
+    private static boolean applyWifiBand(Context context, String band) {
+        try {
+            SystemProperties.set(WIFI_BAND_PROP, band);
+            return true;
+        } catch (RuntimeException e) {
+            Toast.makeText(context, R.string.wifi_band_failed, Toast.LENGTH_LONG).show();
+            return false;
+        }
+    }
+
     static String nfcConfigFileFor(String variant) {
         return "felica".equals(variant) ? NFC_CFG_FELICA : "";
     }
@@ -369,6 +392,18 @@ public class DeviceSettingsFragment extends SettingsBasePreferenceFragment
             case NS_SERVICE:
                 Settings.System.putInt(context.getContentResolver(), NS_SERVICE, (boolean) o ? 1 : 0);
                 return true;
+            case WIFI_BAND: {
+                String band = (String) o;
+                ListPreference wifiBandPref = (ListPreference) preference;
+                if (wifiBandPref.findIndexOfValue(band) < 0) {
+                    return false;
+                }
+                if (applyWifiBand(context, band)) {
+                    updateListSummary(wifiBandPref, band);
+                    return true;
+                }
+                return false;
+            }
             case CAPTIVE_PORTAL_SERVER: {
                 String server = (String) o;
                 ListPreference captivePref = (ListPreference) preference;

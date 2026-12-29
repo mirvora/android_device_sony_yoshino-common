@@ -15,6 +15,7 @@ allow vendor_init tmpfs:dir { create rw_dir_perms };
 allow vendor_init tad_block_device:blk_file { setattr };
 
 allow vendor_init sysfs_ssr_toggle:file w_file_perms;
+allow vendor_init sysfs_wlan:file w_file_perms;
 
 set_prop(vendor_init, vendor_power_prop)
 
@@ -39,6 +40,7 @@ get_prop(vendor_init, persist_debug_prop)
 
 get_prop(vendor_init, vendor_clearpad_prop)
 get_prop(vendor_init, vendor_perf_profile_prop)
+get_prop(vendor_init, vendor_wifi_band_prop)
 get_prop(vendor_init, vendor_nfc_hw_prop)
 get_prop(vendor_init, somc_modem_hot_apply_req_prop)
 get_prop(vendor_init, vendor_somc_modem_hot_apply_state_prop)

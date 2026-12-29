@@ -54,6 +54,14 @@
         android:title="@string/connectivity_category">
 
         <ListPreference
+            android:defaultValue="auto"
+            android:entries="@array/wifi_band_entries"
+            android:entryValues="@array/wifi_band_values"
+            android:icon="@drawable/ic_outline_wifi_24"
+            android:key="wifi_band"
+            android:title="@string/wifi_band" />
+
+        <ListPreference
             android:defaultValue="default"
             android:entries="@array/captive_portal_server_entries"
             android:entryValues="@array/captive_portal_server_values"
