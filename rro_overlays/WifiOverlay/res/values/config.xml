@@ -45,7 +45,7 @@
     <string name="config_wifi_tcp_buffers" translatable="false">524288,2097152,8388608,262144,524288,4194304</string>
 
     <!-- Enable ACS (auto channel selection) for Wifi hotspot (SAP) -->
-    <bool translatable="false" name="config_wifi_softap_acs_supported">false</bool>
+    <bool translatable="false" name="config_wifi_softap_acs_supported">true</bool>
 
     <!-- Enable 802.11ac for Wifi hotspot (SAP) -->
     <bool translatable="false" name="config_wifi_softap_ieee80211ac_supported">true</bool>
@@ -59,14 +59,17 @@
     <!-- True if the firmware supports ap MAC randomization -->
     <bool name="config_wifi_ap_mac_randomization_supported">false</bool>
 
+    <!-- Disable SoftAP MAC customisation to avoid iface down/up cycling on qcacld-3.0 -->
+    <bool translatable="false" name="config_wifiSoftapMacAddressCustomizationSupported">false</bool>
+
     <!-- True if the firmware supports Wi-Fi link probing -->
     <bool name="config_wifi_link_probing_supported">true</bool>
 
     <!-- Indicates that a full bugreport should be triggered when wifi diagnostics detects an error on non-user (i.e debug) builds -->
     <bool translatable="false" name="config_wifi_diagnostics_bugreport_enabled">true</bool>
 
-    <!-- Integer indicating maximum hardware supported client number of soft ap -->
-    <integer translatable="false" name="config_wifiHardwareSoftapMaxClientCount">32</integer>
+    <!-- Integer indicating maximum hardware supported client number of soft ap (matches gSoftApMaxPeers) -->
+    <integer translatable="false" name="config_wifiHardwareSoftapMaxClientCount">10</integer>
 
     <!-- Boolean indicating whether framework needs to set the tx power limit for meeting SAR
          requirements -->

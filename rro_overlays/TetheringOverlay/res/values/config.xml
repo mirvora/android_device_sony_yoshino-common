@@ -19,6 +19,10 @@
 
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
 
+    <!-- Disable BPF tethering offload: Linux 4.4 lacks the clsact qdisc and
+         DEVMAP_HASH required by tc BPF tether offload, so use iptables/conntrack. -->
+    <bool translatable="false" name="config_tether_enable_bpf_offload">false</bool>
+
     <!-- List of regexpressions describing the interface (if any) that represent tetherable
          USB interfaces.  If the device doesn't want to support tething over USB this should
          be empty.  An example would be "usb.*" -->
