@@ -69,5 +69,5 @@ endif
 
 common_libs := liblog libutils libcutils libhardware
 # The legacy framebuffer implementation uses Qualcomm kernel UAPI headers.
-common_deps := $(SOONG_OUT_DIR)/.intermediates/vendor/lineage/build/soong/generated_kernel_includes/gen/.dummy_dep
+common_deps := $(SOONG_OUT_DIR)/.intermediates/vendor/lineage/build/soong/generated_kernel_includes/gen/generated.headers_hash
 kernel_includes := $(SOONG_OUT_DIR)/.intermediates/vendor/lineage/build/soong/generated_kernel_includes/gen/usr/include
