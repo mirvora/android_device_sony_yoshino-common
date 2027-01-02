@@ -69,5 +69,7 @@ endif
 
 common_libs := liblog libutils libcutils libhardware
 # The legacy framebuffer implementation uses Qualcomm kernel UAPI headers.
-common_deps := $(SOONG_OUT_DIR)/.intermediates/vendor/lineage/build/soong/generated_kernel_includes/gen/generated.headers_hash
+# LineageOS 24.0's Soong generator emits generated.headers_hash; Evolution X emits .dummy_dep.
+kernel_headers_dep := $(if $(wildcard vendor/lineage/config/evolution.mk),.dummy_dep,generated.headers_hash)
+common_deps := $(SOONG_OUT_DIR)/.intermediates/vendor/lineage/build/soong/generated_kernel_includes/gen/$(kernel_headers_dep)
 kernel_includes := $(SOONG_OUT_DIR)/.intermediates/vendor/lineage/build/soong/generated_kernel_includes/gen/usr/include
