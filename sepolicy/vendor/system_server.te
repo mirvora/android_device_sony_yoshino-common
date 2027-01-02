@@ -25,3 +25,6 @@ get_prop(system_server, exported_camera_prop)
 # reboot props
 get_prop(system_server, userspace_reboot_config_prop)
 get_prop(system_server, userspace_reboot_exported_prop)
+
+# Xperia Parts Wi-Fi frequency band lock (read by SoftApManager)
+get_prop(system_server, vendor_wifi_band_prop)

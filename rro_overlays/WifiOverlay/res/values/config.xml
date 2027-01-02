@@ -59,8 +59,10 @@
     <!-- True if the firmware supports ap MAC randomization -->
     <bool name="config_wifi_ap_mac_randomization_supported">false</bool>
 
-    <!-- Disable SoftAP MAC customisation to avoid iface down/up cycling on qcacld-3.0 -->
-    <bool translatable="false" name="config_wifiSoftapMacAddressCustomizationSupported">false</bool>
+    <!-- Enable Dual-Band Simultaneous (2.4 + 5 GHz bridged) SoftAP (WCN3990 DBS) -->
+    <bool translatable="false" name="config_wifiBridgedSoftApSupported">true</bool>
+    <bool translatable="false" name="config_wifiStaWithBridgedSoftApConcurrencySupported">false</bool>
+    <bool translatable="false" name="config_wifiSoftapAutoUpgradeToBridgedConfigWhenSupported">false</bool>
 
     <!-- True if the firmware supports Wi-Fi link probing -->
     <bool name="config_wifi_link_probing_supported">true</bool>

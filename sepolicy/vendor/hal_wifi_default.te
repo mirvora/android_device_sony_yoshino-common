@@ -9,3 +9,6 @@ allow hal_wifi_default sysfs_wlan:file { w_file_perms };
 
 # wifi.active.interface
 set_prop(hal_wifi_default, wifi_active_prop)
+
+# Bridged SoftAP (ap_br_wlan2) Linux bridge ioctls
+allowxperm hal_wifi_default self:udp_socket ioctl { SIOCBRADDBR SIOCBRDELBR SIOCBRADDIF SIOCBRDELIF };
